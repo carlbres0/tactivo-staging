@@ -1,0 +1,206 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 12
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    7,
+    12
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  12
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    7,
+    10
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    5.6,
+    4.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   5.67,
+   4.94
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    7,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    7,
+    12
+   ],
+   "corner": "left",
+   "outcome": "save"
+  },
+  {
+   "t": 3.39,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.14,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.9,
+    4.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.4,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 0.4,
+   "style": "throw"
+  },
+  {
+   "t": 9,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    8.2,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.25,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    7,
+    12
+   ],
+   "corner": "right",
+   "outcome": "save"
+  },
+  {
+   "t": 12.42,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.6,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.75,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.2,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 0.4,
+   "style": "throw"
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Kneeling first takes the fear out of the fall. Standing saves inherit the shape.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The keeper kneels. You roll firm serves a body's width to either side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "Collapse save, recover to the knees, and the next serve is already coming.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "Six saves a set, then the same set from standing.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Every ball comes back with a throw to your hands. Distribution counts too.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, bouncing serves and recover to the feet every time. Too hard, softer balls, shorter sets.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.22
+}

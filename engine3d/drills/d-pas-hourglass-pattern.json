@@ -1,0 +1,296 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 36,
+  "length": 28
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  34,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    25,
+    11
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    11,
+    11
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    24,
+    18
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    12,
+    18
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    18,
+    23.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   18.27,
+   5.23
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    5,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    21,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    31,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.76
+  },
+  {
+   "t": 2.96,
+   "type": "pass",
+   "from": "a2",
+   "to": "a4",
+   "flight": 1.22,
+   "firstTime": true
+  },
+  {
+   "t": 4.35,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    15,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.35,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    31,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.35,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.5,
+   "type": "pass",
+   "from": "a4",
+   "to": "a6",
+   "flight": 1.38
+  },
+  {
+   "t": 6.35,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    21,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.04,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.2,
+   "type": "pass",
+   "from": "a6",
+   "to": "a5",
+   "flight": 0.72
+  },
+  {
+   "t": 8.92,
+   "type": "pass",
+   "from": "a5",
+   "to": "a3",
+   "flight": 1.22,
+   "firstTime": true
+  },
+  {
+   "t": 9.08,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    16,
+    23.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.31,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    25,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.31,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    24,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.31,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    12,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.46,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 1.58
+  }
+ ],
+ "duration": 14.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Midfielders who move together give you two doors to use.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One pair squeezes in, the other stretches wide, so go inside and then out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Into the far end, and now the pairs swap over.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Inside again, out the other side, and it's back where it started.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Too easy, block the middle with a walking defender. Too hard, allow a touch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 6.25
+}

@@ -1,0 +1,458 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    8,
+    10
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15,
+    15.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.6,
+    18.6
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    13,
+    24
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.4,
+    10.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    16.4,
+    15.8
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4.8,
+    18.6
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    18.4,
+    3.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.68,
+   6.13
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a5",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      18.4,
+      3.71
+     ]
+    },
+    {
+     "t": 5.4,
+     "at": [
+      18.4,
+      3.71
+     ]
+    },
+    {
+     "t": 7.18,
+     "at": [
+      17,
+      6.11
+     ]
+    },
+    {
+     "t": 12.28,
+     "at": [
+      17,
+      6.11
+     ]
+    },
+    {
+     "t": 15.15,
+     "at": [
+      9.6,
+      5.71
+     ]
+    },
+    {
+     "t": 15.4,
+     "at": [
+      9.6,
+      5.71
+     ]
+    },
+    {
+     "t": 17.84,
+     "at": [
+      6.2,
+      10.31
+     ]
+    },
+    {
+     "t": 22,
+     "at": [
+      6.2,
+      10.31
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.8,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.23,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.75
+  },
+  {
+   "t": 3.14,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.6,
+    5.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.14,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.6,
+    13.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.59,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.64
+  },
+  {
+   "t": 5.4,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    17,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.4,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.2,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.44,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.6,
+    10.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.26,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.2,
+    10.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.91,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.64
+  },
+  {
+   "t": 7.76,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7,
+    13.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.31,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.6,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.17,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    13,
+    24
+   ]
+  },
+  {
+   "t": 10.67,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.6,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.84,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.8,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.92,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10.2,
+    22.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.37,
+   "type": "pass",
+   "from": "a5",
+   "to": "a1",
+   "flight": 1.66,
+   "newBall": true
+  },
+  {
+   "t": 12.28,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.6,
+    13.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.28,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9.6,
+    5.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.35,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.64
+  },
+  {
+   "t": 15.15,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.2,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.2,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.6,
+    10.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.4,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    6.2,
+    10.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.3,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.01
+  },
+  {
+   "t": 17.15,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.6,
+    13.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.07,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.6,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.93,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    13,
+    24
+   ]
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Waiting for a pass is an invitation for someone to nick it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Come round your cone and meet the ball while it's rolling.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Play it on while you're moving, to someone who's already coming.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Now follow your pass, so the next cone is never empty.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, play it on first time. Too hard, stop it before you pass.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.47
+}

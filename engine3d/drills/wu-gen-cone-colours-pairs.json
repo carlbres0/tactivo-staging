@@ -1,0 +1,460 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 20
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  18,
+  18
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    16.8,
+    5.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14.8,
+    3.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.2,
+    3.2
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    3.2,
+    5.2
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    3.2,
+    14.8
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    5.2,
+    16.8
+   ]
+  },
+  {
+   "id": "a7",
+   "team": "white",
+   "number": 7,
+   "start": [
+    14.8,
+    16.8
+   ]
+  },
+  {
+   "id": "a8",
+   "team": "white",
+   "number": 8,
+   "start": [
+    16.8,
+    14.8
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.2,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.6,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    3.8,
+    14.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    14.4,
+    16.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.85,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.2,
+    5.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.85,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.2,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.85,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    16.8,
+    14.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.85,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    16.8,
+    5.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.91,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.2,
+    3.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.91,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3.2,
+    14.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.91,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    14.8,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.91,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    14.8,
+    3.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.59,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.4,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.59,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.8,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.59,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3.8,
+    14.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.59,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    14.4,
+    16.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.59,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    14.4,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.84,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    10.4,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.39,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.8,
+    5.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.39,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.8,
+    3.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.39,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    3.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.39,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.2,
+    5.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.39,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    3.2,
+    14.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.39,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    5.2,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.39,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    16.8,
+    14.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.64,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    14.8,
+    16.8
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 15.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     15.7,
+     4.3
+    ],
+    "w": 4.6,
+    "h": 4.6,
+    "color": "technical",
+    "label": "Station"
+   },
+   {
+    "at": [
+     4.3,
+     4.3
+    ],
+    "w": 4.6,
+    "h": 4.6,
+    "color": "tactical",
+    "label": "Station"
+   },
+   {
+    "at": [
+     4.3,
+     15.7
+    ],
+    "w": 4.6,
+    "h": 4.6,
+    "color": "physical",
+    "label": "Station"
+   },
+   {
+    "at": [
+     15.7,
+     15.7
+    ],
+    "w": 4.6,
+    "h": 4.6,
+    "color": "social",
+    "label": "Station"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Shouting and scampering wakes little heads up as much as legs.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Here comes the shout, so off you all go to a new station.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.5,
+   "text": "Last one in, lucky you, you're the driver now.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "Big loud shout, and everybody scoots off again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.5,
+   "text": "Too easy, give them a ball each. Too hard, walk it and point the way.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.81
+}

@@ -1,0 +1,259 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    12.4,
+    10
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10.2,
+    6.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    10
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.8,
+    6.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.6,
+    10
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12.6,
+    7.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    10.2,
+    12.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.55,
+   7.75
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9,
+    12.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.26,
+    9.01
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.91,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.65,
+    7.49
+   ],
+   "gait": "jog",
+   "skill": "dragback"
+  },
+  {
+   "t": 3.31,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.6,
+    12.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.99,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.45,
+    9.11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.69,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.4,
+    12.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.78,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.25,
+    7.49
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.33,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.18,
+    9.19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.99,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.2,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.25,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.6,
+    9.1
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.44,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    8.4
+   ],
+   "gait": "run",
+   "skill": "dragback"
+  },
+  {
+   "t": 15.34,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.4,
+    12.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.39,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.51,
+    7.31
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Name each turn as they do it. Owning the words makes the moves theirs to choose.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Five cones in a wide W, each cone owns a turn. Drag back, Cruyff, chop, cut, stop go.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "Dribble the W performing each cone's own turn, the library in order.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Then you call cones by number in any order. Dribble there, that turn, out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, you shadow at half pace and every turn escapes you. Too hard, walk it twice first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.73
+}

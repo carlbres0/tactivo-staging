@@ -1,0 +1,417 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    21,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    18,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    2.4
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  12
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    17,
+    4
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17,
+    6.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    7,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7,
+    6.6
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.4,
+    4.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.9,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9.4,
+    4.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.6,
+    6.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.1,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.2,
+    6.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.76,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19,
+    4.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.77,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    4.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.87,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.7,
+    6.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.93,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.3,
+    6.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.12,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8.4,
+    4.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.15,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.6,
+    6.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.16,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.1,
+    6.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.16,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    16.4,
+    4.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.02,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.5,
+    11.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.07,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.3,
+    11.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.17,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.6,
+    6.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.22,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5.4,
+    4.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.81,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10.4,
+    11.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.81,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.4,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.21,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.6,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.21,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15.6,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.16,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    10.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 14.01,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8.4,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.21,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.6,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.21,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.4,
+    4.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.26,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.4,
+    4.2
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Defending starts in the feet. A defender who's already low doesn't have to lunge.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pairs face each other. The attacker moves side to side without a ball, the defender mirrors.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Stay low, side on, front foot leading, never crossing the feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "The attacker breaks for the line on a random count. The defender turns and recovers goal side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, give the attacker a ball at walking pace. Too hard, slow it and hold the stance.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.96
+}

@@ -1,0 +1,407 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    18
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17.4,
+    6.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.6,
+    6.8
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    16.6
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   17.25,
+   7.12
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.6,
+      6.92
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      6.6,
+      6.92
+     ]
+    },
+    {
+     "t": 1.9,
+     "at": [
+      6.2,
+      5.92
+     ]
+    },
+    {
+     "t": 3.78,
+     "at": [
+      6.2,
+      5.92
+     ]
+    },
+    {
+     "t": 5.3,
+     "at": [
+      6.8,
+      7.52
+     ]
+    },
+    {
+     "t": 7.42,
+     "at": [
+      6.8,
+      7.52
+     ]
+    },
+    {
+     "t": 8.85,
+     "at": [
+      5.6,
+      6.52
+     ]
+    },
+    {
+     "t": 10.39,
+     "at": [
+      5.6,
+      6.52
+     ]
+    },
+    {
+     "t": 10.96,
+     "at": [
+      5.52,
+      6.21
+     ]
+    },
+    {
+     "t": 12.23,
+     "at": [
+      5.52,
+      6.21
+     ]
+    },
+    {
+     "t": 13.86,
+     "at": [
+      6.6,
+      7.72
+     ]
+    },
+    {
+     "t": 15.97,
+     "at": [
+      6.6,
+      7.72
+     ]
+    },
+    {
+     "t": 17.2,
+     "at": [
+      7.4,
+      8.72
+     ]
+    },
+    {
+     "t": 21.5,
+     "at": [
+      7.4,
+      8.72
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      18.6,
+      5.6
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.4,
+      5.6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.2,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12,
+    18
+   ],
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     3.2,
+     15
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 2.95,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.2,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.78,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.8,
+    7.4
+   ],
+   "gait": "walk",
+   "newBall": true
+  },
+  {
+   "t": 5.6,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12,
+    18
+   ],
+   "corner": "left",
+   "outcome": "save"
+  },
+  {
+   "t": 7.42,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.6,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.03,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    17.4,
+    7.2
+   ],
+   "gait": "walk",
+   "newBall": true
+  },
+  {
+   "t": 9.67,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12,
+    18
+   ],
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     3.2,
+     15
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 10.39,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.52,
+    6.09
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.42,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.2,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.23,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.6,
+    7.6
+   ],
+   "gait": "walk",
+   "newBall": true
+  },
+  {
+   "t": 14.15,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12,
+    18
+   ],
+   "corner": "left",
+   "outcome": "save"
+  },
+  {
+   "t": 15.97,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.4,
+    10.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.97,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.68,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.6,
+    14
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Where the parry goes decides whether there's a second shot at all.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two servers. The first shot is parried, the second arrives straight away to the other side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "The recovery is the skill. Back to the feet, set, and across.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.25,
+   "text": "Parry wide and away from danger, never into the middle. Six doubles a set, two sets.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, three shots in the sequence. Too hard, two seconds between the first and second.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.26
+}

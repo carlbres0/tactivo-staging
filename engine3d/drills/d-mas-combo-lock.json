@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 21,
+  "length": 21
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  19,
+  19
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.6,
+    13
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    16.5,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    13,
+    5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9.5,
+    5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.5,
+   5.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      13,
+      5.1
+     ]
+    },
+    {
+     "t": 3.2,
+     "at": [
+      13,
+      5.1
+     ]
+    },
+    {
+     "t": 5.19,
+     "at": [
+      13,
+      7.5
+     ]
+    },
+    {
+     "t": 5.44,
+     "at": [
+      13,
+      7.5
+     ]
+    },
+    {
+     "t": 6.89,
+     "at": [
+      11.4,
+      7.5
+     ]
+    },
+    {
+     "t": 7.14,
+     "at": [
+      11.4,
+      7.5
+     ]
+    },
+    {
+     "t": 8.86,
+     "at": [
+      11.4,
+      5.5
+     ]
+    },
+    {
+     "t": 9.11,
+     "at": [
+      11.4,
+      5.5
+     ]
+    },
+    {
+     "t": 12.75,
+     "at": [
+      12,
+      15.9
+     ]
+    },
+    {
+     "t": 15,
+     "at": [
+      12,
+      15.9
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9.5,
+      5.1
+     ]
+    },
+    {
+     "t": 3.2,
+     "at": [
+      9.5,
+      5.1
+     ]
+    },
+    {
+     "t": 5.19,
+     "at": [
+      9.5,
+      7.5
+     ]
+    },
+    {
+     "t": 5.44,
+     "at": [
+      9.5,
+      7.5
+     ]
+    },
+    {
+     "t": 6.89,
+     "at": [
+      7.9,
+      7.5
+     ]
+    },
+    {
+     "t": 7.14,
+     "at": [
+      7.9,
+      7.5
+     ]
+    },
+    {
+     "t": 8.86,
+     "at": [
+      7.9,
+      5.5
+     ]
+    },
+    {
+     "t": 9.26,
+     "at": [
+      7.9,
+      5.5
+     ]
+    },
+    {
+     "t": 14.19,
+     "at": [
+      8.5,
+      15.5
+     ]
+    },
+    {
+     "t": 15,
+     "at": [
+      8.5,
+      15.5
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6,
+      5.1
+     ]
+    },
+    {
+     "t": 3.2,
+     "at": [
+      6,
+      5.1
+     ]
+    },
+    {
+     "t": 5.19,
+     "at": [
+      6,
+      7.5
+     ]
+    },
+    {
+     "t": 5.44,
+     "at": [
+      6,
+      7.5
+     ]
+    },
+    {
+     "t": 6.89,
+     "at": [
+      4.4,
+      7.5
+     ]
+    },
+    {
+     "t": 7.14,
+     "at": [
+      4.4,
+      7.5
+     ]
+    },
+    {
+     "t": 8.86,
+     "at": [
+      4.4,
+      5.5
+     ]
+    },
+    {
+     "t": 9.16,
+     "at": [
+      4.4,
+      5.5
+     ]
+    },
+    {
+     "t": 14.19,
+     "at": [
+      5.4,
+      15.7
+     ]
+    },
+    {
+     "t": 15,
+     "at": [
+      5.4,
+      15.7
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5,
+    13.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.2,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.5,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.2,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.5,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.44,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.44,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.9,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.44,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.4,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.49,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.9,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.14,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.14,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.9,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.14,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.4,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.24,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.9,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.96,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.11,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    15.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.16,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.4,
+    15.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.26,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.5,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.26,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.5,
+    15.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 15,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     10.5,
+     17
+    ],
+    "w": 17,
+    "h": 4,
+    "color": "technical",
+    "label": "The vault"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Remembering a code while your feet are busy is real brain work.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.25,
+   "text": "Two comes first, so everyone takes the ball forwards.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "One is next, so go sideways, then bring it back for three.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "Code done, so race for the vault and get there first.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Too easy, four numbers. Too hard, call them one at a time.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.35
+}

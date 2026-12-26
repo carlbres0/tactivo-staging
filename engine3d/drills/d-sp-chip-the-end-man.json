@@ -1,0 +1,340 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    15,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -17,
+  -72,
+  47,
+  28
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9.4,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8.4,
+    15.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6,
+    6
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    21,
+    15
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    14.2,
+    16
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    12.6,
+    16
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    11,
+    16
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    19.5,
+    22
+   ]
+  },
+  {
+   "id": "d5",
+   "team": "blue",
+   "number": 5,
+   "start": [
+    4.5,
+    19
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14.4,
+    27
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   10,
+   7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    9.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    21,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.76,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.6,
+    18
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.76,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    19.5,
+    19.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    21.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.56,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.24,
+   "deadBall": true,
+   "flightStyle": "clipped",
+   "loft": 1.89
+  },
+  {
+   "t": 6.66,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    6.5,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.66,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    19.5,
+    24
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.1,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    18,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.67,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    11.5,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.76,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    9,
+    22.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.76,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11,
+    19.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.76,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13,
+    18.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.76,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.8,
+    18.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.46,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    15,
+    28
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 10.58,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    17,
+    24
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 13.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A wall stares at the ball, so nobody sees who slips in behind.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Your dummy runs over it while the end attacker looks bored.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Then they spin in behind and the chip drops into their stride.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "One soft touch to settle it, then slide it past the keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Too easy, add a tracker behind the wall. Too hard, throw it over.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.6
+}

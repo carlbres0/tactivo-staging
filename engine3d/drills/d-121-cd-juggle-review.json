@@ -1,0 +1,246 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 10,
+  "length": 10
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  8,
+  8
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6.3,
+    6.8
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.7,
+    6.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.32,
+   6.45
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n1",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.7,
+      6.84
+     ]
+    },
+    {
+     "t": 9.26,
+     "at": [
+      3.7,
+      6.84
+     ]
+    },
+    {
+     "t": 10.98,
+     "at": [
+      3.6,
+      4.84
+     ]
+    },
+    {
+     "t": 16.14,
+     "at": [
+      3.6,
+      4.84
+     ]
+    },
+    {
+     "t": 17.14,
+     "at": [
+      4.3,
+      4.24
+     ]
+    },
+    {
+     "t": 18,
+     "at": [
+      4.3,
+      4.24
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.3,
+    6.8
+   ],
+   "dur": 4.66,
+   "skill": "juggle"
+  },
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.7,
+    6.8
+   ],
+   "dur": 4.66,
+   "skill": "juggle"
+  },
+  {
+   "t": 5.86,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.3,
+    6.8
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 6.16,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.7,
+    6.8
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 8.96,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.4,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.26,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.93,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.4,
+    4.8
+   ],
+   "dur": 4.66,
+   "skill": "juggle"
+  },
+  {
+   "t": 11.23,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    4.8
+   ],
+   "dur": 4.66,
+   "skill": "juggle"
+  },
+  {
+   "t": 15.89,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.6,
+    4.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.14,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.3,
+    4.2
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The review is the product. The juggling keeps hands and eyes busy enough for honesty.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Relaxed juggling together, any surface, catches allowed.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "Between records you ask. What worked today, what was hard, what next week.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Their answers write next session's first drill. End on a caught ball and a handshake.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "If they're older, they set one measurable target out loud. If they're little, keep the questions tiny.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.6
+}

@@ -1,0 +1,378 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 30,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    26.5,
+    5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    22.5,
+    5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.5,
+    5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.5,
+    5
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    15,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  28,
+  24
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    15,
+    22.4
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17,
+    12.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6,
+    14
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    24,
+    14
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    14.5,
+    8
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    22,
+    10
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.93,
+   12.84
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    15.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 1.01,
+   "toFeet": true
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15.5,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.38,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20,
+    13.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.53,
+   "type": "dribble",
+   "player": "gk",
+   "to": [
+    13,
+    21.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.63,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    22.5,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.56,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.4,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.66,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 1.01
+  },
+  {
+   "t": 6.82,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.22,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.5,
+    19.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.53,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    5.5,
+    5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.87,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.19,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    15,
+    22.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.19,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    24.5,
+    15.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.49,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.3
+  },
+  {
+   "t": 12.95,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.11,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 1.16,
+   "toFeet": true
+  },
+  {
+   "t": 14.21,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.59,
+   "type": "dribble",
+   "player": "gk",
+   "to": [
+    17,
+    21.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.69,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.76,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15.6,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.72,
+   "type": "pass",
+   "from": "gk",
+   "to": "a3",
+   "flight": 0.97
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Two calm touches from your keeper can leave a whole front line behind.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Open up and look both ways.",
+   "hold": 1.8,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Touch it aside with one foot, then side foot it with the other.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13,
+   "text": "Same picture on the other side, so stay calm and pick the free one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, count two seconds to pass. Too hard, make them both walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.46
+}

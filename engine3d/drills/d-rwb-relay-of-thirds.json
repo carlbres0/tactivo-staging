@@ -1,0 +1,288 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    18,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    18,
+    21
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    21
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    18,
+    28
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    28
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9,
+    11.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    13.5,
+    20.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13,
+    3.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13,
+   6.35
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.2,
+    15.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.01,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.06,
+   "stride": 5.24
+  },
+  {
+   "t": 4.11,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.4,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.24,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.4,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.24,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    9.6,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.93,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.6,
+    17
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.15,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    24.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.45,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.06,
+   "stride": 8.69
+  },
+  {
+   "t": 8.68,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.69,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    11.4,
+    29
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.4,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.47,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.8,
+    25
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 14,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Handing over at full speed keeps the chaser at arm's length.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "First carrier, big touches up to the line with the chaser behind.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Your mate's already moving, so roll it in front and they fly.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Same again, and the last one races it over the far line.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Too easy, let the chaser pounce on the handover. Too hard, start them further back.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.42
+}

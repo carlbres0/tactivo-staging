@@ -1,0 +1,325 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7,
+    12.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    11.1
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    9.7
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    7,
+    14
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  14
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    8,
+    12.4
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    5,
+    12.8
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    6.4,
+    3.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.71,
+   3.96
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    6,
+    11.1
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    7.2,
+    4.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.54,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.1,
+    9.3
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.16,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 6.06,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    6,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.18,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.6,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.35,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    7.99,
+    11.22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.36,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 0.69,
+   "style": "roll"
+  },
+  {
+   "t": 9.11,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    6.01,
+    9.81
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.89,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    5.8,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.7,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk2",
+   "flight": 0.85,
+   "style": "throw",
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 12.85,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    9.6,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.48,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.2,
+    12.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.72,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.4,
+    4.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.7,
+   "type": "pass",
+   "from": "gk2",
+   "to": "n1",
+   "flight": 0.59,
+   "style": "roll"
+  },
+  {
+   "t": 16.4,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    6,
+    11.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.29,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.3,
+    9.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.94,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "roll"
+  },
+  {
+   "t": 19.85,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    4.2,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 21.6,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    5.2,
+    12.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 24.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Hands warm before anything hits the ground. Bad first catches set the tone for the session.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Quick feet through the cones, then out and set facing the server.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Catches at the chest and above the head, then rolled to each side in turn, five each side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.75,
+   "text": "Finish with gentle dives from kneeling, both sides, served to the hands.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 24.5,
+   "text": "Too easy, serves arrive one bounce off the turf. Too hard, everything underarm to the chest.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.99
+}

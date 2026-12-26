@@ -1,0 +1,477 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    8.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    9.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    10.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    11.8
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13.1,
+    4.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11.3,
+    4.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9.5,
+    4.2
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    7.7,
+    4.2
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    5.9,
+    4.2
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    4.2,
+    4.2
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.1,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.85,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.5,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.9,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    5.9,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.95,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.3,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.7,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.05,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    4.2,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.1,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.63,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.5,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.68,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    5.9,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.73,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.3,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.78,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.7,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.83,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    4.2,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.36,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.3,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.41,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.9,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.46,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.4,
+    10.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.51,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.2,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.56,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.8,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.61,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    3.6,
+    8.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.53,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    3.6,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.61,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.3,
+    11
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 13.65,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.9,
+    11
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 13.66,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.4,
+    10.8
+   ],
+   "dur": 2,
+   "skill": "squat"
+  },
+  {
+   "t": 13.73,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.2,
+    11
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 13.78,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.8,
+    11
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 14.69,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    3.6,
+    9.6
+   ],
+   "dur": 2,
+   "skill": "squat"
+  },
+  {
+   "t": 17.78,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.2,
+    11.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.78,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    3.6,
+    9.6
+   ],
+   "dur": 2,
+   "skill": "squat"
+  },
+  {
+   "t": 17.86,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.3,
+    11
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 17.9,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.9,
+    11
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 17.98,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.2,
+    11
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 18.03,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.8,
+    11
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 19.09,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.2,
+    11.8
+   ],
+   "dur": 2,
+   "skill": "squat"
+  }
+ ],
+ "duration": 23,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A session should finish like this. Calm, kit counted, and a word about next week.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Three widths of the pitch. Jog, then side step, then walk, so the heart rate drops in stages.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Partner stretches next, hamstrings and hip flexors, twenty seconds each side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.75,
+   "text": "Count the kit in while they cool. Cones, bibs, balls, all in before anyone leaves.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23,
+   "text": "If they're still buzzing, walk another width. If time's short, stretch while you talk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.1
+}

@@ -1,0 +1,501 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 11,
+  "length": 11
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  9,
+  9
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    5.5,
+    7.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    2.5,
+    4.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.5,
+    3.4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    7.6,
+    5.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   5.75,
+   7.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.5,
+      4.44
+     ]
+    },
+    {
+     "t": 1.6,
+     "at": [
+      2.5,
+      4.44
+     ]
+    },
+    {
+     "t": 2.92,
+     "at": [
+      2.6,
+      5.84
+     ]
+    },
+    {
+     "t": 4.6,
+     "at": [
+      2.6,
+      5.84
+     ]
+    },
+    {
+     "t": 5.55,
+     "at": [
+      3.4,
+      5.54
+     ]
+    },
+    {
+     "t": 11.44,
+     "at": [
+      3.4,
+      5.54
+     ]
+    },
+    {
+     "t": 13.68,
+     "at": [
+      5.5,
+      7.34
+     ]
+    },
+    {
+     "t": 13.93,
+     "at": [
+      5.5,
+      7.34
+     ]
+    },
+    {
+     "t": 16.06,
+     "at": [
+      7.4,
+      5.54
+     ]
+    },
+    {
+     "t": 16.31,
+     "at": [
+      7.4,
+      5.54
+     ]
+    },
+    {
+     "t": 17.02,
+     "at": [
+      6.9,
+      5.54
+     ]
+    },
+    {
+     "t": 22.5,
+     "at": [
+      6.9,
+      5.54
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.5,
+    7.6
+   ],
+   "dur": 4.66,
+   "skill": "juggle"
+  },
+  {
+   "t": 1.4,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    2.6,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.4,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.4,
+    3.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.6,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.4,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.55,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.8,
+    3.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.76,
+   "type": "pass",
+   "from": "a1",
+   "to": "a4",
+   "flight": 0.4,
+   "flightStyle": "clipped",
+   "loft": 1.5
+  },
+  {
+   "t": 6.33,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.4,
+    5.5
+   ],
+   "dur": 4.66,
+   "skill": "juggle"
+  },
+  {
+   "t": 6.93,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.1,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.03,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.6,
+    5.5
+   ],
+   "dur": 4.66,
+   "skill": "juggle"
+  },
+  {
+   "t": 7.73,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.5,
+    3.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.13,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.5,
+    7.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.44,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.3,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.44,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.5,
+    7.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.44,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3.7,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.94,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    5.5,
+    3.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.93,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.5,
+    3.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.93,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.93,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.5,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.04,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    3.6,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.89,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    4.1,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.31,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.5,
+    4.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.31,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.9,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.31,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.5,
+    6.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.85,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.1,
+    5.5
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 17.27,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.5,
+    4.1
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 17.27,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.9,
+    5.5
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 17.27,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.5,
+    6.9
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A calm finish that still feels like football, which beats static stretching every time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "A circle of players keeping one ball off the floor between them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Any surface but hands. Count the team record and try to beat it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "A second ball for the older groups. Finish with a walking lap and stretches.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "If it keeps dropping, allow one bounce between touches. If they're flying, add the second ball sooner.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.8
+}

@@ -1,0 +1,284 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15.6,
+    11.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15.6,
+    14.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    11.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    14.4
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    4.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11,
+    11
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    11,
+    16
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    18,
+    13
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    4,
+    13
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11,
+   4.85
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    15.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.59
+  },
+  {
+   "t": 2.66,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    12.8,
+    12.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.64,
+   "type": "pass",
+   "from": "a2",
+   "to": "a4",
+   "flight": 0.53
+  },
+  {
+   "t": 5.33,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    16
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.49,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.49,
+   "type": "pass",
+   "from": "a4",
+   "to": "a1",
+   "flight": 1.1
+  },
+  {
+   "t": 7.76,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.01,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    15.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.91,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.59
+  },
+  {
+   "t": 10.36,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    9.2,
+    12.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.35,
+   "type": "pass",
+   "from": "a2",
+   "to": "a5",
+   "flight": 0.53
+  },
+  {
+   "t": 13.03,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    16
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.19,
+   "type": "pass",
+   "from": "a5",
+   "to": "a1",
+   "flight": 1.1
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Great midfielders know what's behind them before the ball arrives.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Ball's coming, so check behind, shout the number and go the other way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Through the gate and back to the server, then get set again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "This time they've stepped across the other way, so take your touch to the opposite side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, let the number player close you down. Too hard, step across early.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.68
+}

@@ -1,0 +1,242 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    15.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15.7,
+    15.7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  16,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14,
+    9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9,
+    6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13.75,
+   9.25
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    12.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.4,
+    9.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.42,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.94
+  },
+  {
+   "t": 3.61,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.23,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    4.6,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.38,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.89
+  },
+  {
+   "t": 6.43,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.14,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.4,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.44,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.88
+  },
+  {
+   "t": 9.28,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.4,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.29,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.63,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.89
+  },
+  {
+   "t": 11.97,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    12
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 15.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Passing with someone wandering through makes you check before you kick.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Take a touch while they cross, and slide it through behind them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Keep the count going, and pick your moment every time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "That's three, so swap over and carry straight on.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.5,
+   "text": "Too easy, let the mover stop in the way. Too hard, make them walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.64
+}

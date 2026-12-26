@@ -1,0 +1,323 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "pole",
+   "at": [
+    20.6,
+    8
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    14,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -13.5,
+  -65,
+  41.5,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15,
+    12
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    13.5,
+    4.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    11,
+    4.2
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    25
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   14,
+   16.55
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11.6,
+      15.6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22.1,
+    9.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13,
+    24.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.8,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.81,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21.2,
+    6.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.2,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.6,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14.6,
+    24.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.78,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.2,
+    10.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    21.2,
+    6.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14,
+    25
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.1,
+    14.15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.82,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22.1,
+    9.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.82,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.4,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.84,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.1,
+    10.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 13.85,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    26
+   ],
+   "deadBall": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 15.6,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.2,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.12,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    13.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.08,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    21,
+    6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 19.09,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.6,
+    7
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 23,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Nobody takes a big penalty with fresh legs and a quiet heart.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Go hard round the pole and back, so your heart's really thumping.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Now walk, let one long breath go, and look at nothing but the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.75,
+   "text": "Same corner you picked at the start, struck clean and low.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23,
+   "text": "Too easy, go round twice. Too hard, bring the pole closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.24
+}

@@ -1,0 +1,509 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    10,
+    13
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    13
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  16,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    12
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    9,
+    6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    13,
+    6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.16,
+   6.31
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "d2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      6.09
+     ]
+    },
+    {
+     "t": 7.01,
+     "at": [
+      5,
+      6.09
+     ]
+    },
+    {
+     "t": 8.89,
+     "at": [
+      6,
+      9.48
+     ]
+    },
+    {
+     "t": 9.14,
+     "at": [
+      6,
+      9.48
+     ]
+    },
+    {
+     "t": 11.07,
+     "at": [
+      9,
+      11.69
+     ]
+    },
+    {
+     "t": 11.32,
+     "at": [
+      9,
+      11.69
+     ]
+    },
+    {
+     "t": 13.16,
+     "at": [
+      8.8,
+      15.08
+     ]
+    },
+    {
+     "t": 13.41,
+     "at": [
+      8.8,
+      15.08
+     ]
+    },
+    {
+     "t": 15.57,
+     "at": [
+      4.2,
+      15.08
+     ]
+    },
+    {
+     "t": 15.82,
+     "at": [
+      4.2,
+      15.08
+     ]
+    },
+    {
+     "t": 18.95,
+     "at": [
+      3.6,
+      6.68
+     ]
+    },
+    {
+     "t": 21.5,
+     "at": [
+      3.6,
+      6.68
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "d3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      13,
+      6.09
+     ]
+    },
+    {
+     "t": 12.12,
+     "at": [
+      13,
+      6.09
+     ]
+    },
+    {
+     "t": 13.62,
+     "at": [
+      11.6,
+      8.48
+     ]
+    },
+    {
+     "t": 13.629999999999999,
+     "at": [
+      11.6,
+      8.48
+     ]
+    },
+    {
+     "t": 14.8,
+     "at": [
+      10.2,
+      9.98
+     ]
+    },
+    {
+     "t": 18.25,
+     "at": [
+      10.2,
+      9.98
+     ]
+    },
+    {
+     "t": 19.84,
+     "at": [
+      11.8,
+      8.29
+     ]
+    },
+    {
+     "t": 21.5,
+     "at": [
+      11.8,
+      8.29
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    6
+   ],
+   "dur": 5.58,
+   "skill": "insides"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    13,
+    6
+   ],
+   "dur": 11.02,
+   "skill": "insides"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    10.5,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.7,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.53,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    10,
+    10.7
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 4.1,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 4.38,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.44,
+   "type": "pass",
+   "from": "a1",
+   "to": "d1",
+   "flight": 0.4
+  },
+  {
+   "t": 7.01,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.71,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    9,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.81,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.8,
+    12.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.14,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.71,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    4.6
+   ],
+   "dur": 2.18,
+   "skill": "insides"
+  },
+  {
+   "t": 11.32,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8.8,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.66,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.6,
+    11.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.12,
+   "type": "dribble",
+   "player": "d3",
+   "to": [
+    11.6,
+    8.4
+   ],
+   "gait": "jog",
+   "newBall": true
+  },
+  {
+   "t": 12.86,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.4,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.41,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    4.2,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.62,
+   "type": "dribble",
+   "player": "d3",
+   "to": [
+    10.2,
+    9.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.81,
+    10.82
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.82,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    3.6,
+    6.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.13,
+   "type": "tackle",
+   "player": "a1",
+   "from": "d3"
+  },
+  {
+   "t": 18.15,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.6,
+    10.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.25,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11.8,
+    8.2
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Brave knights stay on their toes and wait for the dragon.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.25,
+   "text": "Ooh, that dragon's lost the ball, so pounce on it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "This one's sneaky and slips through the gate while you're off to one side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13,
+   "text": "Back in the middle, knight, and win this one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, send two dragons together. Too hard, make the gate narrower.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.26
+}

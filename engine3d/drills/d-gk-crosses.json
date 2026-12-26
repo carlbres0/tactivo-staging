@@ -1,0 +1,304 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 36,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    18,
+    22
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  34,
+  22
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    18,
+    21.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    10.4,
+    20.8
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    31,
+    16.8
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    5,
+    16.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   30.67,
+   16.91
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      16.99
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      5,
+      16.99
+     ]
+    },
+    {
+     "t": 2.32,
+     "at": [
+      5.6,
+      15.39
+     ]
+    },
+    {
+     "t": 4.01,
+     "at": [
+      5.6,
+      15.39
+     ]
+    },
+    {
+     "t": 5.54,
+     "at": [
+      5,
+      16.99
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      5,
+      16.99
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    5.6,
+    15.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    19.4,
+    16.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.28,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 4.01,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    17,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.01,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    30,
+    15.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.01,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    5,
+    16.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.75,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 1.34,
+   "style": "roll"
+  },
+  {
+   "t": 9.59,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    16.2,
+    16.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.9,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    24.6,
+    19.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.98,
+   "type": "pass",
+   "from": "n2",
+   "to": "gk2",
+   "flight": 1.56,
+   "newBall": true,
+   "deflect": {
+    "to": [
+     28,
+     7
+    ],
+    "style": "lofted"
+   },
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 12.71,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    30.8,
+    16.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.34,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    18.6,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.51,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    10.4,
+    20.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Decision beats technique. A loud early keeper's claims balls that hesitant hands never reach.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Crosses from alternate channels. The keeper starts on the line and attacks the ball at its highest point.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Call it early and loud, keeper's, before moving.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Catch above the head, knee raised, land balanced. Can't catch it clean, punch with two fists.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, one attacker challenging shoulder to shoulder, then two. Too hard, floated hand serves from the edge.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.76
+}

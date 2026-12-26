@@ -1,0 +1,509 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 42
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    17,
+    42
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  32,
+  42
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    21,
+    6
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18,
+    10
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    27.6,
+    16
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    13.4,
+    17
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6,
+    16
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    24,
+    23.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    17.6,
+    25.4
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    11,
+    24.4
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    17,
+    41
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   20.79,
+   6.28
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    28.2,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.6,
+    19.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.4,
+    18.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    24.4,
+    25
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    18.4,
+    27
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11.4,
+    26.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.16,
+    12.98
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.12,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.78
+  },
+  {
+   "t": 3.06,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15,
+    24.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.06,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.8,
+    24.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    28.6,
+    22.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.22,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.36,
+   "stride": 5.75
+  },
+  {
+   "t": 4.32,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    24.4,
+    28.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.32,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    19.2,
+    30.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.32,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11.6,
+    30
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.69,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.6,
+    21.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.72,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.2,
+    31.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.75,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    28.4,
+    26.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.85,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    17.8,
+    40.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.41,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23.73,
+    31.42
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.49,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    20.4,
+    35.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.52,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11.4,
+    35
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.74,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    26,
+    31.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.59,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.8,
+    33
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.58,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    24.6,
+    33.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.65,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.6,
+    34.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.15,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.6,
+    26.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.43,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.04
+  },
+  {
+   "t": 10.53,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17.9,
+    37.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.53,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    12.4,
+    36.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.87,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    17,
+    42
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 10.97,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23,
+    36
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.63,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11,
+    38
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.63,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20,
+    30
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 15,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Counters die on the second pass. The first is instinct, the second makes the goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "You serve into the deepest attacker, and four break against three recovering defenders.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "First pass goes forward. The winger's first touch attacks the outside shoulder.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Shot away inside twelve seconds or the defenders win the round. Rotate every three waves.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Too easy, one defender starts goal side as a sweeper. Too hard, defenders start deeper.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.98
+}

@@ -1,0 +1,513 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 38,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    19,
+    22
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  36,
+  22
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    19,
+    21.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    22.4,
+    16.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    15.6,
+    16.6
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    23.4,
+    12.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    15,
+    12.6
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    31.6,
+    17.6
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    4.5,
+    14
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   31.26,
+   17.7
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.5,
+      14.21
+     ]
+    },
+    {
+     "t": 4.01,
+     "at": [
+      4.5,
+      14.21
+     ]
+    },
+    {
+     "t": 5.33,
+     "at": [
+      4.4,
+      15.61
+     ]
+    },
+    {
+     "t": 9.86,
+     "at": [
+      4.4,
+      15.61
+     ]
+    },
+    {
+     "t": 11.76,
+     "at": [
+      6,
+      18.21
+     ]
+    },
+    {
+     "t": 18.5,
+     "at": [
+      6,
+      18.21
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22.6,
+    14.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.4,
+    14.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23.4,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17.2,
+    18.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    20.4,
+    16.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.28,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 4.01,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.4,
+    15.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.01,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22.2,
+    18.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.01,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15.4,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.71,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 1.41,
+   "style": "roll"
+  },
+  {
+   "t": 5.81,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    24,
+    11.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.81,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.4,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.62,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21.6,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.62,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14.6,
+    16.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.62,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    23.2,
+    10.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.62,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    11.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.86,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    18,
+    20.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.86,
+   "type": "dribble",
+   "player": "n2",
+   "to": [
+    6,
+    18
+   ],
+   "gait": "jog",
+   "newBall": true
+  },
+  {
+   "t": 11.76,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.2,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.76,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.76,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19.4,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.76,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.32,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    16.6,
+    20.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.32,
+   "type": "pass",
+   "from": "n2",
+   "to": "d2",
+   "flight": 0.95
+  },
+  {
+   "t": 13.27,
+   "type": "shoot",
+   "player": "d2",
+   "at": [
+    9,
+    5
+   ],
+   "flight": 1.43,
+   "flightStyle": "ground",
+   "firstTime": true
+  },
+  {
+   "t": 13.57,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18.6,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.76,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    19,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.11,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.12,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15.6,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.2,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    23.4,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.09,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22.4,
+    16.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 18.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Call it and don't come, and the defenders learn to ignore you. Mean it every time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two attackers and two defenders contest every cross with the keeper live.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "The keeper's call is binding. Defenders obey keeper's or away.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.75,
+   "text": "Deliveries mix near post, far post and the six yard line. Twelve crosses, alternating wings.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.5,
+   "text": "Too easy, three attackers against two defenders. Too hard, one attacker only.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.56
+}

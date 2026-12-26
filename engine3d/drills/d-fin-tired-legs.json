@@ -1,0 +1,342 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "pole",
+   "at": [
+    13.6,
+    8.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    14,
+    22
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  26,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    16,
+    14
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5.5,
+    13
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    22.5,
+    13
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    7,
+    5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    21.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   5.85,
+   13.03
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      22.5,
+      13.15
+     ]
+    },
+    {
+     "t": 19.53,
+     "at": [
+      22.5,
+      13.15
+     ]
+    },
+    {
+     "t": 20.57,
+     "at": [
+      22.5,
+      14.15
+     ]
+    },
+    {
+     "t": 24.5,
+     "at": [
+      22.5,
+      14.15
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.9,
+      13
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.2,
+    8.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.5,
+    6.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.68,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.6,
+    7
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.57,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    14.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.01,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.06
+  },
+  {
+   "t": 8.47,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    22
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 10.07,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.5,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    7.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 13.18,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.2,
+    8.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 15.18,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    14.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 17.58,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.96,
+   "newBall": true
+  },
+  {
+   "t": 17.94,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    22
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 19.53,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.5,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.53,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22.5,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.69,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.5,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.93,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    16,
+    14
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 24.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your technique only counts if it survives heavy legs.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Sprint round the pole and get your eyes up for the pass.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "No breather, so turn straight round and go again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.75,
+   "text": "Legs are heavy now, so keep your body over it and pick a corner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 24.5,
+   "text": "Too easy, add a third shot. Too hard, let them jog and take a touch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.88
+}

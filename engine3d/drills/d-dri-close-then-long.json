@@ -1,0 +1,339 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 36
+ },
+ "equipment": [
+  {
+   "type": "pole",
+   "at": [
+    13,
+    12
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    11,
+    12
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    12,
+    36
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  36
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12,
+    6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    7,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    12,
+    3.2
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    7,
+    3.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11.97,
+   6.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      12,
+      3.31
+     ]
+    },
+    {
+     "t": 5.3,
+     "at": [
+      12,
+      3.31
+     ]
+    },
+    {
+     "t": 7.16,
+     "at": [
+      12,
+      5.51
+     ]
+    },
+    {
+     "t": 14.65,
+     "at": [
+      12,
+      5.51
+     ]
+    },
+    {
+     "t": 15.42,
+     "at": [
+      12,
+      6.11
+     ]
+    },
+    {
+     "t": 19.5,
+     "at": [
+      12,
+      6.11
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.7,
+    9.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.89,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.24,
+    11.35
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.87,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.62,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12.8,
+    31
+   ],
+   "flight": 1.7,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 5.72,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.2,
+    24
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.47,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.8,
+    30
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.06,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 11.17,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.2,
+    26.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.18,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12,
+    36
+   ]
+  },
+  {
+   "t": 13.28,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.8,
+    28.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.65,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.65,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.93,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    25
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.99,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.5,
+    25
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Open grass is wasted on players who only know little touches.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Soft little touches take you through the gate without a clatter.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "Now smash it into the space and chase like your bus is leaving.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.25,
+   "text": "Slot it home before the defender gets back, then the next pair goes.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, move the defender closer. Too hard, make the defender jog.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.21
+}

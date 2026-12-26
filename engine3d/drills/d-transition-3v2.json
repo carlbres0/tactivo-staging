@@ -1,0 +1,515 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    30
+   ],
+   "width": 3,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    12,
+    0
+   ],
+   "width": 3,
+   "facing": "n"
+  }
+ ],
+ "area": [
+  2,
+  0,
+  22,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12,
+    7.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    18.4,
+    8.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.6,
+    8.6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13.6,
+    17.4
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    9.6,
+    19.4
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    3,
+    17.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11.98,
+   7.75
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.6,
+      18.6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.6,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    20
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.6,
+    13.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.4,
+    17.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10.4,
+    21.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.01,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.92
+  },
+  {
+   "t": 4.11,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15.8,
+    22.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.11,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.6,
+    25.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.11,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    3.4,
+    17.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.53,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.2,
+    24.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.2,
+    16.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.88,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.08
+  },
+  {
+   "t": 6.98,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.6,
+    26.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.36,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    12,
+    30
+   ],
+   "firstTime": true
+  },
+  {
+   "t": 7.47,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    2.85,
+    18.17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.13,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.6,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.36,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10,
+    21.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.74,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.4,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.89,
+   "type": "pass",
+   "from": "d3",
+   "to": "d1",
+   "flight": 1.16,
+   "stride": 10.23,
+   "newBall": true
+  },
+  {
+   "t": 9.11,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.4,
+    22.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.22,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    7.2,
+    7.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.23,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    13.4,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.26,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17,
+    8.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.27,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.2,
+    7.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.83,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9.4,
+    16.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3,
+    18.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.89,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.2,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.46,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.8,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.5,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9.6,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.92,
+   "type": "pass",
+   "from": "d1",
+   "to": "d3",
+   "flight": 0.78
+  },
+  {
+   "t": 14.1,
+   "type": "shoot",
+   "player": "d3",
+   "at": [
+    12,
+    0
+   ],
+   "firstTime": true
+  },
+  {
+   "t": 14.15,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.8,
+    5.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.87,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.2,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    4.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.46,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.2,
+    9.4
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 18.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Transition is the whole game, and this drill is nothing else.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Three attack two, a goal at each end.",
+   "hold": 2.47,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "The instant that attack ends, the two defenders break the other way and the next wave joins them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Lose it and you recover straight away, the counter's live immediately.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Finish inside ten seconds or the wave is dead. Score by team.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.5,
+   "text": "Too easy, one attacker tracks back to make it four on three. Too hard, pause between waves.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.06
+}

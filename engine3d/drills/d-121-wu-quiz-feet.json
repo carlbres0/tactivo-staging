@@ -1,0 +1,286 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 10,
+  "length": 10
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    3.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.5,
+    3.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    6.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.5,
+    6.5
+   ]
+  }
+ ],
+ "area": [
+  3.5,
+  3.5,
+  6.5,
+  6.5
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    5.5,
+    4.7
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.39,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   5.16,
+   4.77
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.5,
+    4.7
+   ],
+   "dur": 3.1,
+   "skill": "taps"
+  },
+  {
+   "t": 1.6,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.79,
+    5.79
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.9,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.7,
+    5.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.5,
+    4.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.51,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.5,
+    4.9
+   ],
+   "dur": 3.1,
+   "skill": "taps"
+  },
+  {
+   "t": 5.86,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.9,
+    4.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.91,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.3,
+    5.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.41,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.9,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.67,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.7,
+    5.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.51,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.7,
+    4.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.35,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.9,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.34,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.9,
+    4.4
+   ],
+   "dur": 3.1,
+   "skill": "taps"
+  },
+  {
+   "t": 12.89,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3,
+    4.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.44,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.3,
+    4.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.69,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.9,
+    4.4
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     5,
+     5
+    ],
+    "w": 3,
+    "h": 3,
+    "color": "technical",
+    "label": "Quiz box"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Divided attention is match reality. This is chatting while the world presses you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "They do steady toe taps while you fire easy quiz questions.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "Maths, football, favourites. The feet never pause for the brain.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "A stalled answer or stalled feet resets the streak. Best streak of the day gets written down.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, answers inside three taps and sole rolls. Too hard, pause the questions when the feet wobble.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.6
+}

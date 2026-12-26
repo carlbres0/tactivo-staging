@@ -1,0 +1,359 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 30,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "mannequin",
+   "at": [
+    16.6,
+    15.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    15,
+    15.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    13.4,
+    15.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    15,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  28,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 2,
+   "start": [
+    24.5,
+    9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15,
+    8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.5,
+    9
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    15,
+    22.8
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   24.15,
+   8.96
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14.2,
+      7.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    9.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.25,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.95
+  },
+  {
+   "t": 1.35,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    16.6,
+    22.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.37,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    23,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.52,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.7
+  },
+  {
+   "t": 5.09,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    9,
+    11.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.19,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13.4,
+    22.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.85,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.15,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    15,
+    24
+   ],
+   "outcome": "save"
+  },
+  {
+   "t": 7.65,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    23,
+    9.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.07,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22,
+    10.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.07,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    9.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.99,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.6,
+    7.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.79,
+   "newBall": true
+  },
+  {
+   "t": 13.96,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.96,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.66,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    20.4,
+    12.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.75,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    16.6,
+    22.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.95,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    15,
+    24
+   ],
+   "outcome": "save"
+  },
+  {
+   "t": 17.25,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    8.2
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Shots are hardest to stop when you only see them late.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The ball's hidden, so shuffle until you find it again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "It pops out wide, so shuffle over and be set for the strike.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13,
+   "text": "Same to the other side. Find it, set and save.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, strike it first time. Too hard, take a mannequin away.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 6.38
+}

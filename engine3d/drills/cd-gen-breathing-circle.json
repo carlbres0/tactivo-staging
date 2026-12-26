@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  16,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5.5,
+    5.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    5.5,
+    12.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    9,
+    14
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    12.5,
+    12.5
+   ]
+  },
+  {
+   "id": "a7",
+   "team": "white",
+   "number": 7,
+   "start": [
+    14,
+    9
+   ]
+  },
+  {
+   "id": "a8",
+   "team": "white",
+   "number": 8,
+   "start": [
+    12.5,
+    5.5
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    15,
+    2.8
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    12.6,
+    2.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    6.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.9,
+    6.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.1,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.9,
+    11.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9,
+    11.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    11.1,
+    11.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    11.9,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    11.1,
+    6.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.08,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10.8,
+    2.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.78,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.9,
+    6.9
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 4.78,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.9,
+    11.1
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 4.78,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    11.1,
+    11.1
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 4.78,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    11.1,
+    6.9
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 4.87,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    6.1
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 4.87,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.1,
+    9
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 4.87,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9,
+    11.9
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 4.87,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    11.9,
+    9
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 4.91,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.2,
+    2.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.64,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.4,
+    2.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.56,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    3.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.56,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.56,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3.4,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.56,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.56,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9,
+    14.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.56,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    13,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.56,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    14.6,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.56,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    13,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.81,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.8,
+    3.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.99,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.5,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.99,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.5,
+    12.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.99,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    12.5,
+    12.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.99,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    12.5,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    4.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.1,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9,
+    13.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    13.9,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.84,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.4,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.09,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.5,
+    5.5
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 13.09,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.5,
+    12.5
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 13.09,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    12.5,
+    12.5
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 13.09,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    12.5,
+    5.5
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 13.09,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    4.1
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 13.09,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.1,
+    9
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 13.09,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9,
+    13.9
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 13.09,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    13.9,
+    9
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Slow breathing tells your body the running is over for today.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.75,
+   "text": "Walk in gently, all together, like you've got all day.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "Stop there, let a big long breath out, and do your first stretch.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "Back out you go, nice and slow, ready for the next stretch.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, a player leads the next stretch. Too hard, hold a mate's shoulder.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.25
+}

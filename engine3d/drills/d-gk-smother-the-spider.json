@@ -1,0 +1,337 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11,
+    5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    17,
+    5
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    11,
+    18
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  18
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    11,
+    17.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    11,
+    6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    17,
+    6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11,
+   6.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "d2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      17,
+      6.11
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      17,
+      6.11
+     ]
+    },
+    {
+     "t": 2.12,
+     "at": [
+      17,
+      7.51
+     ]
+    },
+    {
+     "t": 5.24,
+     "at": [
+      17,
+      7.51
+     ]
+    },
+    {
+     "t": 6.86,
+     "at": [
+      15.6,
+      8.71
+     ]
+    },
+    {
+     "t": 10.22,
+     "at": [
+      15.6,
+      8.71
+     ]
+    },
+    {
+     "t": 12.35,
+     "at": [
+      17,
+      6.51
+     ]
+    },
+    {
+     "t": 15.28,
+     "at": [
+      17,
+      6.51
+     ]
+    },
+    {
+     "t": 18.09,
+     "at": [
+      15,
+      9.51
+     ]
+    },
+    {
+     "t": 19.5,
+     "at": [
+      15,
+      9.51
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    11,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11,
+    15.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.57,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    11,
+    12.8
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 5.14,
+   "type": "collect",
+   "player": "gk"
+  },
+  {
+   "t": 5.24,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15.6,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.42,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.2,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.13,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.5,
+    8.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.12,
+   "type": "pass",
+   "from": "gk",
+   "to": "d1",
+   "flight": 0.81,
+   "style": "roll"
+  },
+  {
+   "t": 10.22,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.13,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    7,
+    5.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.27,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11.4,
+    16
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.28,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    15,
+    9.4
+   ],
+   "gait": "walk",
+   "newBall": true
+  },
+  {
+   "t": 16.83,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11.8,
+    16.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Treat the ball like a spider that must not get past you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "That touch has run away from them, so this is your moment.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "Stay low, stretch out long and clamp both hands on it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Up you get, roll it back and be ready for the next one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, the attacker can jog. Too hard, stop the ball for the keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.29
+}

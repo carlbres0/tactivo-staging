@@ -1,0 +1,267 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    13.1,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.9,
+    14
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    11,
+    22
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -14,
+  -58,
+  36,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15.3,
+    3.4
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    11.4,
+    21
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   14.1,
+   6
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7.9,
+      6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11,
+    20.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.23,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    11,
+    22
+   ],
+   "deadBall": true,
+   "corner": "left",
+   "curl": "in",
+   "outcome": "beaten"
+  },
+  {
+   "t": 4.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.1,
+    3.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.46,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11.4,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.54,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.25,
+    5.55
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.76,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    11,
+    22
+   ],
+   "newBall": true,
+   "corner": "right",
+   "curl": "in",
+   "outcome": "beaten"
+  },
+  {
+   "t": 10.84,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.2,
+    3.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.84,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.8,
+    20.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.57,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.7,
+    5.55
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    11,
+    22
+   ],
+   "newBall": true,
+   "corner": "right",
+   "curl": "in",
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     5.8,
+     10.8
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 17.9,
+   "type": "collect",
+   "player": "a1"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The routine is the drill. The ritual is what survives match day nerves.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "A two cone wall where a real wall would stand. You keep goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Three spots. Centre and the two wall edges, each with its own technique.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.75,
+   "text": "Five kicks a spot, and the routine never changes. Place, breathe, look, strike.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.75,
+   "text": "Track the count across sessions.",
+   "hold": 2.13,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, you call a corner as the run up starts. Too hard, closer spots, no keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 12.72
+}

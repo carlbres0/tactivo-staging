@@ -1,0 +1,409 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 12
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  12,
+  10
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    4
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    9,
+    8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    4
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    5,
+    8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9,
+   6
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.42,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.42,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.42,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.42,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.13,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.13,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.13,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.92,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.92,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.92,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.92,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.48,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.53,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 7.63,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.97,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.2,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.85,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.08,
+    7.39
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.35,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.94,
+   "type": "tackle",
+   "player": "d1",
+   "from": "a1"
+  },
+  {
+   "t": 12.53,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.92,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.95,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    7.6,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.1,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.48,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.66,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    4
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Block tackles are a push through, not a swing. Groove it slowly first.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pairs, one ball between two. On your call, both step in and block.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Inside of the foot, ankle locked, weight over the ball, knee bent, other arm out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "Five slow reps, then a notch faster each round.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "Last round, the carrier dribbles in and the defender times a real block.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, the carrier can feint once. Too hard, a still ball, block against resistance.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.2
+}

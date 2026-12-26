@@ -1,0 +1,301 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 32
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  20,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    24
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    26
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    17,
+    10
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    10,
+    4.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10.28,
+   4.72
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "d2",
+   "to": "d1",
+   "flight": 0.89
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    16.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.96,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    17.2,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.06,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.8,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.46,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.11,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    18,
+    24.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.45,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.8,
+    25.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.45,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    25
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.96,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.9,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.04,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.14,
+    25.01
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.59,
+   "type": "tackle",
+   "player": "a1",
+   "from": "d1"
+  },
+  {
+   "t": 10.69,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12,
+    17.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.31,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.5,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.6,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.5,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.7,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    16.5,
+    26
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.78,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.74
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     5,
+     16
+    ],
+    "w": 6,
+    "h": 28,
+    "color": "technical",
+    "label": "Middle"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The touchline never gets tired of helping a full-back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Get out fast, then stay inside and offer them the line.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Keep running with them, the pitch is getting smaller for them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "Now close the gap, take it and find your mate inside.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, take the cover player away. Too hard, make the winger jog.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.6
+}

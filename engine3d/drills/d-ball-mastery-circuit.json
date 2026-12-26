@@ -1,0 +1,706 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.7,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.7,
+    11.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    11.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    11.7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  12
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    5.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    5.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    5,
+    10
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.13,
+   5.18
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      5.56
+     ]
+    },
+    {
+     "t": 3.8,
+     "at": [
+      5,
+      5.56
+     ]
+    },
+    {
+     "t": 5.08,
+     "at": [
+      4.4,
+      4.06
+     ]
+    },
+    {
+     "t": 10.86,
+     "at": [
+      4.4,
+      4.06
+     ]
+    },
+    {
+     "t": 12.21,
+     "at": [
+      5.2,
+      5.66
+     ]
+    },
+    {
+     "t": 12.46,
+     "at": [
+      5.2,
+      5.66
+     ]
+    },
+    {
+     "t": 14.72,
+     "at": [
+      4.7,
+      4.16
+     ]
+    },
+    {
+     "t": 22,
+     "at": [
+      4.7,
+      4.16
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9,
+      10.06
+     ]
+    },
+    {
+     "t": 3.8,
+     "at": [
+      9,
+      10.06
+     ]
+    },
+    {
+     "t": 5.08,
+     "at": [
+      9.6,
+      8.56
+     ]
+    },
+    {
+     "t": 10.86,
+     "at": [
+      9.6,
+      8.56
+     ]
+    },
+    {
+     "t": 12.21,
+     "at": [
+      8.8,
+      10.16
+     ]
+    },
+    {
+     "t": 12.46,
+     "at": [
+      8.8,
+      10.16
+     ]
+    },
+    {
+     "t": 14.72,
+     "at": [
+      9.3,
+      8.66
+     ]
+    },
+    {
+     "t": 22,
+     "at": [
+      9.3,
+      8.66
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      10.06
+     ]
+    },
+    {
+     "t": 3.8,
+     "at": [
+      5,
+      10.06
+     ]
+    },
+    {
+     "t": 5.08,
+     "at": [
+      4.4,
+      8.56
+     ]
+    },
+    {
+     "t": 10.86,
+     "at": [
+      4.4,
+      8.56
+     ]
+    },
+    {
+     "t": 12.21,
+     "at": [
+      5.2,
+      10.16
+     ]
+    },
+    {
+     "t": 12.46,
+     "at": [
+      5.2,
+      10.16
+     ]
+    },
+    {
+     "t": 14.72,
+     "at": [
+      4.7,
+      8.66
+     ]
+    },
+    {
+     "t": 22,
+     "at": [
+      4.7,
+      8.66
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    5.5
+   ],
+   "dur": 2.5,
+   "skill": "taps"
+  },
+  {
+   "t": 0.9,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    5.5
+   ],
+   "dur": 2.5,
+   "skill": "taps"
+  },
+  {
+   "t": 0.9,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5,
+    10
+   ],
+   "dur": 2.5,
+   "skill": "taps"
+  },
+  {
+   "t": 1,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    10
+   ],
+   "dur": 2.5,
+   "skill": "taps"
+  },
+  {
+   "t": 3.6,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.6,
+    4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.4,
+    4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.6,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.4,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.13,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.6,
+    4
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 5.33,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.4,
+    4
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 5.33,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.6,
+    8.5
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 5.33,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.4,
+    8.5
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 8.18,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.6,
+    4
+   ],
+   "dur": 2.18,
+   "skill": "insides"
+  },
+  {
+   "t": 8.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.4,
+    4
+   ],
+   "dur": 2.18,
+   "skill": "insides"
+  },
+  {
+   "t": 8.38,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.6,
+    8.5
+   ],
+   "dur": 2.18,
+   "skill": "insides"
+  },
+  {
+   "t": 8.38,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.4,
+    8.5
+   ],
+   "dur": 2.18,
+   "skill": "insides"
+  },
+  {
+   "t": 10.66,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.8,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.86,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.2,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.86,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.8,
+    10.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.86,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.2,
+    10.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.31,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.3,
+    4.1
+   ],
+   "gait": "jog",
+   "skill": "dragback"
+  },
+  {
+   "t": 12.46,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.7,
+    4.1
+   ],
+   "dur": 2.26,
+   "skill": "dragback",
+   "gait": "jog"
+  },
+  {
+   "t": 12.46,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.3,
+    8.6
+   ],
+   "dur": 2.26,
+   "skill": "dragback",
+   "gait": "jog"
+  },
+  {
+   "t": 12.46,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.7,
+    8.6
+   ],
+   "dur": 2.26,
+   "skill": "dragback",
+   "gait": "jog"
+  },
+  {
+   "t": 14.82,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.3,
+    4.1
+   ],
+   "dur": 4.66,
+   "skill": "juggle"
+  },
+  {
+   "t": 14.97,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.7,
+    4.1
+   ],
+   "dur": 1.9,
+   "skill": "taps"
+  },
+  {
+   "t": 14.97,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.3,
+    8.6
+   ],
+   "dur": 1.1,
+   "skill": "stepover"
+  },
+  {
+   "t": 14.97,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.7,
+    8.6
+   ],
+   "dur": 1.1,
+   "skill": "stepover"
+  },
+  {
+   "t": 16.32,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.3,
+    8.6
+   ],
+   "dur": 3.1,
+   "skill": "taps"
+  },
+  {
+   "t": 16.32,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.7,
+    8.6
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 17.12,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.7,
+    4.1
+   ],
+   "dur": 2.18,
+   "skill": "insides"
+  },
+  {
+   "t": 19.55,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.7,
+    4.1
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Eyes up for the last ten seconds of every round. Mastery counts when they can see.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Ball each. Forty five seconds a move, fifteen seconds rest.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Toe taps, sole rolls, inside outside, V drags. Both feet, every move.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "Count the touches and beat your own score each round.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Last round is freestyle. Any combination, biggest touch count wins.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, do each move travelling across the box. Too hard, halve the tempo, call the rhythm.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.93
+}

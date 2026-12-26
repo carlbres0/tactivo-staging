@@ -1,0 +1,493 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 27
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    21,
+    4.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15,
+    4.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9,
+    4.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3,
+    4.8
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    12,
+    27
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  27
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12,
+    3.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    17.8,
+    3.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6.2,
+    3.4
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    12.6,
+    15.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    9.6,
+    20
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    26.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   12,
+   3.75
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      13.6,
+      4.2
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.2,
+    17
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.8,
+    17.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    9.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.2,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.71,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.9
+  },
+  {
+   "t": 4.81,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.2,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.81,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.4,
+    20.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.01,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12,
+    27
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     9.2,
+     21.8
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 5.78,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.6,
+    19.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.78,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.4,
+    13.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.74,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.4,
+    18.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.64,
+   "type": "collect",
+   "player": "a3"
+  },
+  {
+   "t": 7.74,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.4,
+    20.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.94,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.35,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.2,
+    4.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.85,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.6,
+    12.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.88,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    12,
+    27
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 11.38,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14,
+    13.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.63,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.2,
+    14.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.29,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.6,
+    6.8
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 13.37,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.8,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.39,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10.8,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.02,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    16.2,
+    11.4
+   ],
+   "flight": 0.53,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 15.24,
+   "type": "collect",
+   "player": "d1"
+  },
+  {
+   "t": 15.77,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.6,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.53,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.4,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.61,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    16.8,
+    3.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.71,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.29,
+    5.51
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19,
+    8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 17.82,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.6,
+    7
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Strikers who wait for a clean picture wait all match. This rewards the scruffy finish.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Three attackers against two and a keeper, starting from halfway.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "It ends on a goal, a held save, or the ball out. Rebounds are live, follow every shot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Defenders who win it score by dribbling back over halfway. Swap roles every three attacks.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, a recovering defender chases from behind. Too hard, three on one until attacks end in shots.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.53
+}

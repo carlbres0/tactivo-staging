@@ -1,0 +1,339 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    11.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.7,
+    11.7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  12
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10.29,
+    3.71
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    3.71,
+    3.71
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    3.71,
+    10.29
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    10.29,
+    10.29
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.29,
+    3.71
+   ],
+   "dur": 4,
+   "skill": "squat"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.71,
+    3.71
+   ],
+   "dur": 3.4,
+   "skill": "lunge"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3.71,
+    10.29
+   ],
+   "dur": 4.4,
+   "skill": "plank"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10.29,
+    10.29
+   ],
+   "dur": 3.85,
+   "skill": "hop"
+  },
+  {
+   "t": 5.2,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.01,
+    3.01
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.01,
+    10.99
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.2,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10.99,
+    3.01
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.45,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.99,
+    10.99
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.5,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3,
+    3
+   ],
+   "dur": 3.4,
+   "skill": "lunge"
+  },
+  {
+   "t": 9.5,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3,
+    11
+   ],
+   "dur": 4.4,
+   "skill": "plank"
+  },
+  {
+   "t": 9.5,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11,
+    3
+   ],
+   "dur": 4,
+   "skill": "squat"
+  },
+  {
+   "t": 9.75,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    11
+   ],
+   "dur": 3.85,
+   "skill": "hop"
+  },
+  {
+   "t": 13.9,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3,
+    7
+   ],
+   "dur": 2.52,
+   "skill": "skip"
+  },
+  {
+   "t": 13.9,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    7
+   ],
+   "dur": 2.52,
+   "skill": "skip"
+  },
+  {
+   "t": 13.9,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    3
+   ],
+   "dur": 2.52,
+   "skill": "skip"
+  },
+  {
+   "t": 14.15,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    11
+   ],
+   "dur": 2.52,
+   "skill": "skip"
+  },
+  {
+   "t": 16.67,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.01,
+    10.99
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.67,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.99,
+    3.01
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.67,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.01,
+    3.01
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.92,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.99,
+    10.99
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Muscles woken up on purpose get hurt less than muscles surprised by a rondo.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Four corners, one exercise each. Glute bridges, lunges with a twist, side planks, calf hops.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "Forty seconds of work, then jog the diagonal to the next corner. Two full circuits.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Quality over count at every station. Finish with skips into strides, twice.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, add a ball and dribble between corners. Too hard, halve the work and walk the changes.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.42
+}

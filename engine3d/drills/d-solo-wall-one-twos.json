@@ -1,0 +1,242 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 12
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    8.8,
+    5.75
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.2,
+    5.75
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.8,
+    3.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.2,
+    3.6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  10,
+  10
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7.4,
+    5.75
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.27,
+   6.08
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    6.2,
+    8.8
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     5,
+     5.75
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 2.1,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 5.16,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    6.6,
+    8.8
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     7.85,
+     5.75
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 6.47,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 8.85,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    3.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.77,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    6.7,
+    8.8
+   ],
+   "flight": 0.52,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     7.4,
+     3.6
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 11.67,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 14.12,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    6.4,
+    8.8
+   ],
+   "flight": 0.52,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     5.75,
+     3.6
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 15.74,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 18.06,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    6,
+    8.8
+   ],
+   "flight": 0.52,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     5.9,
+     3.6
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 19.67,
+   "type": "collect",
+   "player": "a1"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     6,
+     9.2
+    ],
+    "w": 6,
+    "h": 0.8,
+    "color": "technical",
+    "label": "Wall"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "No teammate is as honest as a wall. It returns exactly what it was given.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pass against the wall, take the return with one touch, play with the second.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Step the distance marks back. Twenty clean exchanges at each before moving.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.75,
+   "text": "Alternate feet every exchange. Last set one touch only, count the longest unbroken run.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, receive across the body, return with the far foot. Too hard, stop it dead each time.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ]
+}

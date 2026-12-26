@@ -1,0 +1,332 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 13,
+  "length": 12
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    8.6,
+    5.3
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  11,
+  10
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7.2,
+    5.35
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.6,
+    4.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.2,
+   5.7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.4,
+    5.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.2,
+    8.4
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     7.2,
+     5.35
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 2.1,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 2.47,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.8,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.8,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.2,
+    8.4
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     7.2,
+     5.35
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 5.77,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.4,
+    5.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.12,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 7.57,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.2,
+    8.4
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     7.2,
+     5.35
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 8.54,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.8,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.89,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 10.34,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.2,
+    8.4
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     7.2,
+     5.35
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 11.01,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.8,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.66,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 13.11,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    5.7,
+    8.4
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     4.2,
+     5.35
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 13.33,
+   "type": "collect",
+   "player": "n1"
+  },
+  {
+   "t": 13.96,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.1,
+    5.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 16.07,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.4
+  },
+  {
+   "t": 16.92,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.79,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.1,
+    8.4
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     7.1,
+     5.3
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 18.69,
+   "type": "collect",
+   "player": "a1"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     6.5,
+     8.8
+    ],
+    "w": 7,
+    "h": 0.8,
+    "color": "technical",
+    "label": "Wall"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The wall never gives a bad serve on purpose. Every bad return is information.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "They face a wall or rebounder, you beside them keeping score and calling.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Strike, control the return, strike again. A rally, like squash with feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "You call the surface for the next control. Laces, sole, thigh.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "Longest rally of the session goes on the whiteboard.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, alternate feet every strike and beat last week's record. Too hard, catch between rallies, two touches.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.04
+}

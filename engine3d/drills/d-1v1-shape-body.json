@@ -1,0 +1,344 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 26
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  18,
+  24
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    16,
+    10
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10,
+    5.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.6,
+    3.6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    10,
+    14.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   15.72,
+   9.79
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      16.2,
+      8.2
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.4,
+    14.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.43,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.06,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.69
+  },
+  {
+   "t": 4.62,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.8,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.71,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.2,
+    14.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.94,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.99,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.4,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.09,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.6,
+    17.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.62,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.6,
+    20.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.52,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.64,
+    15.39
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.52,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.64,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    16.14,
+    8.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.65,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.6,
+    14.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.2,
+   "type": "pass",
+   "from": "n1",
+   "to": "a2",
+   "flight": 0.65,
+   "newBall": true
+  },
+  {
+   "t": 15.01,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.6,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.71,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    12.2,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.81,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.8,
+    14.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.09,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    14.6,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.19,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.4,
+    17.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.33,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.72,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    14.2,
+    20.4
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 24,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     10,
+     21.5
+    ],
+    "w": 16,
+    "h": 5,
+    "color": "technical",
+    "label": "Score here"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Every defender leaves one door a bit more open than the other.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Watch them step across while the ball's still with the server.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "You've seen the gap, so take it straight down that side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "They've stepped the other way now, so go the other way too.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 24,
+   "text": "Too easy, let the defender change late. Too hard, make the defender walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.04
+}

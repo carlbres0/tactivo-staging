@@ -1,0 +1,500 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    8.4,
+    4.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.4,
+    5.9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.4,
+    7.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.4,
+    8.7
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    7,
+    18
+   ],
+   "width": 3,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8.6,
+    2.9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11.2,
+    1.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8.43,
+   3.21
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11.2,
+      1.46
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      11.2,
+      1.46
+     ]
+    },
+    {
+     "t": 2.04,
+     "at": [
+      10.4,
+      2.46
+     ]
+    },
+    {
+     "t": 8.2,
+     "at": [
+      10.4,
+      2.46
+     ]
+    },
+    {
+     "t": 9.39,
+     "at": [
+      9.2,
+      2.26
+     ]
+    },
+    {
+     "t": 11.01,
+     "at": [
+      9.2,
+      2.26
+     ]
+    },
+    {
+     "t": 12.41,
+     "at": [
+      10.6,
+      2.86
+     ]
+    },
+    {
+     "t": 13.82,
+     "at": [
+      10.6,
+      2.86
+     ]
+    },
+    {
+     "t": 15.17,
+     "at": [
+      9.2,
+      2.46
+     ]
+    },
+    {
+     "t": 16.63,
+     "at": [
+      9.2,
+      2.46
+     ]
+    },
+    {
+     "t": 17.95,
+     "at": [
+      10.6,
+      2.66
+     ]
+    },
+    {
+     "t": 19.44,
+     "at": [
+      10.6,
+      2.66
+     ]
+    },
+    {
+     "t": 20.79,
+     "at": [
+      9.2,
+      2.26
+     ]
+    },
+    {
+     "t": 21.65,
+     "at": [
+      9.2,
+      2.26
+     ]
+    },
+    {
+     "t": 22.59,
+     "at": [
+      8.6,
+      2.86
+     ]
+    },
+    {
+     "t": 26.5,
+     "at": [
+      8.6,
+      2.86
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.4,
+    2.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.4,
+    4.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.34,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.4,
+    5.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.4,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.4,
+    7.3
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.53,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.4,
+    8.7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.69,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.4,
+    10.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.93,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    3.7,
+    10.9
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     5.3,
+     11.01
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 8.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.2,
+    2.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.29,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 10.74,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    3.7,
+    10.9
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     5.3,
+     11.01
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 11.01,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.6,
+    2.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.1,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 13.55,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    3.7,
+    10.9
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     5.3,
+     11.01
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 13.82,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.2,
+    2.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.91,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 16.36,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    3.7,
+    10.9
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     5.3,
+     11.01
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 16.63,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.6,
+    2.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.72,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 19.17,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    3.7,
+    11.6
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     5.3,
+     12.45
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 19.44,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.2,
+    2.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 20.53,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 21.65,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.6,
+    2.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 23.08,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7,
+    18
+   ],
+   "corner": "left"
+  }
+ ],
+ "duration": 26.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     3.2,
+     11
+    ],
+    "w": 0.8,
+    "h": 3.6,
+    "color": "technical",
+    "label": "Wall"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The match when there is no match. The scoreboard is the last total.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One timed circuit. Slalom the cones, five wall exchanges, finish into the chosen corner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "A missed corner or a skipped cone adds three seconds.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.75,
+   "text": "Three rounds with full rest. The total time is the score to beat.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 26.5,
+   "text": "Too easy, weaker foot only at the wall. Too hard, an untimed first round to learn the course.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.47
+}

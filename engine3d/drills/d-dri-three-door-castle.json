@@ -1,0 +1,690 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15.5,
+    9.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.5,
+    9.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.5,
+    16.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15.5,
+    16.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13.2,
+    16.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10.8,
+    16.5
+   ]
+  },
+  {
+   "type": "pole",
+   "at": [
+    13.4,
+    9.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    10.6,
+    9.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    15.5,
+    11.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    15.5,
+    14.4
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    8.5,
+    11.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    8.5,
+    14.4
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  22
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    12,
+    13.6
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    19,
+    7
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12,
+   4.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      19,
+      7.12
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      19,
+      7.12
+     ]
+    },
+    {
+     "t": 3.99,
+     "at": [
+      18.6,
+      13.12
+     ]
+    },
+    {
+     "t": 4.24,
+     "at": [
+      18.6,
+      13.12
+     ]
+    },
+    {
+     "t": 7,
+     "at": [
+      18,
+      18.12
+     ]
+    },
+    {
+     "t": 7.94,
+     "at": [
+      18,
+      18.12
+     ]
+    },
+    {
+     "t": 10.71,
+     "at": [
+      18.6,
+      13.12
+     ]
+    },
+    {
+     "t": 12.79,
+     "at": [
+      18.6,
+      13.12
+     ]
+    },
+    {
+     "t": 13.88,
+     "at": [
+      17.4,
+      13.12
+     ]
+    },
+    {
+     "t": 14.13,
+     "at": [
+      17.4,
+      13.12
+     ]
+    },
+    {
+     "t": 16.1,
+     "at": [
+      14.2,
+      13.12
+     ]
+    },
+    {
+     "t": 16.35,
+     "at": [
+      14.2,
+      13.12
+     ]
+    },
+    {
+     "t": 17.83,
+     "at": [
+      13.6,
+      15.12
+     ]
+    },
+    {
+     "t": 21.5,
+     "at": [
+      13.6,
+      15.12
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      6.12
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      5,
+      6.12
+     ]
+    },
+    {
+     "t": 3.13,
+     "at": [
+      4.4,
+      10.12
+     ]
+    },
+    {
+     "t": 3.38,
+     "at": [
+      4.4,
+      10.12
+     ]
+    },
+    {
+     "t": 7.27,
+     "at": [
+      5,
+      17.72
+     ]
+    },
+    {
+     "t": 7.94,
+     "at": [
+      5,
+      17.72
+     ]
+    },
+    {
+     "t": 10.58,
+     "at": [
+      6.2,
+      13.12
+     ]
+    },
+    {
+     "t": 12.79,
+     "at": [
+      6.2,
+      13.12
+     ]
+    },
+    {
+     "t": 15.18,
+     "at": [
+      5,
+      9.12
+     ]
+    },
+    {
+     "t": 15.5,
+     "at": [
+      5,
+      9.12
+     ]
+    },
+    {
+     "t": 17.92,
+     "at": [
+      6.4,
+      13.12
+     ]
+    },
+    {
+     "t": 18.17,
+     "at": [
+      6.4,
+      13.12
+     ]
+    },
+    {
+     "t": 19.06,
+     "at": [
+      7.2,
+      13.12
+     ]
+    },
+    {
+     "t": 21.5,
+     "at": [
+      7.2,
+      13.12
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18.6,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.4,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12,
+    10.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.38,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.6,
+    7.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.38,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    17.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.48,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.2,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.24,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.2,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.94,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18.6,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.94,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.2,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.24,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.4,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.34,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.8,
+    14.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.06,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.6,
+    7.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.14,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.79,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.4,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.79,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.07,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.2,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.17,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.2,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.2,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.27,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.6,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.5,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.4,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.8,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.9,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.6,
+    13.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.35,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.6,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.68,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.17,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.2,
+    13
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     12,
+     13
+    ],
+    "w": 7,
+    "h": 7,
+    "color": "technical",
+    "label": "Castle"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Sneaking past a guard is all about noticing where they're going.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Head for the front door and see whether the guard spots you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "That one's shut, so scoot round to the side and look.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Guard's gone across, so double back and nip inside.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, send in a second guard. Too hard, make the guard walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.33
+}

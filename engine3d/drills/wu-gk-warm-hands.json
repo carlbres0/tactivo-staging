@@ -1,0 +1,358 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15.7,
+    23.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    23.7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  16,
+  24
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    13,
+    9
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    5,
+    9
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    3.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    3.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.65,
+   9
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a1",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      13,
+      3.68
+     ]
+    },
+    {
+     "t": 2.2,
+     "at": [
+      13,
+      3.68
+     ]
+    },
+    {
+     "t": 3.25,
+     "at": [
+      13,
+      4.68
+     ]
+    },
+    {
+     "t": 6,
+     "at": [
+      13,
+      4.68
+     ]
+    },
+    {
+     "t": 7.05,
+     "at": [
+      13,
+      3.68
+     ]
+    },
+    {
+     "t": 8.92,
+     "at": [
+      13,
+      3.68
+     ]
+    },
+    {
+     "t": 9.83,
+     "at": [
+      13,
+      4.48
+     ]
+    },
+    {
+     "t": 18.22,
+     "at": [
+      13,
+      4.48
+     ]
+    },
+    {
+     "t": 19.93,
+     "at": [
+      13,
+      7.09
+     ]
+    },
+    {
+     "t": 22,
+     "at": [
+      13,
+      7.09
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "gk",
+   "to": "gk2",
+   "flight": 1,
+   "style": "roll"
+  },
+  {
+   "t": 2.2,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.35,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.9,
+   "type": "pass",
+   "from": "gk2",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 6,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    3.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.92,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    4.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.05,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    5,
+    15.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.69,
+   "type": "pass",
+   "from": "gk",
+   "to": "gk2",
+   "flight": 0.87,
+   "style": "kick"
+  },
+  {
+   "t": 13.92,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.84,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.84,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.01,
+   "newBall": true,
+   "style": "roll"
+  },
+  {
+   "t": 18.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.47,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.68,
+   "style": "throw"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Ten quiet catches now will save you a fumble on Saturday.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Roll it across, get low and scoop it in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Chest high next, thumbs together behind the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Now a gentle volley, and keep your feet moving.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, call high or low. Too hard, stand closer and still.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.4
+}

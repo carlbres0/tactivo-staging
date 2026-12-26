@@ -1,0 +1,373 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    17.5,
+    26
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    6.5,
+    26
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    19.5,
+    8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    12,
+    14.9
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    15,
+    6
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4.5,
+    8
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    11.8,
+    16.9
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   19.23,
+   8.22
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.5,
+      8.12
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      4.5,
+      8.12
+     ]
+    },
+    {
+     "t": 1.58,
+     "at": [
+      4.5,
+      8.72
+     ]
+    },
+    {
+     "t": 21,
+     "at": [
+      4.5,
+      8.72
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    15.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.5,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    14.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.05,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    8,
+    17.2
+   ],
+   "flight": 1.47,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 3.15,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.8,
+    14.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.32,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.4,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.35,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 5.19,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.73,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    7,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.33,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    14.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.63,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    6.5,
+    26
+   ]
+  },
+  {
+   "t": 9.73,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.8,
+    16.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.38,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    16,
+    17.2
+   ],
+   "flight": 1.44,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 11.48,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.2,
+    14.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.16,
+   "type": "collect",
+   "player": "a3"
+  },
+  {
+   "t": 13.45,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.49,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.54,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    17,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.44,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    17.5,
+    26
+   ]
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Not touching the ball can be the sharpest thing you do all night.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Show for it like you're going to stop it dead.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "Leave it. Let it roll across you and spin after it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Same trick from the other side, and sell it just as well.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, defender can sit off. Too hard, shout leave it early.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.62
+}

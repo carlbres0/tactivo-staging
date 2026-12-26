@@ -1,0 +1,331 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 27,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    30
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -6.5,
+  -25,
+  30.5,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18,
+    9.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    10.4,
+    11.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    21,
+    12
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    15.5,
+    14.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    11.2,
+    17.2
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    4.5,
+    16.5
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    18.6,
+    17.6
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    29
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   17,
+   11
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15,
+    16.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.2,
+    19
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    4.7,
+    18.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    17.6,
+    19
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.56,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    20
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.56,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 2.31,
+   "stride": 5.05,
+   "deadBall": true
+  },
+  {
+   "t": 2.66,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    16.4,
+    22.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.66,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    5.4,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.96,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    21,
+    20.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.04,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.4,
+    14.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.05,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    9,
+    23.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.15,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.2,
+    22.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.15,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    6,
+    24.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.15,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.4,
+    20.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.15,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    19.4,
+    25.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.79,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12,
+    30
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 8.67,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    16.4,
+    27
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 11.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Free kicks are at their best before anybody is ready.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Whistle goes, and they're strolling back having a little chat.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Don't ask anyone, just slide it in front of your runner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.5,
+   "text": "One touch towards goal, then tuck it past the keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Too easy, give a three second limit. Too hard, make defenders walk further.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.11
+}

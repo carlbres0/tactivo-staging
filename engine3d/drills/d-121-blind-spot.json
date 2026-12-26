@@ -1,0 +1,304 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.6,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.6,
+    11.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    11.6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  12
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7,
+    10.8
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    5.4,
+    11.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7,
+   10.45
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.2,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.42,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7,
+    7.6
+   ],
+   "dur": 1.9,
+   "skill": "taps"
+  },
+  {
+   "t": 5.52,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.3,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.62,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.6,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.86,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.8,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.43,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.8,
+    5
+   ],
+   "dur": 1.9,
+   "skill": "taps"
+  },
+  {
+   "t": 10.43,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.5,
+    5.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.63,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.8,
+    3.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.63,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.6,
+    3.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.23,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.5,
+    3.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.6,
+    3.6
+   ],
+   "dur": 1.9,
+   "skill": "taps"
+  },
+  {
+   "t": 16.25,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.6,
+    3.6
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  },
+  {
+   "t": 16.3,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.7,
+    4.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.45,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.8,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.74,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4,
+    4.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.94,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.2,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.13,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.9,
+    7.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Shoulder checks between touches are the score that matters. The shout only proves them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "They dribble freely in the box while you wander silently behind and beside them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "On the whistle they shout where you are. Left, right, behind. Without looking.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "Then a glance checks it. Right call scores. The dribbling never stops between whistles.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, hold up fingers at the whistle and they call the number. Too hard, stay in front.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.67
+}

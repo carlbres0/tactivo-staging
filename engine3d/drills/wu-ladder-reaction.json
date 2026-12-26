@@ -1,0 +1,385 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.6,
+    16
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    17.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.4,
+    16
+   ]
+  },
+  {
+   "type": "ladder",
+   "at": [
+    8,
+    10
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  22
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    5.2,
+    12.4
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8,
+    5.1
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    8,
+    3.2
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    9.9,
+    3
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   5.3,
+   12.07
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    12.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    6.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.4,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.5,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    3.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.43,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.08,
+    15.99
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    12.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.98,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    6.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.18,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.02,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.46,
+    16.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.54,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.2,
+    17.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.79,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.6,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.94,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    12.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.34,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    6.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3,
+    16.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.65,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.6,
+    15.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.88,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    3.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.9,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.2,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.9,
+   "type": "pass",
+   "from": "n1",
+   "to": "a3",
+   "flight": 0.55,
+   "style": "roll"
+  },
+  {
+   "t": 14.05,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    12.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.55,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    10.1,
+    20.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.99,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.4,
+    5.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     11.6,
+     16
+    ],
+    "w": 2.4,
+    "h": 2.4,
+    "color": "technical"
+   },
+   {
+    "at": [
+     8,
+     17.6
+    ],
+    "w": 2.4,
+    "h": 2.4,
+    "color": "tactical"
+   },
+   {
+    "at": [
+     4.4,
+     16
+    ],
+    "w": 2.4,
+    "h": 2.4,
+    "color": "physical"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Ladders are the excuse. The reaction is the warm-up.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Quick feet through the ladder. One pattern a round. Single step, lateral, in in out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "As the last rung is hit, you call a colour. Sprint through that cone, jog back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.75,
+   "text": "Last two rounds, the sprint ends on a rolling ball and they dribble clear.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, call late, or call one colour and point at another. Too hard, walk it, no call.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.9
+}

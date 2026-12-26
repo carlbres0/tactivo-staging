@@ -1,0 +1,212 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    14,
+    4.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    4.8
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  16,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    5.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9,
+    12.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    5.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.83,
+   6.1
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 2.93,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.81,
+   "header": true
+  },
+  {
+   "t": 4.89,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.8
+  },
+  {
+   "t": 7.01,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 8.73,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.81,
+   "header": true
+  },
+  {
+   "t": 9.54,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.88,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    5.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.24,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    13,
+    5.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.56,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 15.29,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.81,
+   "header": true
+  },
+  {
+   "t": 17.25,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.8
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Winning a header means little if nobody can use the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Put it up nicely so your mate can get a clean forehead on it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "Cushion it down to the third player, who sends it back round.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "Everybody moves on one, and off you go again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, make the third player move. Too hard, serve it from close.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.1
+}

@@ -1,0 +1,308 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    20
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  20
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    12,
+    5
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    19.4,
+    8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4.6,
+    8
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    18.3
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   12.32,
+   5.13
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10.8,
+      6.2
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      13.2,
+      4.6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13.6,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.6,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.4,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.76,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.78
+  },
+  {
+   "t": 2.94,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12,
+    20
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "save"
+  },
+  {
+   "t": 4.5,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.6,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.71,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.4,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.11,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    12.73,
+    4.76
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.25,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    12,
+    7.6
+   ],
+   "gait": "walk",
+   "newBall": true
+  },
+  {
+   "t": 10.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.6,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.6,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.4,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.6,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.4,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.61,
+   "type": "pass",
+   "from": "n1",
+   "to": "a2",
+   "flight": 0.77
+  },
+  {
+   "t": 12.78,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12,
+    20
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "save"
+  },
+  {
+   "t": 14.34,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.4,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.55,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.6,
+    8
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Low shots in the corner beat keepers who dive sideways instead of forwards.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The pass goes wide, so slide across and stay on your toes.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Dive forward and low, one hand behind it and one on top.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "Up you get and turn, because the other side's coming.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, pass to either side. Too hard, roll the shots by hand.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.9
+}

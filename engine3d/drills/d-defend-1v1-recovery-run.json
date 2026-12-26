@@ -1,0 +1,237 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    32
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  32
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13.6,
+    8.4
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12,
+    3.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13.62,
+   8.75
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    14,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.2,
+    14.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.52,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    14.2,
+    22.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.03,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.4,
+    24.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.33,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    16.6,
+    24
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.44,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.96,
+    24.96
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.33,
+   "type": "tackle",
+   "player": "a1",
+   "from": "d1"
+  },
+  {
+   "t": 13.35,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    19,
+    22.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.45,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.4,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.48,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    17.4,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.55,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.91,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.2,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 19.46,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14,
+    8.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 20.35,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.2,
+    3.8
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 23.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Sprint the recovery, walk the arrival. Defenders who arrive at full speed get turned instantly.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The attacker starts a few strides ahead. The defender recovers, gets goal side, then defends.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Run the recovery on a curve, arriving on the inside shoulder, not straight behind.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Once goal side, slow down and jockey, then time the poke. No sliding. Six goes each.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23.5,
+   "text": "Too easy, a bigger head start. Too hard, a smaller one.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.43
+}

@@ -1,0 +1,350 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    8,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    13.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6,
+    13.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.7,
+    13.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    13.7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7,
+    6.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    7,
+    9.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.3,
+   6.58
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    7.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.6,
+    9.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.03,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.2,
+    9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.13,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.8,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.11,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.73,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7,
+    14.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.18,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.6,
+    14.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.29,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.4,
+    9.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.38,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.6,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.29,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.4,
+    7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.57,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.6,
+    6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.01,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.8,
+    7.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.14,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.4,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.58,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.6,
+    8.4
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 14.15,
+   "type": "collect",
+   "player": "n1"
+  },
+  {
+   "t": 14.43,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.4,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.79,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.6,
+    5.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.99,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    8.2,
+    6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.65,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.11,
+    3.45
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.95,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    7,
+    1.4
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Lose on purpose sometimes, and never twice in a row. The duel has to stay worth winning.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One box, two small gates at opposite ends. They attack one, you the other.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "A real one against one. You play properly, tuned to their edge.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Winner keeps the ball to restart. First to five.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.25,
+   "text": "Then swap ends, and they defend the duel.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, goals only count after a beaten defender. Too hard, you attack at half pace.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.11
+}

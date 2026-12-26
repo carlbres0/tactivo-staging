@@ -1,0 +1,329 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 44,
+  "length": 25.4
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    2,
+    24
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    29.5,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2,
+  -67,
+  57,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    1.2,
+    24.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    22.5,
+    16
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    30,
+    8
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    35,
+    13
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    22,
+    7
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    29.5,
+    23
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    24,
+    19
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    19.5,
+    13
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    32.5,
+    16
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    29.5,
+    20
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   2.4,
+   23.7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.8,
+    18.9
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.8,
+    22.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.4,
+    15.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    29.4,
+    9.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    35,
+    14.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.73,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    34,
+    18.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.73,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    25,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.73,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    24.8,
+    18.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.56,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 2.05,
+   "deadBall": true,
+   "flightStyle": "lofted",
+   "loft": 5.14
+  },
+  {
+   "t": 6.66,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    32,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.66,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    28.4,
+    20.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.78,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    29.5,
+    24
+   ],
+   "header": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 8.82,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    18.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.82,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    27,
+    13
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 12,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Defenders will chase a short corner long before they think about it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Sprint out to the taker as if you really want it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Both of them came, so lift it over the top into the gap.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Now the runner gets a free jump and heads it in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "Too easy, send only one defender out. Too hard, make both go every time.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.26
+}

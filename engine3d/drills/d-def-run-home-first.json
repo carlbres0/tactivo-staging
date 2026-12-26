@@ -1,0 +1,308 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    19,
+    12.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3,
+    12.5
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    11,
+    26
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  26
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13,
+    11
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9.5,
+    8
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13.03,
+   11.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "d2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15,
+      5.11
+     ]
+    },
+    {
+     "t": 9.75,
+     "at": [
+      15,
+      5.11
+     ]
+    },
+    {
+     "t": 11.65,
+     "at": [
+      14.5,
+      8.11
+     ]
+    },
+    {
+     "t": 11.9,
+     "at": [
+      14.5,
+      8.11
+     ]
+    },
+    {
+     "t": 13.93,
+     "at": [
+      13,
+      11.11
+     ]
+    },
+    {
+     "t": 21,
+     "at": [
+      13,
+      11.11
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    13.5,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.7,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.5,
+    15
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.76,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    12,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.61,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11,
+    22
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.42,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.5,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.59,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.76,
+    18.97
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.65,
+   "type": "tackle",
+   "player": "a1",
+   "from": "d1"
+  },
+  {
+   "t": 9.75,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14.5,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.37,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.5,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.67,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.5,
+    9.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.77,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    17.5,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.9,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.32,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    17.5,
+    6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Racing straight at the ball is how you get left behind.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "They've got a head start, so run for home and not for them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "You're in front of your goal now, so turn round and take it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "Carry it past the cones, then it's your turn to attack.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, start the defender further back. Too hard, slow the attacker down.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.4
+}

@@ -1,0 +1,281 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "mannequin",
+   "at": [
+    22,
+    21.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    19,
+    21.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    16,
+    21.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    16,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  30,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 3,
+   "start": [
+    11,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    12
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 1,
+   "start": [
+    24,
+    16
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    27,
+    11.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    16,
+    25.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   10.73,
+   7.22
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11.5,
+      6.5
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23.2,
+    16.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.95,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    14.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.96,
+   "stride": 2.33
+  },
+  {
+   "t": 2.33,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    20.5,
+    17.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.33,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6,
+    19.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.4,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.4,
+    20.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.48,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.77
+  },
+  {
+   "t": 7.65,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    16,
+    26
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 9.22,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    24,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.22,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    13.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.4,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    24,
+    12.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.4,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.48,
+   "newBall": true
+  }
+ ],
+ "duration": 15,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Getting across your marker is how goals are scored from very close.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Wait for it, and watch the winger's head, not the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Head's up, so dart across the front of the line to the near post.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Just a little flick is enough, then the next striker steps up.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Too easy, add a live marker. Too hard, give the striker a touch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.5
+}

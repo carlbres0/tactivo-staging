@@ -1,0 +1,340 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "pole",
+   "at": [
+    11,
+    10
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    11,
+    22
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    9,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16,
+    3.8
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    6,
+    3.8
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    5,
+    12.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11,
+   12.2
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.6,
+      12.5
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.8,
+    10.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.1,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.42,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12,
+    12.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.71,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.4,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.05,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 5.15,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.6,
+    12.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.81,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13,
+    17.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.91,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.4,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.18,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.49,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    11,
+    22
+   ]
+  },
+  {
+   "t": 9.59,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.4,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.59,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.93,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    11,
+    12.2
+   ],
+   "flight": 0.6,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 11.09,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.24,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.98,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.8,
+    10.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 12.39,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9,
+    10.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 14.56,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    11.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 14.97,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9.4,
+    11.8
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Having a shadow on your heels makes you run properly.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Round the pole you go, and first there grabs the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "Big pushes now, and don't look back at your shadow.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.25,
+   "text": "Pop it in the goal before they can get across you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, one tap from the shadow stops you. Too hard, make the shadow count to two.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.87
+}

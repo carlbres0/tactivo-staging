@@ -1,0 +1,354 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    11,
+    32
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  32
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    11,
+    31.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    19,
+    5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    14,
+    10
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    19
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   18.75,
+   5.25
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "d1",
+   "to": "d2",
+   "flight": 0.71
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.5,
+    16.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    9
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.07,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.78,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    14,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.39,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.2,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.66,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    12
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.08,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    11,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.09,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.35,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.5,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.81,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.7,
+    16
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.62,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.8,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    13,
+    20.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.9,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    23.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.11,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.5,
+    20.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.85,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    23
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.72,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.01,
+    20.62
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.25,
+   "type": "tackle",
+   "player": "a2",
+   "from": "d2"
+  },
+  {
+   "t": 12.35,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    17,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.97,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.27,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    10,
+    16.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.37,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.97,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.59
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Two seconds sounds tiny until a teammate needs them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Back off in front of them and keep your body in the way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Your mate's nearly there, so keep them busy a bit longer.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Help's here, so your mate can tackle and you can get free.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, start the chaser further back. Too hard, start them level.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.8
+}

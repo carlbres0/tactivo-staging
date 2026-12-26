@@ -1,0 +1,325 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    19,
+    5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    5
+   ]
+  },
+  {
+   "type": "hoop",
+   "at": [
+    8,
+    19
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    17,
+    26
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6,
+    4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   17.81,
+   4.3
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6,
+      4.12
+     ]
+    },
+    {
+     "t": 11.42,
+     "at": [
+      6,
+      4.12
+     ]
+    },
+    {
+     "t": 16.69,
+     "at": [
+      9.38,
+      13.29
+     ]
+    },
+    {
+     "t": 16.78,
+     "at": [
+      9.38,
+      13.29
+     ]
+    },
+    {
+     "t": 17.94,
+     "at": [
+      10.1,
+      14.42
+     ]
+    },
+    {
+     "t": 19.14,
+     "at": [
+      10.1,
+      14.42
+     ]
+    },
+    {
+     "t": 23.28,
+     "at": [
+      13.34,
+      20.81
+     ]
+    },
+    {
+     "t": 23.69,
+     "at": [
+      13.34,
+      20.81
+     ]
+    },
+    {
+     "t": 24.81,
+     "at": [
+      13.9,
+      21.92
+     ]
+    },
+    {
+     "t": 27,
+     "at": [
+      13.9,
+      21.92
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12,
+    13.5
+   ],
+   "flight": 1.12,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 2.1,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 8.36,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.7,
+    14.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.76,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    8,
+    19
+   ],
+   "flight": 0.6,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 10.53,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    9.5,
+    13.5
+   ],
+   "flight": 1.01,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 10.61,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.43,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 12.23,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.79,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    10.1,
+    14.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.94,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18,
+    20
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.24,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    13.5,
+    21
+   ],
+   "flight": 0.75,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 19.14,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 23.69,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    13.9,
+    21.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 25.11,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    17,
+    26
+   ],
+   "flight": 0.52,
+   "flightStyle": "ground"
+  }
+ ],
+ "duration": 27,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Playing golf with your feet teaches you to judge every single kick.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Big one off the tee, then stroll up after it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "Little one into the hoop, and that's just two kicks.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Partner's turn, a longer hole, so plan it in three.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 27,
+   "text": "Too easy, use the weaker foot. Too hard, touching the hoop counts.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.57
+}

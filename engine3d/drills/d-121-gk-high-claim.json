@@ -1,0 +1,286 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    12,
+    9.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.4,
+    9.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.8,
+    9.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.2,
+    9.4
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    10,
+    16
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  16
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    11.4,
+    3.6
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    10.6,
+    15.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    7.4,
+    15.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   11.38,
+   3.95
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11.8,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.59,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.85,
+   "style": "throw",
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 2.4,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    8.8,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.61,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10.4,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.39,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.2,
+    3.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.64,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 0.98,
+   "style": "roll"
+  },
+  {
+   "t": 8.54,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    8,
+    14.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.76,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    9.2,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.41,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk2",
+   "flight": 0.85,
+   "style": "throw",
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 10.79,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.8,
+    15.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.43,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.3,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.6,
+    3.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.55,
+   "type": "pass",
+   "from": "gk2",
+   "to": "n1",
+   "flight": 0.98,
+   "style": "roll"
+  },
+  {
+   "t": 16.25,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.6,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.36,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    6.8,
+    12
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The shout is technique. A keeper who's claimed it out loud has already won.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "You lob hand serves that drop between the keeper and a cone attacker.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "Attack the drop at its highest point. Knee up, arms long, a loud keeper's on the way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "A catch above the head scores two, a safe punch one. Eight claims, drifting wider.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, you become a gentle nuisance underneath, never fouling. Too hard, underarm floaters to the hands.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.6
+}

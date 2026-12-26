@@ -1,0 +1,454 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 29,
+  "length": 27
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    20.2,
+    12.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.8,
+    12.6
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    14.5,
+    27
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  27,
+  27
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18.8,
+    12.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 3,
+   "start": [
+    20.8,
+    10.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 2,
+   "start": [
+    10,
+    12
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    8.2,
+    10.2
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    14.5,
+    10.8
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14.5,
+    26.1
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   14.83,
+   10.91
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15.1,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      13.8,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14.4,
+      9.9
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19.8,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.8,
+    11.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.6,
+    16.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a5",
+   "to": "a1",
+   "flight": 1.09,
+   "stride": 2.46
+  },
+  {
+   "t": 2.46,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.6,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.46,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.8,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.36,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.2,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.36,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20.4,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.66,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14.5,
+    27
+   ],
+   "corner": "right",
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     14.1,
+     20.6
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 5.09,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.4,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.46,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 8.36,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.6,
+    13.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.8,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14.5,
+    27
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 10.34,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14,
+    26
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.34,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.2,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.34,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19.4,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.55,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.6,
+    19.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.14,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    14.75,
+    10.55
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.03,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9.8,
+    11.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.28,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.4,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.87,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21.6,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.87,
+   "type": "pass",
+   "from": "a5",
+   "to": "a3",
+   "flight": 0.71,
+   "newBall": true
+  },
+  {
+   "t": 14.45,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    12.2,
+    18.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.02,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    14.5,
+    27
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 16.12,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18.4,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.77,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.4,
+    20.2
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Rebounds are half the goals in grassroots. A wave ends when the ball is dead.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two lines either side of a central server. Players attack in waves of one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "The server plays a firm pass, the attacker takes one touch and finishes.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "Alternate the serve. Into feet, into the path, and behind so they turn.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.75,
+   "text": "Eight waves a line, then swap sides.",
+   "hold": 2.4,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, two attackers a wave, one finishes, one attacks the rebound. Too hard, three touches, no keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.41
+}

@@ -1,0 +1,386 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    17,
+    22
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  32,
+  22
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    17,
+    21.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    27.4,
+    14
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    6.6,
+    14
+   ]
+  },
+  {
+   "id": "n3",
+   "team": "neutral",
+   "number": 3,
+   "start": [
+    29.4,
+    8.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   27.05,
+   14
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.6,
+      14.18
+     ]
+    },
+    {
+     "t": 6.21,
+     "at": [
+      6.6,
+      14.18
+     ]
+    },
+    {
+     "t": 8.09,
+     "at": [
+      5.6,
+      16.18
+     ]
+    },
+    {
+     "t": 10.99,
+     "at": [
+      5.6,
+      16.18
+     ]
+    },
+    {
+     "t": 12.87,
+     "at": [
+      6.6,
+      14.18
+     ]
+    },
+    {
+     "t": 17.32,
+     "at": [
+      6.6,
+      14.18
+     ]
+    },
+    {
+     "t": 20.56,
+     "at": [
+      8.6,
+      8.38
+     ]
+    },
+    {
+     "t": 21.5,
+     "at": [
+      8.6,
+      8.38
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    15.8,
+    20.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    28.8,
+    10.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "n1",
+   "to": "n2",
+   "flight": 1.73,
+   "flightStyle": "clipped",
+   "loft": 3.67
+  },
+  {
+   "t": 3.1,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    24.4,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.1,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    15.4,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.9,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    27.8,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.48,
+   "type": "pass",
+   "from": "n2",
+   "to": "gk",
+   "flight": 1.56,
+   "newBall": true,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 6.21,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    26.4,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.21,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    5.6,
+    16
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.91,
+   "type": "pass",
+   "from": "gk",
+   "to": "n3",
+   "flight": 1.58,
+   "style": "roll"
+  },
+  {
+   "t": 9.05,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    29.2,
+    8.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.99,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    6.6,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.69,
+   "type": "dribble",
+   "player": "n3",
+   "to": [
+    26.6,
+    15.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.19,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    16.8,
+    19.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.41,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    28.6,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.36,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    18.2,
+    16.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.59,
+   "type": "pass",
+   "from": "n3",
+   "to": "gk",
+   "flight": 1.56,
+   "deflect": {
+    "to": [
+     9,
+     7
+    ],
+    "style": "lofted"
+   },
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 17.32,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    8.6,
+    8.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.32,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    27.6,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.32,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    24.4,
+    12
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Judge the decision, not the result. A right call that goes wrong is still a right call.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Deliveries mixed on purpose. Some catchable, some not, some best left.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "The keeper announces the decision before moving.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "You review each one. Was the call right, whatever the outcome. Twelve deliveries.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, two attackers so the picture is contested. Too hard, announce the type of delivery first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.35
+}

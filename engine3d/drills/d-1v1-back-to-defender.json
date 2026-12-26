@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    18,
+    26
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    6,
+    26
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    12,
+    15
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    12,
+    17.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    18.5,
+    11
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12,
+   5.35
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10.6,
+      4.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.9
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.97,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    14,
+    13.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.07,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.4,
+    15.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.85,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    10,
+    14.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.95,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.6,
+    15.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.45,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    8.2,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.31,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.4,
+    21.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.41,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.8,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.27,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    16,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.58,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    6,
+    26
+   ]
+  },
+  {
+   "t": 10.64,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.06,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.14,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12,
+    17.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.27,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.58,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.94,
+   "newBall": true
+  },
+  {
+   "t": 13.68,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12,
+    16.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.69,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18.5,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.4,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    10,
+    13.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.5,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.6,
+    15.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Feeling a defender on your back is information, not a problem.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Hold them off with your body and nudge the ball one way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "They lean after it, so spin away down the other side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Drive on before they recover and pass it into the little goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, let them nick it early. Too hard, start them further off.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.08
+}

@@ -1,0 +1,284 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7,
+    4.6
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    7,
+    14
+   ],
+   "width": 3,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    5.63,
+    5.02
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    4.4,
+    12.9
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   4.45,
+   12.55
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.8,
+      13.3
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.6,
+      12.6
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3,
+      13.2
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.8,
+      12.4
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.4,
+      12.9
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.2,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.77,
+   "style": "throw"
+  },
+  {
+   "t": 2.65,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7,
+    14
+   ],
+   "firstTime": true,
+   "corner": "left"
+  },
+  {
+   "t": 4.4,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.8,
+    4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.21,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.6,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.46,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.77,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 7.91,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7,
+    14
+   ],
+   "firstTime": true,
+   "corner": "right"
+  },
+  {
+   "t": 9.66,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.16,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.07,
+    12.78
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.41,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.2,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.66,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.77,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 13.12,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7,
+    14
+   ],
+   "firstTime": true,
+   "corner": "left"
+  }
+ ],
+ "duration": 15.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The height rule fixes technique without a word. Lean back and it sails, and sailing scores nothing.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "You hand serve from beside the goal, and the ball may bounce once.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "Strike after that single bounce. Laces, over the ball, land on the shooting foot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Five right, five left, every set. Goals only count below your waist.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.5,
+   "text": "Too easy, no bounce, volleys from the hand. Too hard, two bounces and any height.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 7.52
+}

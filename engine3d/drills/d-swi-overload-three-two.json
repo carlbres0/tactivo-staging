@@ -1,0 +1,516 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 36,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    26.5,
+    30
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    9.5,
+    30
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  34,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    30.5,
+    9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    22,
+    8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    28,
+    17
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    14,
+    11
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    4.5,
+    12
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    15,
+    20
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    28,
+    13
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    25,
+    21
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    11,
+    17
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    9,
+    23
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   30.15,
+   8.96
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    29,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.86
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    26.5,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    25,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    30,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.38,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.3
+  },
+  {
+   "t": 3.48,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    27.5,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.48,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    27.5,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.23,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.85,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6,
+   "type": "pass",
+   "from": "a3",
+   "to": "a2",
+   "flight": 1
+  },
+  {
+   "t": 6.1,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    26,
+    12.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.1,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    28,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.17,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.17,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    30.5,
+    17.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.17,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    28,
+    9.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.17,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.5,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.17,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    15,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.32,
+   "type": "pass",
+   "from": "a2",
+   "to": "a4",
+   "flight": 0.95
+  },
+  {
+   "t": 8.42,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    26.5,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.67,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    5,
+    19.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.14,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    12,
+    15.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.24,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11.5,
+    18.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.24,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    8,
+    23.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.8,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    13.7,
+    21.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    5,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.1,
+   "type": "pass",
+   "from": "a4",
+   "to": "a5",
+   "flight": 1.28
+  },
+  {
+   "t": 12.2,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    7,
+    24
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.31,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    14,
+    23.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.7,
+   "type": "pass",
+   "from": "a5",
+   "to": "a6",
+   "flight": 0.92
+  },
+  {
+   "t": 14.79,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    8.5,
+    25.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.79,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.02,
+   "type": "shoot",
+   "player": "a6",
+   "at": [
+    9.5,
+    30
+   ],
+   "firstTime": true
+  }
+ ],
+ "duration": 17.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     26.5,
+     16
+    ],
+    "w": 15,
+    "h": 28,
+    "color": "technical",
+    "label": "First"
+   },
+   {
+    "at": [
+     9.5,
+     16
+    ],
+    "w": 15,
+    "h": 28,
+    "color": "tactical",
+    "label": "Second"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Banging your head on a shut door wastes a perfectly good spare one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Have a proper go on this side first and see whether it opens.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "They've covered everything, so get it over to the other three.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "Draw one defender to you, use the spare player and slot it home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.5,
+   "text": "Too easy, let one defender chase the ball across. Too hard, let those defenders walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.75
+}

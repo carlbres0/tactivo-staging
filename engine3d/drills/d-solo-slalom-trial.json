@@ -1,0 +1,277 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 11,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    5.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    7.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    9.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    11.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    13.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    15.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    17.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    19.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.4,
+    5.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.8,
+    5.4
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  9,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6.4,
+    3.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.23,
+   3.91
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.4,
+    5.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.31,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.4,
+    7.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.33,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.4,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.4,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.38,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.4,
+    13.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.46,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.4,
+    15.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.13,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.4,
+    17.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.51,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.4,
+    19.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.55,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.4,
+    20.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.3,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.6,
+    19.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.79,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.6,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.24,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.6,
+    4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 19.06,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.4,
+    3.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The stopwatch only lies if the touches get sloppy. The penalty rule keeps it honest.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Weave the slalom, turn at the far end, and sprint dribble straight back through the return gate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Time every run. The opponent is the last run's time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.75,
+   "text": "Alternate the working foot each run. A missed cone adds two seconds. Rest a full minute between runs.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, outside of the foot only through the slalom. Too hard, untimed until every cone is cleared.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ]
+}

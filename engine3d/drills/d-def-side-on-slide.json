@@ -1,0 +1,351 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    6,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6,
+    16
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    13,
+    24
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  24,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    19
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    18,
+    21.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13,
+    6.5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    17.5,
+    4.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13,
+   18.65
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      18,
+      21.63
+     ]
+    },
+    {
+     "t": 7.9,
+     "at": [
+      18,
+      21.63
+     ]
+    },
+    {
+     "t": 10.26,
+     "at": [
+      13.5,
+      18.63
+     ]
+    },
+    {
+     "t": 11.41,
+     "at": [
+      13.5,
+      18.63
+     ]
+    },
+    {
+     "t": 13.87,
+     "at": [
+      14.2,
+      12.63
+     ]
+    },
+    {
+     "t": 14.12,
+     "at": [
+      14.2,
+      12.63
+     ]
+    },
+    {
+     "t": 15.3,
+     "at": [
+      15,
+      11.73
+     ]
+    },
+    {
+     "t": 18.5,
+     "at": [
+      15,
+      11.73
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "d1",
+   "flight": 1.25
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.8,
+    12.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.32,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    12.5,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.86,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.05,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    9,
+    11.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.4,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.5,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14,
+    6.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.8,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    4.2,
+    14.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.9,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.5,
+    18.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.56,
+   "type": "pass",
+   "from": "a2",
+   "to": "d2",
+   "flight": 1.2,
+   "newBall": true
+  },
+  {
+   "t": 10.98,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.41,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.2,
+    12.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.93,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.63,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    13.5,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.12,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    11.6
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 18.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Rushing in headfirst is how defenders get left standing.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Pass it, get out quickly, then put the brakes on.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Little steps, turn side on and stand towards the inside.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "They've only got one way to go, so walk them to the gate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.5,
+   "text": "Too easy, give the attacker five seconds. Too hard, make the attacker walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3
+}

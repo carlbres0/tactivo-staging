@@ -1,0 +1,245 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    13.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13.7,
+    17.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    17.7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  18
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    10,
+    5
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    6,
+    7
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3,
+    4.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.69,
+   5.16
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "gk",
+   "to": "gk2",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 3.1,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.35,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.17,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.65,
+   "type": "pass",
+   "from": "gk2",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 8.55,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3,
+    12.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.8,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    6,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.62,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3,
+    13.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.11,
+   "type": "pass",
+   "from": "gk",
+   "to": "gk2",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 14.01,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3,
+    14.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.26,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10,
+    13
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Honest chat after training is part of the keeper's job.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Throw it across softly and name the save you were happiest with.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Now pick one thing you want to get better at next time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Finish up by telling your coach what you both picked.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, catch on one leg. Too hard, stand still while you talk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.31
+}

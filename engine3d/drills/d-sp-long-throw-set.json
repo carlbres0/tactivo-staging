@@ -1,0 +1,327 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 40,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    31.5,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  4,
+  -67,
+  59,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    3.4,
+    16
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    24.5,
+    17.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    22.5,
+    4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    35.5,
+    14
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    15,
+    9
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    25,
+    19.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    33.5,
+    18
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    17,
+    18.5
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    15.5,
+    12
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    30.5,
+    22.8
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   3.75,
+   16.02
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    26,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    26.5,
+    19.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    13,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    13.5,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.6,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.89,
+   "style": "throw"
+  },
+  {
+   "t": 2.6,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    26.5,
+    8.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.7,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    26.2,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.7,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    20,
+    18.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.77,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.86,
+   "firstTime": true
+  },
+  {
+   "t": 5.88,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    23,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.88,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    31.5,
+    19.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.94,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    35,
+    15.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.03,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    31.5,
+    24
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 7.44,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    34.5,
+    18
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 10,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Nobody defends the edge of the box while a long throw is coming.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Strong one holds by the post while your shooter hangs back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Fire it into their feet and they cushion it back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Hit it first time, low across the keeper, and follow it in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Too easy, send a defender out to the shooter. Too hard, shorten the throw.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.01
+}

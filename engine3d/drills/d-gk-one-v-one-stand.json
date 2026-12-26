@@ -1,0 +1,291 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 21,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    9,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  19,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14.5,
+    5.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 1,
+   "start": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    7.5,
+    9.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    9,
+    25.1
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   14.16,
+   5.59
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    14.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.61,
+   "stride": 2.98
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.2,
+    12.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.98,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.98,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    8.2,
+    17.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.08,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.8,
+    20.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.36,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5,
+    14.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.84,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    11,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.14,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.5,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.42,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.5,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.45,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10,
+    21
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.94,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    9,
+    26
+   ],
+   "outcome": "save"
+  },
+  {
+   "t": 7.04,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8,
+    16.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.14,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.7,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.22,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 0.98,
+   "style": "roll"
+  },
+  {
+   "t": 11.32,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    11
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 16.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Keepers who go down early make the choice for the striker.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3,
+   "text": "They're through, so come out fast while the ball's away from their foot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Now stop, get set and stay on your feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Wait for the shot, because only then do you move.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.5,
+   "text": "Too easy, let them go round you. Too hard, make them shoot by the second touch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.34
+}

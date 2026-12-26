@@ -1,0 +1,214 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 13,
+  "length": 10
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    5.8,
+    6.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.7,
+    6.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.6,
+    6.4
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  11,
+  8
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    9.8,
+    5
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    5.8,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.45,
+   5
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 4.26,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.87,
+   "header": true
+  },
+  {
+   "t": 6.17,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.7,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.01,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 10.07,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.87,
+   "header": true
+  },
+  {
+   "t": 11.98,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.6,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.82,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 15.88,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    8.9,
+    5
+   ],
+   "flight": 0.53,
+   "flightStyle": "ground",
+   "header": true
+  },
+  {
+   "t": 17.08,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 17.18,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.4,
+    3.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.34,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    5.8,
+    4.6
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 23,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Soft balls, short sets, technique only. Eyes open, forehead, neck stiff.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pairs, one server, one header, a few strides apart.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Serve underarm. Head it back to the server's hands to climb. Chest, waist, then a bouncing serve.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Five clean headers climbs a rung. A miss repeats it. Swap jobs every rung.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23,
+   "text": "Too easy, head it down to a target on the grass. Too hard, a soft ball.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.32
+}

@@ -1,0 +1,381 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 34
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  32,
+  32
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    30.5,
+    11
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    24,
+    5.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    10,
+    5.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 4,
+   "start": [
+    24,
+    20
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 5,
+   "start": [
+    10,
+    20
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 6,
+   "start": [
+    17,
+    13
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 7,
+   "start": [
+    30,
+    25
+   ]
+  },
+  {
+   "id": "a7",
+   "team": "white",
+   "number": 8,
+   "start": [
+    4,
+    25
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   23.65,
+   5.5
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    15,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.4
+  },
+  {
+   "t": 2.77,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    14,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.77,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    30,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.77,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    4,
+    27
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.92,
+   "type": "pass",
+   "from": "a2",
+   "to": "a4",
+   "flight": 1.35
+  },
+  {
+   "t": 5.44,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    4,
+    25
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.59,
+   "type": "pass",
+   "from": "a4",
+   "to": "a2",
+   "flight": 1.35
+  },
+  {
+   "t": 8.11,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23,
+    13.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.11,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    11,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.11,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    17,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.26,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.4
+  },
+  {
+   "t": 10.82,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    30,
+    26
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.52,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    18,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.97,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.81
+  },
+  {
+   "t": 12.94,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    4,
+    28
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.94,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    12,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.1,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.9
+  },
+  {
+   "t": 15.17,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    24,
+    20
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.17,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    17,
+    12.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.32,
+   "type": "pass",
+   "from": "a4",
+   "to": "a5",
+   "flight": 1.39
+  },
+  {
+   "t": 17.17,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.34,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    30,
+    24
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.03,
+   "type": "pass",
+   "from": "a5",
+   "to": "a2",
+   "flight": 0.99
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Two shapes from the same three players give opponents twice as much to solve.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Coach shouts flip, and everyone moves while the ball's still travelling.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13,
+   "text": "Now the ten's sat in the gap, so look for that pass.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.5,
+   "text": "Flip back, and there's your single six waiting underneath.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, add three opponents. Too hard, hold the ball still while they flip.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 6.2
+}

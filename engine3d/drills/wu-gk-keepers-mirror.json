@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    13,
+    6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9,
+    6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13,
+    12.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9,
+    12.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    12.4
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  16,
+  16
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    9,
+    7
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    9,
+    11.4
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.2,
+    9.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   3.53,
+   9.32
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12.4,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.1,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    12.4,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.15,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    7.8,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.45,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    7.8,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.03,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk2",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 8.23,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    6.6,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.2,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    7.8,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.23,
+   "type": "pass",
+   "from": "gk2",
+   "to": "n1",
+   "flight": 0.64,
+   "style": "roll"
+  },
+  {
+   "t": 12.37,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.6,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.49,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    12.2,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.79,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12.2,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.23,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    8.4,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.28,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.4,
+    7
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Shuffling is only half of it, stopping dead saves goals.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Shadow your partner step for step and stay on your toes.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "They've stopped, so plant your feet and take the throw cleanly.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Send it back and now it's your turn to lead.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, throw to either keeper. Too hard, the leader walks and calls it.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.4
+}

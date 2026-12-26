@@ -1,0 +1,264 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 36,
+  "length": 34
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    33.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    23,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13,
+    31.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    31.7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  34,
+  32
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    29,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    22,
+    8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    7,
+    28
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    14,
+    26
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   28.66,
+   6.1
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    24,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.28,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.61
+  },
+  {
+   "t": 2.89,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 2.09,
+   "firstTime": true,
+   "flightStyle": "clipped",
+   "loft": 4
+  },
+  {
+   "t": 3.06,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    13,
+    25
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.15,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    12,
+    24.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.15,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    26,
+    5.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.3,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.61
+  },
+  {
+   "t": 6.91,
+   "type": "pass",
+   "from": "a4",
+   "to": "a1",
+   "flight": 1.97,
+   "firstTime": true,
+   "flightStyle": "clipped",
+   "loft": 4
+  },
+  {
+   "t": 7.08,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.04,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    29
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.04,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23.5,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.56
+  },
+  {
+   "t": 10.76,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.96,
+   "firstTime": true,
+   "flightStyle": "clipped",
+   "loft": 4
+  },
+  {
+   "t": 10.93,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14,
+    25
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 14.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Big diagonals start with the little pass just before them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Roll it off nicely, then your partner sends it all the way over.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "Bring it down and set it to your mate coming alongside.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "Hit it straight back to the corner it came from.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Too easy, lay it off in one touch. Too hard, stop the ball dead first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.63
+}

@@ -1,0 +1,441 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 13
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.4,
+    3.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10.2,
+    3.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.4,
+    9.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10.2,
+    9.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.8,
+    3.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.6,
+    3.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.8,
+    9.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.6,
+    9.8
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  11
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10.8,
+    4.1
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    10.8,
+    8.9
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    5.2,
+    4.1
+   ]
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    5.2,
+    8.9
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   10.8,
+   4.45
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "d1",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.2,
+      4.17
+     ]
+    },
+    {
+     "t": 6.85,
+     "at": [
+      5.2,
+      4.17
+     ]
+    },
+    {
+     "t": 7.57,
+     "at": [
+      5.7,
+      4.27
+     ]
+    },
+    {
+     "t": 9.79,
+     "at": [
+      5.7,
+      4.27
+     ]
+    },
+    {
+     "t": 10.74,
+     "at": [
+      4.8,
+      4.17
+     ]
+    },
+    {
+     "t": 10.99,
+     "at": [
+      4.8,
+      4.17
+     ]
+    },
+    {
+     "t": 13.25,
+     "at": [
+      8.6,
+      4.87
+     ]
+    },
+    {
+     "t": 13.5,
+     "at": [
+      8.6,
+      4.87
+     ]
+    },
+    {
+     "t": 16.09,
+     "at": [
+      10.8,
+      8.97
+     ]
+    },
+    {
+     "t": 17,
+     "at": [
+      10.8,
+      8.97
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10.2,
+      8.5
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.6,
+      8.5
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "roll"
+  },
+  {
+   "t": 1.8,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    5.7,
+    8.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.76,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    5.2,
+    8.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.47,
+   "type": "pass",
+   "from": "d1",
+   "to": "gk2",
+   "flight": 0.87,
+   "newBall": true,
+   "style": "roll"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.2,
+    4.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.97,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.8,
+    4.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.48,
+   "type": "shoot",
+   "player": "gk",
+   "at": [
+    11.1,
+    2.4
+   ],
+   "flight": 0.81,
+   "flightStyle": "ground",
+   "newBall": true,
+   "style": "roll"
+  },
+  {
+   "t": 6.85,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.7,
+    4.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.58,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.5,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.69,
+   "type": "shoot",
+   "player": "gk2",
+   "at": [
+    3.4,
+    2.4
+   ],
+   "flight": 0.84,
+   "flightStyle": "ground",
+   "newBall": true,
+   "style": "roll"
+  },
+  {
+   "t": 8.97,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.8,
+    4.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.79,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    4.82,
+    4.18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.86,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    5.2,
+    4.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.47,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.31,
+    4.19
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.99,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.6,
+    4.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.5,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.8,
+    8.9
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Whole squad keeping with everybody busy at once. Every outfielder learns why keepers dive.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pairs, one small cone castle each, a few strides apart.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Serve by throw or kick, trying to hit your partner's castle. They save with their hands.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "A save is a point for the keeper, a castle hit a point for the server.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "Five serves, swap. Everyone's a keeper every minute.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, serves can bounce once, awkward and low. Too hard, roll them, bigger castles.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.23
+}

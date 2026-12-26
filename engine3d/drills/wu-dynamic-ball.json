@@ -1,0 +1,423 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.6,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.4,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.6,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.6,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.4,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.6,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    12
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  12
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10.6,
+    2.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9.51,
+    3.11
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    4.98,
+    3.38
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    3.4,
+    2.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   4.99,
+   3.73
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.4,
+      2.46
+     ]
+    },
+    {
+     "t": 6.65,
+     "at": [
+      3.4,
+      2.46
+     ]
+    },
+    {
+     "t": 11.23,
+     "at": [
+      3.4,
+      11.66
+     ]
+    },
+    {
+     "t": 11.48,
+     "at": [
+      3.4,
+      11.66
+     ]
+    },
+    {
+     "t": 15.75,
+     "at": [
+      3.4,
+      2.66
+     ]
+    },
+    {
+     "t": 20,
+     "at": [
+      3.4,
+      2.66
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10.6,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9.5,
+      1.5
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.6,
+    7
+   ],
+   "dur": 2.94,
+   "skill": "skip"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.8,
+    7
+   ],
+   "dur": 2.94,
+   "skill": "skip"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.98,
+    3.38
+   ],
+   "dur": 4.3,
+   "skill": "rolls"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.4,
+    2.4
+   ],
+   "dur": 4.3,
+   "skill": "rolls"
+  },
+  {
+   "t": 3.99,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.6,
+    11.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.99,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.29,
+    11.55
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.65,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    4.89,
+    11.29
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.65,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.4,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.9,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.6,
+    2.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.9,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.95,
+    2.83
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.48,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.4,
+    2.6
+   ],
+   "dur": 4.28,
+   "skill": "dragback",
+   "gait": "run"
+  },
+  {
+   "t": 11.53,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    5.05,
+    2.83
+   ],
+   "gait": "run",
+   "skill": "dragback"
+  },
+  {
+   "t": 11.73,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.6,
+    2.6
+   ],
+   "dur": 3.85,
+   "skill": "hop"
+  },
+  {
+   "t": 11.73,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.8,
+    2.6
+   ],
+   "dur": 3.85,
+   "skill": "hop"
+  },
+  {
+   "t": 15.83,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.6,
+    11.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 15.83,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.29,
+    11.55
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 16,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.4,
+    2.6
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 16.06,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.05,
+    2.83
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The slot to talk to players one to one while the group manages itself.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pairs jog between the lines. High knees, heel flicks, side shuffles, open the gate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Add a ball each. Sole rolls travelling forward, inside outside touches, drag backs at each line.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.75,
+   "text": "Finish with three rising tempo runs to near full pace.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "If they're sharp, a mirror game in pairs. If they're flat, keep it moving.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.33
+}

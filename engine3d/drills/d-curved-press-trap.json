@@ -1,0 +1,377 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    17,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    25,
+    0
+   ],
+   "width": 2,
+   "facing": "n"
+  },
+  {
+   "type": "goal",
+   "at": [
+    9,
+    0
+   ],
+   "width": 2,
+   "facing": "n"
+  }
+ ],
+ "area": [
+  2,
+  0,
+  32,
+  28
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    23,
+    21
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    12,
+    21
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    5,
+    15
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    22,
+    13.4
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    17,
+    27.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18,
+    11.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9,
+    9
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    15,
+    7
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   22.65,
+   21
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "d1",
+   "to": "d2",
+   "flight": 1.1
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.8,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.47,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    19.4,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.62,
+   "type": "pass",
+   "from": "d2",
+   "to": "d3",
+   "flight": 0.92
+  },
+  {
+   "t": 3.72,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15,
+    12.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.72,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.6,
+    12.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.74,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.4,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.53,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.24,
+    14.03
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.84,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    17.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.33,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    20,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.05,
+   "type": "tackle",
+   "player": "a2",
+   "from": "d3"
+  },
+  {
+   "t": 7.15,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10.6,
+    19.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.77,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.4,
+    20.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.02,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    7.2,
+    15.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.11,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22.4,
+    22.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.86,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.4,
+    20.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.15,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.1
+  },
+  {
+   "t": 13.24,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13,
+    22.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.41,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    20.4,
+    21.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.87,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    17,
+    28
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 18.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Good pressing starts with the pass you don't let them make.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The striker bends the run and shuts off the pass back to the other side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "So the ball goes out to the line, and that pass is the trigger.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "Get tight on the first touch, win it and go straight for goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.5,
+   "text": "Too easy, give them a spare player in the middle. Too hard, walk the run first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.24
+}

@@ -1,0 +1,281 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 27,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    4.5,
+    19.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    17,
+    20
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  25,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    4.5,
+    4.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    18,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   4.5,
+   4.75
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    17.6,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.4,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.32,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.2,
+    17.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.42,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    14.4,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.08,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    14.2,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.33,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 1.05
+  },
+  {
+   "t": 8.55,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4,
+    7.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.25,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    15.4,
+    13.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.93,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 1.35
+  },
+  {
+   "t": 11.78,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    17.6,
+    8.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.15,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.6,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.26,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    16.2,
+    9.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.56,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 1.21
+  },
+  {
+   "t": 16.91,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.4,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.64,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    16.8,
+    11.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     4.5,
+     11
+    ],
+    "w": 5,
+    "h": 18,
+    "color": "technical",
+    "label": "Lane"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The call comes late on purpose. Heads up delivery beats a rehearsed swing every time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "They dribble the wide lane to the byline cone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "You make a late run into the box calling early or cutback.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Early means a cross to the spot. Cutback means a byline ball to your feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "Your clean first touch scores it. Five each side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, a defender cone becomes your marker to miss. Too hard, call before the dribble, stand still.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 10.2
+}

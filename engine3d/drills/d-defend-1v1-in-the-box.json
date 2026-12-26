@@ -1,0 +1,375 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    17,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  32,
+  28
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    17,
+    27.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    17,
+    3.8
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    20.4,
+    12.6
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    19,
+    17.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   17.13,
+   4.13
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      16.8,
+      3.2
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21.2,
+    17.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    18,
+    26.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.15,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22.2,
+    14.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "n1",
+   "to": "d1",
+   "flight": 1.18,
+   "stride": 2.55
+  },
+  {
+   "t": 2.55,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    24.2,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.65,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22.2,
+    18.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.65,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    19.6,
+    25.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.93,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    16.2,
+    4.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.23,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    25.6,
+    18.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.33,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    23.2,
+    19.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.34,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    21,
+    24
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.12,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    17,
+    28
+   ],
+   "outcome": "save"
+  },
+  {
+   "t": 6.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.4,
+    17.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.86,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    16.54,
+    3.63
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.87,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19.4,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.82,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.4,
+    17.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.12,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18.4,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.36,
+   "type": "pass",
+   "from": "n1",
+   "to": "d1",
+   "flight": 1.11,
+   "newBall": true
+  },
+  {
+   "t": 12.64,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    15.6,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.34,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    15.8,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.44,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.44,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    17,
+    25.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.01,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.88,
+    16.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.49,
+   "type": "tackle",
+   "player": "a1",
+   "from": "d1"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Standing up in the box is the hardest habit to teach, and it saves the most penalties.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The attacker receives inside the box with a defender goal side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "No sliding. A penalty is worse than a shot from a tight angle.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Force them wide, delay, and let the keeper narrow the angle. Six goes each, count the shots conceded.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, the attacker can take one touch and shoot straight away. Too hard, the attacker starts wider.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.55
+}

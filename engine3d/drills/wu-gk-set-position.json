@@ -1,0 +1,326 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 15
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    12.6,
+    10.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10.2,
+    10.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.8,
+    10.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.4,
+    10.6
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    9,
+    15
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  16,
+  15
+ ],
+ "teams": {
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    11.2,
+    3.8
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    7,
+    3.8
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    13.2,
+    11.5
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   11.29,
+   4.14
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7,
+      3.89
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      7,
+      3.89
+     ]
+    },
+    {
+     "t": 1.77,
+     "at": [
+      6.6,
+      4.69
+     ]
+    },
+    {
+     "t": 4.45,
+     "at": [
+      6.6,
+      4.69
+     ]
+    },
+    {
+     "t": 5.5,
+     "at": [
+      7.4,
+      4.08
+     ]
+    },
+    {
+     "t": 8.1,
+     "at": [
+      7.4,
+      4.08
+     ]
+    },
+    {
+     "t": 9.08,
+     "at": [
+      7.8,
+      4.88
+     ]
+    },
+    {
+     "t": 21.5,
+     "at": [
+      7.8,
+      4.88
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11.6,
+    11.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    6.6,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.5,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.8,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.75,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.95,
+   "style": "roll"
+  },
+  {
+   "t": 4.45,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    7.4,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.98,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 0.95,
+   "style": "roll"
+  },
+  {
+   "t": 8.1,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    7.8,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.13,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11.2,
+    3.8
+   ],
+   "dur": 1.3,
+   "skill": "taps"
+  },
+  {
+   "t": 11.13,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    9,
+    11.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.97,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    9.6,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.22,
+   "type": "pass",
+   "from": "n2",
+   "to": "gk",
+   "flight": 0.87,
+   "newBall": true,
+   "style": "roll"
+  },
+  {
+   "t": 15.48,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.37,
+   "type": "pass",
+   "from": "gk",
+   "to": "n2",
+   "flight": 0.86,
+   "style": "roll"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Set means still. A keeper still shuffling as the ball is struck is already beaten.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The keeper shuffles between cones, setting balanced at each one before moving on.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.75,
+   "text": "The server rolls a ball to a random cone once the keeper's set. Collect and reset.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "Never cross the feet. Shuffle, set, save. Eight reps, rest, repeat.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, the server strikes low and firm instead of rolling. Too hard, two cones, slower.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.21
+}

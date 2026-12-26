@@ -1,0 +1,370 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    14,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  26,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    19,
+    11
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    20,
+    7
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9,
+    11
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    8,
+    7
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    5.5,
+    16
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    22.5,
+    16
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    25.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   5.83,
+   15.88
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      22.5,
+      16.15
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.9,
+      16
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.5,
+    17.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.18,
+   "type": "pass",
+   "from": "a5",
+   "to": "a1",
+   "flight": 1.11
+  },
+  {
+   "t": 3.69,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    26
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 4.46,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.46,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.44,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    23,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.66,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.5,
+    17.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.69,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    25,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.69,
+   "type": "pass",
+   "from": "a6",
+   "to": "a3",
+   "flight": 1.11,
+   "newBall": true
+  },
+  {
+   "t": 9.2,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    14,
+    26
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 9.97,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.97,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.95,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.17,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.5,
+    17.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.77,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22,
+    4.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.2,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.2,
+   "type": "pass",
+   "from": "a5",
+   "to": "a2",
+   "flight": 1.11,
+   "newBall": true
+  },
+  {
+   "t": 14.71,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    14,
+    26
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 15.83,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.03,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.5,
+    4
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Every player has a lazy foot, and this one wakes it up.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The ball rolls across you, so hit it with your far foot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "Other side now, and it's the other foot's turn to shine.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.75,
+   "text": "Keep your body over it, then swap lines and go again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, only count the far corner. Too hard, allow a touch to set it.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.97
+}

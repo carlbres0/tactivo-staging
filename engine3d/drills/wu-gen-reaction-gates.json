@@ -1,0 +1,316 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    18,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15.6,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12.2,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.8,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    14
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  20
+ ],
+ "teams": {
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    11,
+    18.4
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    6.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11,
+    4.7
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    11,
+    2.6
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11,
+    18.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.2,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    14.6,
+    18.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.2,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    4.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.5,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.8,
+    14
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.31,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.8,
+    16
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.72,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11,
+    18.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.97,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.22,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.41,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.8,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.95,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.4,
+    18.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.95,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.2,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.5,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.25,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.2,
+    14
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 15.55,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    2.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.05,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.2,
+    16
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Fast feet matter most when you don't know which way you're going.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Little steps, eyes up, and wait for the caller to move.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "There they go, so plant your foot and burst through.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "Jog back wide while the next one has a go.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, fake one way first. Too hard, shout the gate too.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.1
+}

@@ -1,0 +1,475 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 36,
+  "length": 23
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    18,
+    23
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  34,
+  23
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    5,
+    13
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16,
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    31,
+    10
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    21,
+    14
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    13,
+    12
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    20.5,
+    18
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    15.5,
+    18
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    26,
+    15
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    18,
+    22.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   5,
+   13.35
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    22,
+    15.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    13.5,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    24,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.2,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    22.5,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.5,
+   "type": "pass",
+   "from": "a1",
+   "to": "d1",
+   "flight": 1.67,
+   "flightStyle": "lofted",
+   "loft": 3.42
+  },
+  {
+   "t": 3.6,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15,
+    18.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.34,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    20,
+    10
+   ],
+   "flight": 0.8,
+   "flightStyle": "ground",
+   "header": true
+  },
+  {
+   "t": 5.39,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 5.44,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    22.5,
+    15.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.49,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15,
+    15.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.49,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    25,
+    14.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.61,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    12,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.61,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    30.5,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.49,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20,
+    18.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.92,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    23,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.58,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.65,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.75,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    30,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.49,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.15
+  },
+  {
+   "t": 8.59,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    27,
+    16.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.59,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    16,
+    16.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.7,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21,
+    15.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.71,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    13.5,
+    17.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.01,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    23,
+    17.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.82,
+   "type": "pass",
+   "from": "a3",
+   "to": "a5",
+   "flight": 1.73,
+   "flightStyle": "lofted",
+   "loft": 3.68,
+   "curl": "in"
+  },
+  {
+   "t": 11.92,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20,
+    19.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.92,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    18.2,
+    18.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.72,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.72,
+   "type": "shoot",
+   "player": "a5",
+   "at": [
+    18,
+    23
+   ],
+   "header": true,
+   "corner": "left",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 16.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Clearing a cross once doesn't mean the danger has gone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.25,
+   "text": "First one comes in, and it's headed away.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "Quick, get it out to the other wing while your attackers push out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "Cross it again straight away and arrive at the back post.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.5,
+   "text": "Too easy, let defenders score in a mini goal. Too hard, freeze them briefly.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.58
+}

@@ -1,0 +1,691 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  16,
+  16
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    1.49,
+    9
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    4.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6,
+    4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    14,
+    12.6
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6.4,
+    13.6
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    9,
+    9
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.8,
+   4.69
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6,
+      4.08
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      6,
+      4.08
+     ]
+    },
+    {
+     "t": 2.9,
+     "at": [
+      8,
+      5.68
+     ]
+    },
+    {
+     "t": 3.15,
+     "at": [
+      8,
+      5.68
+     ]
+    },
+    {
+     "t": 5.17,
+     "at": [
+      6,
+      7.08
+     ]
+    },
+    {
+     "t": 5.42,
+     "at": [
+      6,
+      7.08
+     ]
+    },
+    {
+     "t": 7.44,
+     "at": [
+      4.6,
+      9.08
+     ]
+    },
+    {
+     "t": 9.6,
+     "at": [
+      4.6,
+      9.08
+     ]
+    },
+    {
+     "t": 12,
+     "at": [
+      4.6,
+      6.08
+     ]
+    },
+    {
+     "t": 12.25,
+     "at": [
+      4.6,
+      6.08
+     ]
+    },
+    {
+     "t": 14.49,
+     "at": [
+      6,
+      3.69
+     ]
+    },
+    {
+     "t": 15.5,
+     "at": [
+      6,
+      3.69
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14,
+      12.68
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      14,
+      12.68
+     ]
+    },
+    {
+     "t": 2.75,
+     "at": [
+      12,
+      13.88
+     ]
+    },
+    {
+     "t": 4.95,
+     "at": [
+      12,
+      13.88
+     ]
+    },
+    {
+     "t": 6.61,
+     "at": [
+      11.4,
+      12.09
+     ]
+    },
+    {
+     "t": 6.86,
+     "at": [
+      11.4,
+      12.09
+     ]
+    },
+    {
+     "t": 8.66,
+     "at": [
+      13,
+      10.69
+     ]
+    },
+    {
+     "t": 9.6,
+     "at": [
+      13,
+      10.69
+     ]
+    },
+    {
+     "t": 11.96,
+     "at": [
+      14.4,
+      8.08
+     ]
+    },
+    {
+     "t": 15.5,
+     "at": [
+      14.4,
+      8.08
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.4,
+      13.68
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      6.4,
+      13.68
+     ]
+    },
+    {
+     "t": 2.8,
+     "at": [
+      8,
+      11.88
+     ]
+    },
+    {
+     "t": 3.05,
+     "at": [
+      8,
+      11.88
+     ]
+    },
+    {
+     "t": 4.85,
+     "at": [
+      6.4,
+      10.48
+     ]
+    },
+    {
+     "t": 5.1,
+     "at": [
+      6.4,
+      10.48
+     ]
+    },
+    {
+     "t": 6.91,
+     "at": [
+      5,
+      12.09
+     ]
+    },
+    {
+     "t": 9.6,
+     "at": [
+      5,
+      12.09
+     ]
+    },
+    {
+     "t": 12.11,
+     "at": [
+      7.6,
+      13.88
+     ]
+    },
+    {
+     "t": 15.5,
+     "at": [
+      7.6,
+      13.88
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a5",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9,
+      9.08
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      9,
+      9.08
+     ]
+    },
+    {
+     "t": 2.68,
+     "at": [
+      10,
+      11.08
+     ]
+    },
+    {
+     "t": 4.95,
+     "at": [
+      10,
+      11.08
+     ]
+    },
+    {
+     "t": 6.85,
+     "at": [
+      8.4,
+      12.68
+     ]
+    },
+    {
+     "t": 9.6,
+     "at": [
+      8.4,
+      12.68
+     ]
+    },
+    {
+     "t": 12.11,
+     "at": [
+      6.6,
+      10.09
+     ]
+    },
+    {
+     "t": 15.5,
+     "at": [
+      6.6,
+      10.09
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    13.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    11.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    10,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    1.2,
+    10.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.6,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.05,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.4,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.08,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.15,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.95,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.4,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.95,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    8.4,
+    12.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.95,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    1.2,
+    8.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.1,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.25,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.42,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.6,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.86,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    10.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.13,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.6,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.6,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14.4,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.6,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.6,
+    13.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.6,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    6.6,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.6,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    1.2,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.6,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.74,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.25,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    3.6
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 15.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     9,
+     9
+    ],
+    "w": 14,
+    "h": 14,
+    "color": "technical",
+    "label": "Frozen lake"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Thin ice teaches tiny feet to stay very close to the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Sliding softly about, with tiny taps so nothing breaks.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Crack goes the ice, so freeze with your foot on top.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "All safe again, so glide off and find some new space.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.5,
+   "text": "Too easy, freeze with a knee. Too hard, carry it first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.73
+}

@@ -1,0 +1,382 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 23,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  21,
+  28
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    27.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12,
+    19.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    17,
+    7
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    10,
+    6
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    4.5,
+    6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.85,
+   7.32
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "d2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10,
+      6.11
+     ]
+    },
+    {
+     "t": 8.82,
+     "at": [
+      10,
+      6.11
+     ]
+    },
+    {
+     "t": 11.36,
+     "at": [
+      11.2,
+      12.12
+     ]
+    },
+    {
+     "t": 13.04,
+     "at": [
+      11.2,
+      12.12
+     ]
+    },
+    {
+     "t": 15.34,
+     "at": [
+      14.5,
+      8.12
+     ]
+    },
+    {
+     "t": 23.5,
+     "at": [
+      14.5,
+      8.12
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "d3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.5,
+      6.11
+     ]
+    },
+    {
+     "t": 16.1,
+     "at": [
+      4.5,
+      6.11
+     ]
+    },
+    {
+     "t": 18.94,
+     "at": [
+      7.8,
+      12.62
+     ]
+    },
+    {
+     "t": 21.39,
+     "at": [
+      13,
+      13.61
+     ]
+    },
+    {
+     "t": 23.5,
+     "at": [
+      13,
+      13.61
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    14.2,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.6,
+    17.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.17,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    12.8,
+    15.8
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 4.74,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 5.02,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.53,
+   "type": "pass",
+   "from": "a1",
+   "to": "d1",
+   "flight": 0.67
+  },
+  {
+   "t": 8.82,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    11.2,
+    12
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 11.66,
+   "type": "shoot",
+   "player": "d2",
+   "at": [
+    11.8,
+    15.2
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 11.76,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12,
+    16.3
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.94,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 13.04,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13.73,
+    8.93
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.14,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    19.5,
+    18
+   ],
+   "flight": 0.8,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 16.11,
+   "type": "dribble",
+   "player": "d3",
+   "to": [
+    7.8,
+    12.5
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 16.2,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.2,
+    15.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.52,
+   "type": "dribble",
+   "player": "d3",
+   "to": [
+    13,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.61,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.8,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 21.41,
+   "type": "pass",
+   "from": "d3",
+   "to": "d2",
+   "flight": 0.46
+  }
+ ],
+ "duration": 23.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Smart defenders read the touch before they move a foot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.75,
+   "text": "That touch is far too big, so get there first.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "They're shooting now, so step across and get in the way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Ball's glued to their foot, so stay on your feet and wait.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23.5,
+   "text": "Too easy, let attackers pick in secret. Too hard, call it out first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.18
+}

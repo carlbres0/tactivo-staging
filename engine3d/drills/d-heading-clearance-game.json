@@ -1,0 +1,637 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    14,
+    22
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10,
+    22
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10,
+    2
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  22
+ ],
+ "teams": {
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    20.6,
+    13
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15,
+    10.6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    9.6,
+    12.6
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    3.4,
+    10
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8.2,
+    5.8
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    15.2,
+    5.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   20.28,
+   12.86
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.4,
+      10.12
+     ]
+    },
+    {
+     "t": 8.56,
+     "at": [
+      3.4,
+      10.12
+     ]
+    },
+    {
+     "t": 9.28,
+     "at": [
+      3.3,
+      9.61
+     ]
+    },
+    {
+     "t": 12.57,
+     "at": [
+      3.3,
+      9.61
+     ]
+    },
+    {
+     "t": 14.29,
+     "at": [
+      5.4,
+      11.72
+     ]
+    },
+    {
+     "t": 14.54,
+     "at": [
+      5.4,
+      11.72
+     ]
+    },
+    {
+     "t": 17.01,
+     "at": [
+      8.4,
+      6.72
+     ]
+    },
+    {
+     "t": 18,
+     "at": [
+      8.4,
+      6.72
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      20.8,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.2,
+      9
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.2,
+    14.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.1,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14,
+    7.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.6,
+    14.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.71,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 2.65,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.2,
+    14.6
+   ],
+   "dur": 1.5,
+   "skill": "jump"
+  },
+  {
+   "t": 3.44,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12,
+    23
+   ],
+   "flight": 0.88,
+   "flightStyle": "ground",
+   "header": true
+  },
+  {
+   "t": 3.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.5,
+    11.3
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.71,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.75,
+    10.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.4,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    15.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.59,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.6,
+    16.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.59,
+   "type": "pass",
+   "from": "n2",
+   "to": "d2",
+   "flight": 1.56,
+   "newBall": true,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 5.57,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    20.7,
+    13.51
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.5,
+    11.3
+   ],
+   "dur": 1.5,
+   "skill": "jump"
+  },
+  {
+   "t": 6.32,
+   "type": "shoot",
+   "player": "d2",
+   "at": [
+    23,
+    6.4
+   ],
+   "flight": 1.19,
+   "flightStyle": "ground",
+   "header": true
+  },
+  {
+   "t": 6.59,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.1,
+    13.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.7,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.4,
+    12.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.35,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.47,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15.4,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.58,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 1.56,
+   "newBall": true,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 8.46,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.1,
+    13.8
+   ],
+   "dur": 1.5,
+   "skill": "jump"
+  },
+  {
+   "t": 8.56,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    3.3,
+    9.49
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.31,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12,
+    1
+   ],
+   "flight": 1.18,
+   "flightStyle": "ground",
+   "header": true
+  },
+  {
+   "t": 9.58,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.7,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.96,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.2,
+    9.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.21,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    15.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.8,
+    15.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.58,
+   "type": "pass",
+   "from": "n2",
+   "to": "d2",
+   "flight": 1.56,
+   "newBall": true,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 11.49,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.7,
+    10.4
+   ],
+   "dur": 1.5,
+   "skill": "jump"
+  },
+  {
+   "t": 12.31,
+   "type": "shoot",
+   "player": "d2",
+   "at": [
+    18.6,
+    1
+   ],
+   "flight": 1.04,
+   "flightStyle": "ground",
+   "header": true
+  },
+  {
+   "t": 12.57,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    19,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.57,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.6,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.57,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    5.4,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.89,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.24,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.2,
+    7.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.46,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.46,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    14.8,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.54,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    8.4,
+    6.6
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Whoever moves first wins the header. It's a timing contest, not a height contest.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pairs contest a lofted serve. The attacker heads at a gate, the defender heads clear.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Attack the ball, not the opponent. Arms for balance, not for holding.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Eight contested headers each at most. Swap roles every four serves.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, serve deeper so the contest is on the move. Too hard, uncontested, one at a time.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.51
+}

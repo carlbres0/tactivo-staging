@@ -1,0 +1,340 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 12
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    6,
+    12
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  10,
+  12
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    6,
+    10.8
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    7.4,
+    4.4
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    4.2,
+    4.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.33,
+   4.74
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.2,
+      4.85
+     ]
+    },
+    {
+     "t": 12.2,
+     "at": [
+      4.2,
+      4.85
+     ]
+    },
+    {
+     "t": 13,
+     "at": [
+      3.6,
+      5.45
+     ]
+    },
+    {
+     "t": 13.01,
+     "at": [
+      3.6,
+      5.45
+     ]
+    },
+    {
+     "t": 14.2,
+     "at": [
+      4.8,
+      6.25
+     ]
+    },
+    {
+     "t": 16.8,
+     "at": [
+      4.8,
+      6.25
+     ]
+    },
+    {
+     "t": 18.1,
+     "at": [
+      4.1,
+      5.05
+     ]
+    },
+    {
+     "t": 19.5,
+     "at": [
+      4.1,
+      5.05
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    6,
+    10.8
+   ],
+   "dur": 2,
+   "skill": "squat"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.2,
+    4.8
+   ],
+   "dur": 3.1,
+   "skill": "taps"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    7.1,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.84,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    6,
+    12
+   ],
+   "corner": "left",
+   "outcome": "save"
+  },
+  {
+   "t": 4.96,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.2,
+    4.8
+   ],
+   "dur": 3.1,
+   "skill": "taps"
+  },
+  {
+   "t": 5.16,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.9,
+    5.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.05,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 0.74,
+   "style": "roll"
+  },
+  {
+   "t": 8.31,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.2,
+    4.8
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 10.99,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.9,
+    5.2
+   ],
+   "dur": 3.1,
+   "skill": "taps"
+  },
+  {
+   "t": 12.2,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    5.4,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.2,
+   "type": "dribble",
+   "player": "n2",
+   "to": [
+    3.6,
+    5.4
+   ],
+   "gait": "walk",
+   "newBall": true
+  },
+  {
+   "t": 13,
+   "type": "dribble",
+   "player": "n2",
+   "to": [
+    4.8,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.5,
+   "type": "shoot",
+   "player": "n2",
+   "at": [
+    6,
+    12
+   ],
+   "corner": "right",
+   "outcome": "save"
+  },
+  {
+   "t": 14.6,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.5,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.13,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.6,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.8,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.1,
+    5
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Hands beat the body to the ball. Land first and reach second and you're always late.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Start kneeling, ball rolled to one side. Dive to smother, both hands, top hand behind the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "Progress to a squat start, then a standing set position.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.25,
+   "text": "Land on the side, not the front. Hip, shoulder, ball stays pinned. Six each side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, firm low serves so the dive is committed. Too hard, stay on the knees all set.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.9
+}

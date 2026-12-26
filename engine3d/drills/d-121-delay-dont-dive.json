@@ -1,0 +1,313 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 19
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7,
+    16.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    16.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.7,
+    16.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    16.7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  10,
+  17
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    6,
+    3.8
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6,
+    14.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6,
+   4.15
+  ]
+ },
+ "events": [
+  {
+   "t": 1.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    6,
+    7.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.54,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7,
+    11.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.64,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    7.7,
+    8.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.35,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.1,
+    12.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.45,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    4.7,
+    9.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.59,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.4,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.68,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    6.8,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.35,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    13.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.55,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    4.3,
+    13.2
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 10.4,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.4,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.86,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 12.03,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.6,
+    9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.42,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.8,
+    7.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.03,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.4,
+    4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.99,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 0.43
+  },
+  {
+   "t": 16.84,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.6,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.29,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    6,
+    7
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Defending one on one is patience in boots. The tackle is the reward.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "You attack down the channel with the ball. They defend the end gate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Their only job is delay. Stay goal side, show one way, never lunge.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Survive five seconds without being beaten and they score.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "You name the moment a dive in would have lost it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, they steer you onto your weaker side for double. Too hard, half pace, telegraph everything.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.95
+}

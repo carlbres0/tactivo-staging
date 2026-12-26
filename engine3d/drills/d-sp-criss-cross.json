@@ -1,0 +1,368 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 44,
+  "length": 21.4
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    2,
+    20
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    29.5,
+    20
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2,
+  -71,
+  57,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    1.2,
+    20.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    27.4,
+    4.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    22,
+    4.8
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    36.6,
+    4.8
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    31.2,
+    4.8
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    29.5,
+    19
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    29.6,
+    7.4
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    19.8,
+    7.4
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    38.8,
+    7.4
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    29,
+    9.6
+   ]
+  },
+  {
+   "id": "d5",
+   "team": "blue",
+   "number": 5,
+   "start": [
+    24.6,
+    17.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   2.4,
+   19.7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    27.4,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    36.6,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    31.2,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.91,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22.6,
+    14.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.91,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    36.6,
+    13.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.46,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    26.6,
+    13.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.46,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    30.6,
+    14.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.94,
+   "type": "pass",
+   "from": "a1",
+   "to": "a4",
+   "flight": 2.28,
+   "deadBall": true,
+   "flightStyle": "lofted",
+   "loft": 6.4
+  },
+  {
+   "t": 5.04,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    25.6,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.04,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    23.6,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.04,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    35,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.04,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    32.8,
+    10.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.04,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    25.4,
+    18.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.39,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    29.5,
+    20
+   ],
+   "header": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 7.41,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    26.4,
+    15.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.41,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23.8,
+    16
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 10,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Two markers can't share one bit of grass, so make them try.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pair up out here with your markers on the outside.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "Cross over, one and then the other, and watch them tangle.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Whoever comes out free attacks the ball and heads it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Too easy, let markers swap and call. Too hard, use just one pair.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2
+}

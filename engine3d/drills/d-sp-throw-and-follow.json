@@ -1,0 +1,239 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "hoop",
+   "at": [
+    8,
+    5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    8,
+    11
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8,
+    11
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8,
+   5.35
+  ]
+ },
+ "events": [
+  {
+   "t": 1.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    9.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.85,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.4,
+   "style": "throw"
+  },
+  {
+   "t": 4.4,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    11,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.87,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.4,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.22,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    8,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.02,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.73,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.23,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    9.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.48,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.4,
+   "style": "throw"
+  },
+  {
+   "t": 14.03,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.5,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.4,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.85,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.65,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.36,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    11
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Little arms throw furthest when both feet stay glued to the floor.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two hands, two feet, and send it over to your partner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Now zoom round to their hoop while they bring the ball back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Stop in your new hoop, and it's your partner's turn to throw.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, clap before you catch. Too hard, bring the hoops closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.11
+}

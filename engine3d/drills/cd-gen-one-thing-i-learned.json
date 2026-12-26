@@ -1,0 +1,196 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    4.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    6.25
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    9.75
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    8,
+    11.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    11,
+    9.75
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    11,
+    6.25
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    13,
+    3
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.83,
+   4.8
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3,
+    3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.76,
+   "style": "roll"
+  },
+  {
+   "t": 4.51,
+   "type": "pass",
+   "from": "a3",
+   "to": "a5",
+   "flight": 0.75,
+   "style": "roll"
+  },
+  {
+   "t": 7.81,
+   "type": "pass",
+   "from": "a5",
+   "to": "a2",
+   "flight": 0.87,
+   "style": "roll"
+  },
+  {
+   "t": 8.18,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.23,
+   "type": "pass",
+   "from": "a2",
+   "to": "a6",
+   "flight": 0.75,
+   "style": "roll"
+  },
+  {
+   "t": 14.53,
+   "type": "pass",
+   "from": "a6",
+   "to": "a4",
+   "flight": 0.76,
+   "style": "roll"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Saying it out loud makes a lesson stick.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.25,
+   "text": "When the ball reaches you, tell us one thing you've picked up.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Now roll it gently across to someone who's not had a go.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Keep it short, and give whoever's talking your full attention.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, praise a teammate too. Too hard, just name a favourite game.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2
+}

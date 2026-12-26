@@ -1,0 +1,352 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    8,
+    3.9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.8,
+    11.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12.2,
+    11.4
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    5.1
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4.8,
+    10.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    11.2,
+    10.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.82,
+   5.4
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.64
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.71,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    5.4,
+    10.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.67,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    2.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.79,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.58
+  },
+  {
+   "t": 4.64,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.6,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.23,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    10.8,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.34,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.39,
+    12.31
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.92,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    5.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    2.8,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.87,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.56
+  },
+  {
+   "t": 8.72,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.4,
+    10.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.3,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.6,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.39,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.4,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.41,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.64
+  },
+  {
+   "t": 10.43,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.2,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.26,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.91,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    5,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.14,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    12.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.03,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    2.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.73,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.2,
+    10.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.65,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.82,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.63
+  },
+  {
+   "t": 16.28,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    5.1
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 18.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Slowing a ball down together is a lovely way to finish training.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Pass it on gently, then go for a little walk round your cone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "You're back just in time, so take a touch and send it on.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "If somebody's rushing, the ball's too quick, so ease it off.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.5,
+   "text": "Too easy, use your weaker foot. Too hard, stop the ball and breathe first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.7
+}

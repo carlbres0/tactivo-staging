@@ -1,0 +1,554 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 20
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  18,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    5.8,
+    5
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    4.6,
+    14.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14.2,
+    15.4
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    15.4,
+    5.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.15,
+   4.99
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n1",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.6,
+      14.3
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      4.6,
+      14.3
+     ]
+    },
+    {
+     "t": 5.12,
+     "at": [
+      4.8,
+      5.7
+     ]
+    },
+    {
+     "t": 7.23,
+     "at": [
+      4.8,
+      5.7
+     ]
+    },
+    {
+     "t": 12.24,
+     "at": [
+      15,
+      6.1
+     ]
+    },
+    {
+     "t": 15,
+     "at": [
+      15,
+      6.1
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14.2,
+      15.5
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      14.2,
+      15.5
+     ]
+    },
+    {
+     "t": 5.12,
+     "at": [
+      5.6,
+      15.3
+     ]
+    },
+    {
+     "t": 7.8,
+     "at": [
+      5.6,
+      15.3
+     ]
+    },
+    {
+     "t": 12.41,
+     "at": [
+      14.8,
+      16.5
+     ]
+    },
+    {
+     "t": 15,
+     "at": [
+      14.8,
+      16.5
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "n2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15.4,
+      5.9
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      15.4,
+      5.9
+     ]
+    },
+    {
+     "t": 3.17,
+     "at": [
+      13.4,
+      9.5
+     ]
+    },
+    {
+     "t": 3.42,
+     "at": [
+      13.4,
+      9.5
+     ]
+    },
+    {
+     "t": 6.3,
+     "at": [
+      15.2,
+      14.5
+     ]
+    },
+    {
+     "t": 8.37,
+     "at": [
+      15.2,
+      14.5
+     ]
+    },
+    {
+     "t": 13.38,
+     "at": [
+      5,
+      14.1
+     ]
+    },
+    {
+     "t": 15,
+     "at": [
+      5,
+      14.1
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      17,
+      3.2
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      16.8,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.2,
+      3.4
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3,
+      16.8
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.1,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      17,
+      16.6
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15.4,
+      17
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.8,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.6,
+    15.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    13.4,
+    9.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.4,
+    4.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.42,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    15.2,
+    14.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.82,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    15.2,
+    4.4
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 6.39,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    4.2,
+    5
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 6.67,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.6,
+    3.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.95,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    4.9,
+    15.7
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 7.24,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    15,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.52,
+   "type": "shoot",
+   "player": "n2",
+   "at": [
+    15.8,
+    15
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 7.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.8,
+    16.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.37,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    5,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.17,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.35,
+    3.35
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.05,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10,
+    3.5
+   ],
+   "gait": "jog",
+   "newBall": true
+  }
+ ],
+ "duration": 15,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     15.7,
+     4.3
+    ],
+    "w": 4.6,
+    "h": 4.6,
+    "color": "technical",
+    "label": "Nest"
+   },
+   {
+    "at": [
+     4.3,
+     4.3
+    ],
+    "w": 4.6,
+    "h": 4.6,
+    "color": "tactical",
+    "label": "Nest"
+   },
+   {
+    "at": [
+     4.3,
+     15.7
+    ],
+    "w": 4.6,
+    "h": 4.6,
+    "color": "physical",
+    "label": "Nest"
+   },
+   {
+    "at": [
+     15.7,
+     15.7
+    ],
+    "w": 4.6,
+    "h": 4.6,
+    "color": "social",
+    "label": "Nest"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Pirates who keep the ball close get their treasure home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Nab one and keep it tickling your toes all the way back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Stop it in your nest while another pirate pinches one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "No sitting about, sail straight off for more.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Too easy, use your weaker foot. Too hard, walk it home.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.69
+}

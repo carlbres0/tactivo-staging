@@ -1,0 +1,541 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 23
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    12,
+    16.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6,
+    16.5
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  16,
+  21
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    12,
+    3.6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    6,
+    6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    6,
+    3.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12,
+   6.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      12,
+      3.68
+     ]
+    },
+    {
+     "t": 10.83,
+     "at": [
+      12,
+      3.68
+     ]
+    },
+    {
+     "t": 13.7,
+     "at": [
+      12,
+      11.09
+     ]
+    },
+    {
+     "t": 13.95,
+     "at": [
+      12,
+      11.09
+     ]
+    },
+    {
+     "t": 16.26,
+     "at": [
+      10.6,
+      16.09
+     ]
+    },
+    {
+     "t": 16.51,
+     "at": [
+      10.6,
+      16.09
+     ]
+    },
+    {
+     "t": 18.17,
+     "at": [
+      12,
+      18.48
+     ]
+    },
+    {
+     "t": 18.42,
+     "at": [
+      12,
+      18.48
+     ]
+    },
+    {
+     "t": 20.07,
+     "at": [
+      13.6,
+      16.28
+     ]
+    },
+    {
+     "t": 21,
+     "at": [
+      13.6,
+      16.28
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "d1",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6,
+      6.08
+     ]
+    },
+    {
+     "t": 1.3,
+     "at": [
+      6,
+      6.08
+     ]
+    },
+    {
+     "t": 3.56,
+     "at": [
+      6,
+      11.09
+     ]
+    },
+    {
+     "t": 3.81,
+     "at": [
+      6,
+      11.09
+     ]
+    },
+    {
+     "t": 6.06,
+     "at": [
+      4.6,
+      15.88
+     ]
+    },
+    {
+     "t": 6.31,
+     "at": [
+      4.6,
+      15.88
+     ]
+    },
+    {
+     "t": 8.03,
+     "at": [
+      6,
+      18.48
+     ]
+    },
+    {
+     "t": 8.28,
+     "at": [
+      6,
+      18.48
+     ]
+    },
+    {
+     "t": 9.93,
+     "at": [
+      7.6,
+      16.28
+     ]
+    },
+    {
+     "t": 10.18,
+     "at": [
+      7.6,
+      16.28
+     ]
+    },
+    {
+     "t": 13.87,
+     "at": [
+      8.2,
+      5.68
+     ]
+    },
+    {
+     "t": 21,
+     "at": [
+      8.2,
+      5.68
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "d2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6,
+      3.68
+     ]
+    },
+    {
+     "t": 14.13,
+     "at": [
+      6,
+      3.68
+     ]
+    },
+    {
+     "t": 17,
+     "at": [
+      6,
+      11.09
+     ]
+    },
+    {
+     "t": 17.25,
+     "at": [
+      6,
+      11.09
+     ]
+    },
+    {
+     "t": 19.51,
+     "at": [
+      4.6,
+      15.88
+     ]
+    },
+    {
+     "t": 21,
+     "at": [
+      4.6,
+      15.88
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    3.6
+   ],
+   "dur": 9.1,
+   "skill": "taps"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6,
+    3.6
+   ],
+   "dur": 12.1,
+   "skill": "taps"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.98,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.6,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.81,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    4.6,
+    15.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.09,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.31,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.56,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.6,
+    16.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.56,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.2,
+    5.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.28,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.6,
+    16.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.18,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.2,
+    5.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.83,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.08,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.2,
+    5.4
+   ],
+   "dur": 7.3,
+   "skill": "taps"
+  },
+  {
+   "t": 13.95,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.6,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.12,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.2,
+    5.6
+   ],
+   "dur": 4.3,
+   "skill": "taps"
+  },
+  {
+   "t": 14.13,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.51,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.25,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    4.6,
+    15.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.42,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.6,
+    16.2
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Being good with both feet makes you twice as tricky.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Off you go, and only your left foot gets a touch.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Round the cone and switch, so it's your right foot all the way home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.75,
+   "text": "You're back, so the next one's off with their own ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, use one part of the foot. Too hard, allow one spare touch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.4
+}

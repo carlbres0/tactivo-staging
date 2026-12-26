@@ -1,0 +1,222 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    15
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15,
+    15
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15.8,
+    6.1
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16.1,
+    10.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   15.45,
+   6.1
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.3,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.2,
+    6.1
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.63,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.1,
+    6.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.93,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.1,
+    15.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.41,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.9,
+    6.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.71,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.8,
+    15.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.46,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.94
+  },
+  {
+   "t": 13.57,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.3,
+    10.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.27,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.2,
+    6.1
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.73,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.1,
+    6.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.78,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.1,
+    15.9
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your shy foot only gets braver if you give it a job.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Round each cone with little touches, weaker foot only, no cheating.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.25,
+   "text": "Third corner, pass it back to your mate, who takes it on their weaker foot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.75,
+   "text": "Off they go round the square while you wait for your next turn.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, count corners against the clock. Too hard, shrink the square and walk it.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.71
+}

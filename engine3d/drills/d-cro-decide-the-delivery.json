@@ -1,0 +1,502 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 36,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    19,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  34,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7,
+    11.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    21,
+    12
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    28,
+    12
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    15,
+    7
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    26,
+    21.5
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    32.5,
+    17
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    19,
+    23.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   7,
+   11.85
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.2,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4,
+      15.6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    25,
+    16.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7,
+    20
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15,
+    20
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.35,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.35,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    24.5,
+    18.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.65,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 1.78,
+   "flightStyle": "lofted",
+   "loft": 3.86
+  },
+  {
+   "t": 6.59,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.4,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.59,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19.6,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.59,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.6,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    19,
+    24
+   ],
+   "header": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 6.7,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    25,
+    20.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.75,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    26,
+    15.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.67,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16,
+    19.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.06,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7,
+    20
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 10.48,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23.5,
+    19.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.23,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    25,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.54,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.9
+  },
+  {
+   "t": 11.84,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    19,
+    24
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 12.07,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19.6,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.61,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.6,
+    16.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.61,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.31,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    25.6,
+    18.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.59,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.2,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.98,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.35,
+    15.95
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.86,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16,
+    18.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.87,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7,
+    20
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 15.97,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18.8,
+    18
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.51,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    13.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.39,
+   "type": "pass",
+   "from": "a1",
+   "to": "a4",
+   "flight": 1.03
+  },
+  {
+   "t": 18.82,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    19,
+    24
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Picking the right cross matters far more than hitting a pretty one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "Defender's gone to the front, so lift it over to the back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Now they're hanging back, so drill it low to the front.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Middle's blocked, so cut it back and let them sweep it in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, add a second defender. Too hard, shout where they're going.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.81
+}

@@ -1,0 +1,515 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 28.6
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    9.5,
+    14.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    14.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14,
+    26.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    26.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14,
+    14.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    14.3
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  26.6
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11.7,
+    6.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4.5,
+    5.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6.1,
+    11.2
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    8.1,
+    8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   4.59,
+   5.54
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.9,
+    8.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.7,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.53,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.68
+  },
+  {
+   "t": 1.63,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.1,
+    9.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.59,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.1,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.94,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.7,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.53,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.66
+  },
+  {
+   "t": 3.63,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.9,
+    10.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.54,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.7,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.94,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3.9,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.12,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.9,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.47,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.3,
+    9.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.84,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.76
+  },
+  {
+   "t": 6.94,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.9,
+    8.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.25,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.9,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.46,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.7,
+    18.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.92,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    9.1,
+    19
+   ],
+   "flight": 1.44,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 9.02,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.1,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.74,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.73,
+    13.66
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.33,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.7,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.88,
+   "type": "collect",
+   "player": "a3"
+  },
+  {
+   "t": 11.98,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.7,
+    12.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.23,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.5,
+    17.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.1,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.9,
+    16.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.55,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.7,
+    18.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.48,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.4
+  },
+  {
+   "t": 15.58,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.7,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.68,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.3,
+    18.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.69,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.3,
+    22.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.61,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.5,
+    19
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.87,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.81
+  },
+  {
+   "t": 17.96,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.5,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.72,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.3,
+    20.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.81,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.1,
+    23.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     8,
+     8
+    ],
+    "w": 12,
+    "h": 12,
+    "color": "technical",
+    "label": "Bottom square"
+   },
+   {
+    "at": [
+     8,
+     20.6
+    ],
+    "w": 12,
+    "h": 12,
+    "color": "tactical",
+    "label": "Top square"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Escaping under a shout is playing out from the back in miniature. Calm, then burst.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two squares joined by a narrow neck, like an hourglass on the grass.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Three against one keep ball in the bottom square. The top square stands empty.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "On your call of turn, play the ball through the neck and everyone floods up.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.75,
+   "text": "Controlled up top, a point, and it starts again there.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, the defender chases through the neck. Too hard, two necks.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.24
+}

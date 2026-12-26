@@ -1,0 +1,332 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 27,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "pole",
+   "at": [
+    6.5,
+    16.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    16,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  25,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7,
+    11
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    13,
+    13
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    22,
+    13.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4.5,
+    5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    16,
+    25.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   6.93,
+   11.34
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.5,
+      5.14
+     ]
+    },
+    {
+     "t": 13.19,
+     "at": [
+      4.5,
+      5.14
+     ]
+    },
+    {
+     "t": 16.59,
+     "at": [
+      7,
+      11.14
+     ]
+    },
+    {
+     "t": 18,
+     "at": [
+      7,
+      11.14
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    21.5,
+    15.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.4,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.48,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.31,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.4,
+    20
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.65,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.65,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    21,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.94,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.5,
+    23.3
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.81,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    21.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.81,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    21.6,
+    21.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.82,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 1.52
+  },
+  {
+   "t": 8.74,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    16,
+    26
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 10.32,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.32,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.5,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.49,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22,
+    13.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.19,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    7,
+    11
+   ],
+   "gait": "jog",
+   "newBall": true
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Driving it low across goal asks everyone a horrible question.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Knock it outside the pole and go after it, flat out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Now smash it across, low and hard, past the keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "Far runner, get sliding in and help it over the line.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, make the pole a defender. Too hard, stop the ball first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.71
+}

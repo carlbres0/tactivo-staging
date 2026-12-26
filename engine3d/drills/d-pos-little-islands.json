@@ -1,0 +1,337 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  20,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18.7,
+    5.9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16.1,
+    3.2
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    12.5,
+    11
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   18.46,
+   5.65
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.4
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.2,
+    8.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.92,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.4
+  },
+  {
+   "t": 3.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15,
+    9.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.77,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.8,
+    3.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.19,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.4,
+    5.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.62,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.2,
+    3.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.02,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.4,
+    8.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.56,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.6,
+    5.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.64,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.2,
+    7.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.84,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.4
+  },
+  {
+   "t": 9.18,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.6,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.56,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.4
+  },
+  {
+   "t": 11.06,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.8,
+    8.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.41,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3,
+    18.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.83,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.8,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.15,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.6,
+    10.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 13.63,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.6,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.99,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.6,
+    14.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 15.8,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.4
+  },
+  {
+   "t": 17.29,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.4,
+    16.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     17.5,
+     4.5
+    ],
+    "w": 5,
+    "h": 5,
+    "color": "technical",
+    "label": "Island"
+   },
+   {
+    "at": [
+     4.5,
+     4.5
+    ],
+    "w": 5,
+    "h": 5,
+    "color": "tactical",
+    "label": "Island"
+   },
+   {
+    "at": [
+     4.5,
+     17.5
+    ],
+    "w": 5,
+    "h": 5,
+    "color": "physical",
+    "label": "Island"
+   },
+   {
+    "at": [
+     17.5,
+     17.5
+    ],
+    "w": 5,
+    "h": 5,
+    "color": "social",
+    "label": "Island"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Sharks are no match for two friends who look up together.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pass it there and pass it back while the shark sniffs about.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Time to hop, so off you both go to the next island.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Two more passes and away again before the shark can get you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, let the shark on after one pass. Too hard, make the shark walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.54
+}

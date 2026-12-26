@@ -1,0 +1,322 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.6,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.6,
+    17.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    17.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.6,
+    10
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.8,
+    10
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.9,
+    10
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.1,
+    10
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.2,
+    10
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    10
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7,
+    5.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    7,
+    14.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7,
+   5.75
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.6,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.42,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 0.84
+  },
+  {
+   "t": 2.42,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.4,
+    6.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.58,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.81
+  },
+  {
+   "t": 4.55,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.4,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.71,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 0.95
+  },
+  {
+   "t": 6.66,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.6,
+    5.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.98,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.88
+  },
+  {
+   "t": 9.03,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.6,
+    13.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.18,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 1.04
+  },
+  {
+   "t": 11.11,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.4,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.54,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.75
+  },
+  {
+   "t": 13.95,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.4,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.61,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    3.2,
+    16.4
+   ],
+   "flight": 1.03,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 15.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.4,
+    6.6
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  },
+  {
+   "t": 16.65,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.3,
+    8.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.91,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.7,
+    11.6
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Tennis scoring makes a hundred passes feel like none at all.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "A line of flat cones is the net. You and the player take a court each.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Pass the ball through the net. Control and return within two touches.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "The ball stopping dead, or leaving the court, loses the point.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "First to seven, change ends, and you play honestly.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, one touch returns and smaller courts. Too hard, three touches and a gap in the net.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 7.22
+}

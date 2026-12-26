@@ -1,0 +1,294 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 17
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    13,
+    12.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    12.5
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  15
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    10,
+    12.5
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6,
+    5
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    4.4,
+    9
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13.84,
+   5.31
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6,
+      5.1
+     ]
+    },
+    {
+     "t": 6.98,
+     "at": [
+      6,
+      5.1
+     ]
+    },
+    {
+     "t": 7.92,
+     "at": [
+      6.6,
+      5.7
+     ]
+    },
+    {
+     "t": 9.08,
+     "at": [
+      6.6,
+      5.7
+     ]
+    },
+    {
+     "t": 10.18,
+     "at": [
+      5.6,
+      6.1
+     ]
+    },
+    {
+     "t": 17,
+     "at": [
+      5.6,
+      6.1
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11.4,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.4,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.38,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 3.38,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.4,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.45,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.4,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.98,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.6,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.58,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 0.93,
+   "style": "roll"
+  },
+  {
+   "t": 9.08,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.6,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.01,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.4,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.73,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.6,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.03,
+   "type": "pass",
+   "from": "a2",
+   "to": "gk",
+   "flight": 0.87,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 12.61,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.4,
+    9.6
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Keepers caught mid-step can't dive either way, however quick they are.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Little steps across until you're facing the server, then stop.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Feet are still before it leaves their hands, so you can catch it cleanly.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Roll it back and get across to the other side early.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, servers can delay the throw. Too hard, they count to two first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.23
+}

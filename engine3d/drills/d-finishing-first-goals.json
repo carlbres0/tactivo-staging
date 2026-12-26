@@ -1,0 +1,541 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 15
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.9,
+    6.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.5,
+    6.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    8.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.1,
+    8.6
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    10.7,
+    15
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    5.3,
+    0
+   ],
+   "width": 2,
+   "facing": "n"
+  }
+ ],
+ "area": [
+  2,
+  0,
+  14,
+  15
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10.7,
+    3.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    10.7,
+    1.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.3,
+    11.4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    5.3,
+    13.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10.7,
+   3.95
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10.7,
+      1.27
+     ]
+    },
+    {
+     "t": 2.38,
+     "at": [
+      10.7,
+      1.27
+     ]
+    },
+    {
+     "t": 4.38,
+     "at": [
+      10.7,
+      3.67
+     ]
+    },
+    {
+     "t": 16.48,
+     "at": [
+      10.7,
+      3.67
+     ]
+    },
+    {
+     "t": 17.92,
+     "at": [
+      10.7,
+      5.67
+     ]
+    },
+    {
+     "t": 18.34,
+     "at": [
+      10.7,
+      5.67
+     ]
+    },
+    {
+     "t": 20.5,
+     "at": [
+      10.7,
+      10.27
+     ]
+    },
+    {
+     "t": 22.5,
+     "at": [
+      10.7,
+      10.27
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.3,
+      11.47
+     ]
+    },
+    {
+     "t": 10.64,
+     "at": [
+      5.3,
+      11.47
+     ]
+    },
+    {
+     "t": 13.22,
+     "at": [
+      5.3,
+      6.87
+     ]
+    },
+    {
+     "t": 16.93,
+     "at": [
+      5.3,
+      6.87
+     ]
+    },
+    {
+     "t": 18.34,
+     "at": [
+      5.3,
+      4.87
+     ]
+    },
+    {
+     "t": 22.5,
+     "at": [
+      5.3,
+      4.87
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.3,
+      13.87
+     ]
+    },
+    {
+     "t": 10.69,
+     "at": [
+      5.3,
+      13.87
+     ]
+    },
+    {
+     "t": 12.68,
+     "at": [
+      5.3,
+      11.47
+     ]
+    },
+    {
+     "t": 18.94,
+     "at": [
+      5.3,
+      11.47
+     ]
+    },
+    {
+     "t": 21.21,
+     "at": [
+      5.3,
+      7.57
+     ]
+    },
+    {
+     "t": 22.5,
+     "at": [
+      5.3,
+      7.57
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.7,
+    1.2
+   ],
+   "dur": 1.3,
+   "skill": "taps"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.3,
+    11.4
+   ],
+   "dur": 2.5,
+   "skill": "taps"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.3,
+    13.8
+   ],
+   "dur": 2.5,
+   "skill": "taps"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.7,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.7,
+    3.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.68,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.7,
+    10.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.99,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.7,
+    3.6
+   ],
+   "dur": 1.3,
+   "skill": "taps"
+  },
+  {
+   "t": 4.99,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.3,
+    13.8
+   ],
+   "dur": 1.3,
+   "skill": "taps"
+  },
+  {
+   "t": 5.29,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    10.7,
+    15
+   ]
+  },
+  {
+   "t": 6.69,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.3,
+    11.4
+   ],
+   "dur": 3.7,
+   "skill": "taps"
+  },
+  {
+   "t": 6.69,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.7,
+    3.6
+   ],
+   "dur": 3.7,
+   "skill": "taps"
+  },
+  {
+   "t": 6.69,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.3,
+    13.8
+   ],
+   "dur": 3.7,
+   "skill": "taps"
+  },
+  {
+   "t": 7.09,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 10.64,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.3,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.69,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.3,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.01,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.97,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.3,
+    13.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.48,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.7,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.93,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    5.3,
+    4.8
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 18.34,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.7,
+    10.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.64,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    5.3,
+    0
+   ]
+  },
+  {
+   "t": 18.94,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.3,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 20.39,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.3,
+    4.8
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "At this age the finishing habit you're building is simply wanting to shoot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two short lines, ball each, a mini goal for each line.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Dribble through the gate, one big touch, then shoot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Get your own ball back and join the other line. Count the goals out loud, first to ten.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, weaker foot goals count double. Too hard, bring the gate closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.4
+}

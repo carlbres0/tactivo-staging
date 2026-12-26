@@ -1,0 +1,367 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    16,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -16,
+  -72,
+  48,
+  28
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11.2,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7.6,
+    5.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    4.2,
+    9
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    22,
+    17
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    5.4,
+    18
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    17,
+    27
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    16.4,
+    15
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    14.8,
+    15.4
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    13.2,
+    15.8
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    11.6,
+    16.2
+   ]
+  },
+  {
+   "id": "d5",
+   "team": "blue",
+   "number": 5,
+   "start": [
+    23.6,
+    19
+   ]
+  },
+  {
+   "id": "d6",
+   "team": "blue",
+   "number": 6,
+   "start": [
+    7,
+    20.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11.8,
+   7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    20.2,
+    18
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    21.8,
+    20
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4,
+    15.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d6",
+   "to": [
+    5.6,
+    17.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.4,
+    4.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.41,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    9.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.41,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.4,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.43,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.77,
+   "deadBall": true
+  },
+  {
+   "t": 5.53,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    7.8,
+    15.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.53,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    10.8,
+    15
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.53,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.8,
+    15.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.53,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.8,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.6,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    16,
+    28
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 5.7,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    22.6,
+    22.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.7,
+   "type": "move",
+   "player": "d6",
+   "to": [
+    8.4,
+    23.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.36,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    20,
+    23.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.36,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    11.6,
+    24
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 11,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A wall of four can only block the shot it is expecting.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "First the dummy runs over the ball and the wall waits for a shot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "A short pass slides it outside the wall, where the shooter is already moving.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Hit it first time across the keeper while two runners chase the rebound.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Too easy, let the wall charge out. Too hard, use mannequins as the wall.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.47
+}

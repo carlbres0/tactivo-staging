@@ -1,0 +1,358 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "mannequin",
+   "at": [
+    13,
+    17
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    21,
+    17
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    17,
+    32
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  32,
+  32
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    27,
+    10
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    5.4,
+    6.6
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    28.6,
+    6.6
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    17,
+    31.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   17,
+   7.35
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15.2,
+      8
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    17,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.08,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.31,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    23
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.14,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.23,
+   "flightStyle": "clipped",
+   "loft": 1.86
+  },
+  {
+   "t": 7.24,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    11,
+    25.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.99,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    27,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.99,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.29,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    17,
+    32
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 10.43,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.51,
+    8.39
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.94,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    27,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.04,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.6,
+    24
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.49,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    24,
+    23
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 13.14,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 1.41,
+   "newBall": true,
+   "flightStyle": "clipped",
+   "loft": 2.44
+  },
+  {
+   "t": 14.72,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.42,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    23,
+    25.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.16,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.47,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    17,
+    32
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 19.9,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    7
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 24.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Making your mate slow down turns a lovely pass into a wasted one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Take a touch out of your feet while the runner gets going.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "Clip it over the dummy and into the space ahead of them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Other side now, same weight, so they never break stride.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 24.5,
+   "text": "Too easy, give them two touches to score. Too hard, take the dummies away.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.76
+}

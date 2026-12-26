@@ -1,0 +1,355 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 38,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    29.5,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2,
+  -67,
+  57,
+  24
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    1.4,
+    16
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    23,
+    18.5
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    20.4,
+    18
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    25.4,
+    19.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    26,
+    22.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    29,
+    9
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    19,
+    9
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    30.5,
+    16
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    16,
+    11
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    29.5,
+    22.8
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   1.75,
+   16.04
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    29.5,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    18,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    22.5,
+    18.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    25,
+    19.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.75,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    22,
+    18.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.75,
+   "type": "pass",
+   "from": "d1",
+   "to": "a1",
+   "flight": 1.59,
+   "style": "throw"
+  },
+  {
+   "t": 2.85,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    24.2,
+    19.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.62,
+   "type": "pass",
+   "from": "a1",
+   "to": "a5",
+   "flight": 1.01,
+   "firstTime": true
+  },
+  {
+   "t": 5.79,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    18,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.47,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.5,
+    17.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.55,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    26,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.55,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    30,
+    13.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.55,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    28,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.74,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.74,
+   "type": "dribble",
+   "player": "a5",
+   "to": [
+    12,
+    6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.84,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    15,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.84,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    22.6,
+    17.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.84,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    31.4,
+    17
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 12,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Long throws only hurt when the first touch is theirs.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Sandwich their target, and get your front player on the ball side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "Attack it first and hook it out to your edge.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Now everybody steps up together and leaves them behind.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "Too easy, let them go short. Too hard, throw from closer in.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.68
+}

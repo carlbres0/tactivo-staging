@@ -1,0 +1,219 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 13,
+  "length": 17
+ },
+ "equipment": [
+  {
+   "type": "hoop",
+   "at": [
+    6.5,
+    4
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    6.5,
+    8.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    6.5,
+    13
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  11,
+  15
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4,
+    4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8.65,
+   4
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.5
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    8.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.57,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    4,
+    8.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.28,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.5
+  },
+  {
+   "t": 7.13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.65,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.36,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.5
+  },
+  {
+   "t": 12.21,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    8.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.73,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    4,
+    8.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.44,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.5
+  },
+  {
+   "t": 17.29,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.8,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    4
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Little feet learn loads by sliding a ball to a friend.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Slide it through the ice hole with the inside of your foot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Now waddle up together to find the next hole.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "Top of the ice, so turn round and waddle all the way home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, use your other foot. Too hard, stand closer together.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.89
+}

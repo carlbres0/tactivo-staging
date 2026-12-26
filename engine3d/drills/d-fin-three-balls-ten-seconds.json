@@ -1,0 +1,349 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 30,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    15,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  28,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 2,
+   "start": [
+    25,
+    16.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    15.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 4,
+   "start": [
+    15,
+    5.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15.4,
+    16
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    15,
+    25.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   24.65,
+   16.48
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      15.66
+     ]
+    },
+    {
+     "t": 7.32,
+     "at": [
+      5,
+      15.66
+     ]
+    },
+    {
+     "t": 8.37,
+     "at": [
+      5,
+      16.66
+     ]
+    },
+    {
+     "t": 14.5,
+     "at": [
+      5,
+      16.66
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15,
+      5.66
+     ]
+    },
+    {
+     "t": 6.37,
+     "at": [
+      15,
+      5.66
+     ]
+    },
+    {
+     "t": 7.69,
+     "at": [
+      16,
+      6.66
+     ]
+    },
+    {
+     "t": 10.99,
+     "at": [
+      16,
+      6.66
+     ]
+    },
+    {
+     "t": 12.11,
+     "at": [
+      15,
+      6.16
+     ]
+    },
+    {
+     "t": 14.5,
+     "at": [
+      15,
+      6.16
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    16.2,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.8,
+   "type": "pass",
+   "from": "a1",
+   "to": "a4",
+   "flight": 0.88
+  },
+  {
+   "t": 2.08,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    15,
+    26
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 3.75,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    25,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.83,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14.2,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.28,
+   "type": "pass",
+   "from": "a2",
+   "to": "a4",
+   "flight": 0.92,
+   "newBall": true
+  },
+  {
+   "t": 5.6,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    15,
+    26
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 6.37,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    16,
+    6.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.32,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    16.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.35,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15.6,
+    14.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.99,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.9,
+   "newBall": true
+  },
+  {
+   "t": 9.76,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    14.7,
+    15.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.99,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.29,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    15,
+    26
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 14.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your next chance rarely waits while you admire the last one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "First ball comes rolling in, so strike it first time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Don't watch it, get off and meet the one from the other side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Drop off for the last one, turn and finish the set.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Too easy, let the servers pick the order. Too hard, give a touch on every ball.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 7.91
+}

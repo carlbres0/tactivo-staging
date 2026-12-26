@@ -1,0 +1,643 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    22,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    22
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    22,
+    22
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17.2,
+    10
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14.9,
+    7.3
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9.3,
+    5.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    14.7,
+    14.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    4.2,
+    10.4
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    9.8,
+    19.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.97,
+   9.73
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      19.7,
+      10.6
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      19.7,
+      9.5
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.9,
+    5.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    13.6,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    3.9,
+    11.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    9.8,
+    17.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.3,
+    7.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.72,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.4
+  },
+  {
+   "t": 2.29,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.9,
+    12.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.29,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    8.6,
+    16.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.29,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.2,
+    7.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.3,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    12.1,
+    13.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.57,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.4,
+    11.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.44,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.91
+  },
+  {
+   "t": 4.06,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    12.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.29,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17,
+    5.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.52,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    6.4,
+    12.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.52,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    7.2,
+    17.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.52,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11.6,
+    15.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.55,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.5,
+    12.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.67,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.92
+  },
+  {
+   "t": 5.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.2,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.52,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    8.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.76,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    6.8,
+    18.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.76,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    7,
+    11.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.03,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.5,
+    11.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.28,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.7,
+    4.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.91,
+   "type": "pass",
+   "from": "a4",
+   "to": "a5",
+   "flight": 0.6
+  },
+  {
+   "t": 8.01,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.5,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.67,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.2,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.67,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    7.9,
+    19.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.76,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    12.5,
+    16.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.76,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.8,
+    5.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.49,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.4,
+    7.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.82,
+   "type": "pass",
+   "from": "a5",
+   "to": "a6",
+   "flight": 0.86
+  },
+  {
+   "t": 10.23,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14,
+    16.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.67,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    6.2,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.85,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.3,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.96,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.9,
+    5.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.71,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14.8,
+    15.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.16,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.7,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.16,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.6,
+   "newBall": true
+  },
+  {
+   "t": 12.92,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.5,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.01,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.2,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.2,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14.2,
+    13.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.64,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    3.8,
+    11.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.08,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.6
+  },
+  {
+   "t": 14.85,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    12.7,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.93,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.7,
+    7.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.12,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.3,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.35,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.92,
+   "newBall": true
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A scanning drill wearing a passing costume. Find your next receiver before the ball arrives.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Number the group one to six. The ball goes strictly in number order, then back to one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Everyone moves continuously. No standing and waiting for your number.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.75,
+   "text": "Add a second ball once it's smooth, then a third. A dropped sequence restarts at one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, a second sequence in reverse at the same time. Too hard, stand still, pass in order.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.1
+}

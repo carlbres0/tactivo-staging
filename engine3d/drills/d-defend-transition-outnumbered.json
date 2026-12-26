@@ -1,0 +1,541 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 27
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    17,
+    27
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  32,
+  27
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    17,
+    25.8
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    19.8,
+    13.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14.2,
+    13.6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    17,
+    6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    26,
+    7.4
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    8,
+    7.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   17,
+   6.35
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      16,
+      4.6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    27,
+    13.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    7,
+    13.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    17,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.6,
+    15.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.4,
+    15.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    17,
+    25
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.63,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    27,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.63,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    7,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.86,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    17.8,
+    14.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.96,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.6,
+    17.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.96,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.8,
+    17.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.76,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    25,
+    18.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6,
+   "type": "pass",
+   "from": "d1",
+   "to": "d3",
+   "flight": 1.23,
+   "stride": 7.4
+  },
+  {
+   "t": 6.1,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.2,
+    19.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    20
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.1,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14.6,
+    24.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.12,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    6.4,
+    18.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.85,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18.4,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.4,
+   "type": "dribble",
+   "player": "d3",
+   "to": [
+    5.4,
+    21.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.82,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    23.4,
+    20.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.97,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13.4,
+    25
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.41,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.4,
+    20.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.57,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.6,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.75,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19,
+    18.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.28,
+   "type": "shoot",
+   "player": "d3",
+   "at": [
+    17,
+    27
+   ],
+   "outcome": "save"
+  },
+  {
+   "t": 9.69,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    24.6,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.6,
+    19.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.16,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    5.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.16,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19.8,
+    13.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.56,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    14,
+    13.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.9,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    7.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.08,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    26,
+    7.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.29,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.35,
+    4.95
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.54,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    17,
+    9
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 17.64,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    27,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.64,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19.6,
+    15.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.64,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    14.4,
+    15.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Diving in is the only way to lose this quickly. Reward patience out loud.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two defenders against three or four attackers, over and over.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "The aim isn't to win the ball. It's to delay, funnel inside, and buy time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Defenders score by forcing the attack wide or holding out for ten seconds.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "Rotate defenders every two attacks. This is tiring.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, two against four and hold out for fifteen seconds. Too hard, two against three, six seconds.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.26
+}

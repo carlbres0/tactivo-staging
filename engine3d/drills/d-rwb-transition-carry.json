@@ -1,0 +1,419 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 19,
+  "length": 39
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    16.6,
+    36.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13.1,
+    36.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.5,
+    36.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.9,
+    36.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    36.2
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  17,
+  37
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14.4,
+    9.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4.6,
+    10
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9.2,
+    3.8
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    9.6,
+    9.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.4,
+    18.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.44,
+   4.06
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.4,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.8,
+    10.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.24,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.9
+  },
+  {
+   "t": 1.34,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.4,
+    8.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.6,
+    4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.2,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.46,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.08
+  },
+  {
+   "t": 3.56,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.2,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.7,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.4,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.7,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.4,
+    3.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.86,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.14
+  },
+  {
+   "t": 6.15,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8,
+    6.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.16,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.4,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.32,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.6
+  },
+  {
+   "t": 8.42,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.4,
+    7.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.09,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.8,
+    19.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.17,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    5.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.79,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.6,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.55,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.8,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.66,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.6,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.62,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.71,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.8,
+    33.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 13.89,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    22
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.69,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.6,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.69,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.4,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.17,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.28,
+    36.82
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     9.5,
+     9.5
+    ],
+    "w": 15,
+    "h": 15,
+    "color": "technical",
+    "label": "Box"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Nobody practises the change from tight to open. That transition is where carries are won.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Three against one keeps the ball inside a tight box.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "On your call, whoever has the ball breaks out and carries it up the open channel.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "The change of gear from tight touches to long strides is the point. Eight goes, rotating the defender.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, two defenders inside and one chases the carry. Too hard, name the breakout player in advance.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.96
+}

@@ -1,0 +1,328 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 12
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    6,
+    6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  10,
+  10
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8.8,
+    5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    7.2,
+    5.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8.66,
+   4.68
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8,
+    3.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.6,
+    4.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.44,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.4,
+    2.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.54,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.9,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    2.9,
+    3.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.5,
+    4.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.19,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    4.5,
+    4.65
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 6.29,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5,
+    5.05
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.09,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 7.32,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.19,
+    5.42
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.58,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3,
+    6.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.68,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    4.8,
+    6.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.99,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.5,
+    7.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.36,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.4,
+    9.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.31,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.2,
+    7.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.88,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.7,
+    7.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.74,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    3.3,
+    4.5
+   ],
+   "flight": 0.62,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 14.96,
+   "type": "collect",
+   "player": "d1"
+  },
+  {
+   "t": 15.59,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.7,
+    7.5
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  },
+  {
+   "t": 17.04,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.8,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.64,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    4.8,
+    2.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.95,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    7.8,
+    3.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.71,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.9,
+    4.8
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Defending without a tackle is most of defending at this age.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pairs, a striker with a ball, a bodyguard, and a tall cone as the VIP.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "The striker dribbles anywhere and shoots at the cone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "The bodyguard shields it with no tackling, body in the way, never diving in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Knock it down, striker scores. Survive thirty seconds, bodyguard scores. Then swap.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, two strikers share one ball. Too hard, shoot from outside a circle round the cone.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.41
+}

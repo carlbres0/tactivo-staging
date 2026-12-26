@@ -1,0 +1,348 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    13,
+    3.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    22,
+    13.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13,
+    22.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    13.5
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    13,
+    28
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  24,
+  28
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    20.5,
+    13.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    13,
+    21
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    5.5,
+    13.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13.23,
+   5.26
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11.4,
+      4.6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.13
+  },
+  {
+   "t": 2.5,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.7,
+    16.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.65,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.06
+  },
+  {
+   "t": 3.97,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.03,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.77
+  },
+  {
+   "t": 6.2,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    13,
+    28
+   ],
+   "firstTime": true
+  },
+  {
+   "t": 6.96,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.94,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.94,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.5,
+    13.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.95,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.64,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.5,
+    13.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.79,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    13,
+    5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.2,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11.89,
+    4.72
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.24,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.57,
+   "type": "pass",
+   "from": "a4",
+   "to": "a3",
+   "flight": 1.09,
+   "newBall": true
+  },
+  {
+   "t": 16.82,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.98,
+   "type": "pass",
+   "from": "a3",
+   "to": "a2",
+   "flight": 1.17
+  },
+  {
+   "t": 20.47,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.77
+  },
+  {
+   "t": 20.64,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    13,
+    28
+   ],
+   "firstTime": true
+  },
+  {
+   "t": 21.39,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11,
+    9
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 24.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Knowing only one position leaves you lost when the game moves you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Back to the side, up to the front, lay it off and shoot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "That's one done, so move round a spot and shout your new job.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.25,
+   "text": "New places, same diamond, and this time it goes round the other way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 24.5,
+   "text": "Too easy, call the swap at any moment. Too hard, stop and say jobs first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.42
+}

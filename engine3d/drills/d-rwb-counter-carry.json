@@ -1,0 +1,372 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 50
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    13,
+    50
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  24,
+  50
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13,
+    17
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    6,
+    16
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    16,
+    31
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    13,
+    49.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   13,
+   16.65
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    13,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    9.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.46,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.2,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.94,
+   "type": "tackle",
+   "player": "a1",
+   "from": "d1"
+  },
+  {
+   "t": 5.04,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.5,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.04,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    16,
+    30
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.96,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.06,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.06,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.06,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    15,
+    32
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.4,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    27
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.8,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14,
+    39
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.9,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    8,
+    41
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.9,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10.4,
+    33
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.9,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    29
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.29,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    42
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 16.37,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    46
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.67,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    13,
+    50
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 16.77,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.4,
+    37
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     13,
+     15
+    ],
+    "w": 22,
+    "h": 10,
+    "color": "technical",
+    "label": "Three touches"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Winning it is only half the job when there's open grass ahead.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.5,
+   "text": "Nick it, then three quick touches to get out of the crowd.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "Now you're clear, knock it further ahead and go flat out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.25,
+   "text": "Your mate's taken the last one away, so finish it yourself.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, add a third chaser. Too hard, make the chasers jog.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.31
+}

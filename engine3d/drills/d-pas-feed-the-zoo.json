@@ -1,0 +1,698 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "hoop",
+   "at": [
+    14.5,
+    15
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    5.5,
+    15
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    5.5,
+    5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    14.5,
+    5
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14.5,
+    9.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11.4,
+    11
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    7.2,
+    9.4
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    11,
+    4.2
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    10.8,
+    7
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.5,
+   9.75
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4,
+      10.1
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      4,
+      10.1
+     ]
+    },
+    {
+     "t": 2.52,
+     "at": [
+      4.4,
+      7.5
+     ]
+    },
+    {
+     "t": 2.77,
+     "at": [
+      4.4,
+      7.5
+     ]
+    },
+    {
+     "t": 4.46,
+     "at": [
+      6,
+      5.5
+     ]
+    },
+    {
+     "t": 5.25,
+     "at": [
+      6,
+      5.5
+     ]
+    },
+    {
+     "t": 6.88,
+     "at": [
+      8.4,
+      5.1
+     ]
+    },
+    {
+     "t": 9.59,
+     "at": [
+      8.4,
+      5.1
+     ]
+    },
+    {
+     "t": 11.18,
+     "at": [
+      10.4,
+      3.9
+     ]
+    },
+    {
+     "t": 11.49,
+     "at": [
+      10.4,
+      3.9
+     ]
+    },
+    {
+     "t": 13.3,
+     "at": [
+      8.6,
+      6.1
+     ]
+    },
+    {
+     "t": 16,
+     "at": [
+      8.6,
+      6.1
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a5",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11,
+      4.3
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      11,
+      4.3
+     ]
+    },
+    {
+     "t": 2.42,
+     "at": [
+      13.4,
+      4.3
+     ]
+    },
+    {
+     "t": 2.67,
+     "at": [
+      13.4,
+      4.3
+     ]
+    },
+    {
+     "t": 4.72,
+     "at": [
+      16,
+      6.5
+     ]
+    },
+    {
+     "t": 5.25,
+     "at": [
+      16,
+      6.5
+     ]
+    },
+    {
+     "t": 6.87,
+     "at": [
+      16,
+      8.9
+     ]
+    },
+    {
+     "t": 9.01,
+     "at": [
+      16,
+      8.9
+     ]
+    },
+    {
+     "t": 9.95,
+     "at": [
+      15.4,
+      9.5
+     ]
+    },
+    {
+     "t": 12.17,
+     "at": [
+      15.4,
+      9.5
+     ]
+    },
+    {
+     "t": 13.72,
+     "at": [
+      15,
+      11.7
+     ]
+    },
+    {
+     "t": 16,
+     "at": [
+      15,
+      11.7
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.2,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.4,
+    7.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.4,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    13.4,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    12.6,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14.5,
+    15
+   ],
+   "flight": 0.56,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.6,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.41,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    13.6,
+    8.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.41,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9.4,
+    7.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.67,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    16,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.77,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.77,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 5.25,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.8,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.25,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.4,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.25,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11.4,
+    7.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.25,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    16,
+    8.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.25,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    13,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.75,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    11,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.72,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.72,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    12.2,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.03,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    5.5,
+    15
+   ],
+   "flight": 0.55,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 8.75,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    14.5,
+    5
+   ],
+   "flight": 0.61,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 8.88,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.6,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.96,
+   "type": "collect",
+   "player": "a4"
+  },
+  {
+   "t": 9.01,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    15.4,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.6,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.4,
+    3.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.26,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.8,
+    14.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.84,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.4,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.32,
+   "type": "shoot",
+   "player": "a5",
+   "at": [
+    14.5,
+    15
+   ],
+   "flight": 0.57,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 11.49,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.6,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.54,
+   "type": "collect",
+   "player": "a6"
+  },
+  {
+   "t": 12.17,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    15,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.14,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.4,
+    8.8
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 16,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     14.5,
+     15
+    ],
+    "w": 4,
+    "h": 4,
+    "color": "technical",
+    "label": "Lion"
+   },
+   {
+    "at": [
+     5.5,
+     15
+    ],
+    "w": 4,
+    "h": 4,
+    "color": "tactical",
+    "label": "Hippo"
+   },
+   {
+    "at": [
+     5.5,
+     5
+    ],
+    "w": 4,
+    "h": 4,
+    "color": "physical",
+    "label": "Croc"
+   },
+   {
+    "at": [
+     14.5,
+     5
+    ],
+    "w": 4,
+    "h": 4,
+    "color": "social",
+    "label": "Frog"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Hungry animals are picky, so your pass has to arrive gently.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Roll it off your foot so it stops in the lion's mouth.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "Your partner grabs it, and you both race to the next animal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "Now it's their turn to feed, so give the hippo its lunch.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Too easy, use your other foot. Too hard, step in closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.51
+}

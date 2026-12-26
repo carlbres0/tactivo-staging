@@ -1,0 +1,350 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    18,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  30,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    12
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    15,
+    14
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    25,
+    10
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    7,
+    17
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    16.5,
+    18.5
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    22,
+    20.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    18,
+    23.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   11.73,
+   6.23
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    24.5,
+    11.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.21,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.06,
+   "stride": 2.45
+  },
+  {
+   "t": 1.28,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.31,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.4,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.06,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.44,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15,
+    17.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.44,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    24,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.45,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    5.8,
+    21.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.55,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.55,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    22.5,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.64,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.8,
+    22.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.93,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14.5,
+    21
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.93,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.93,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    22.5,
+    18.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.92,
+   "type": "pass",
+   "from": "a2",
+   "to": "a4",
+   "flight": 1.74,
+   "flightStyle": "lofted",
+   "loft": 3.72
+  },
+  {
+   "t": 6.01,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    16.6,
+    21.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.01,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    23.4,
+    22.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.82,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.5,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.83,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    18,
+    24
+   ],
+   "header": true,
+   "corner": "left",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 10,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Being trapped on the byline isn't the end of your attack.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "The defender gets across, so there's no way past on the outside.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Stop it and stand it up high, beyond the keeper to the back post.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "Your runner arrives late, gets up and heads it down into the goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Too easy, add another back-post defender. Too hard, catch it first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2
+}

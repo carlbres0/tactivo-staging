@@ -1,0 +1,488 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    11,
+    14
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  14
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    11,
+    12.9
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    16.4,
+    8
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    11,
+    5.6
+   ]
+  },
+  {
+   "id": "n3",
+   "team": "neutral",
+   "number": 3,
+   "start": [
+    5.6,
+    8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.14,
+   8.24
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11,
+      5.71
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      11,
+      5.71
+     ]
+    },
+    {
+     "t": 1.85,
+     "at": [
+      11.8,
+      6.31
+     ]
+    },
+    {
+     "t": 2.7,
+     "at": [
+      11.8,
+      6.31
+     ]
+    },
+    {
+     "t": 3.79,
+     "at": [
+      10.8,
+      5.91
+     ]
+    },
+    {
+     "t": 14.69,
+     "at": [
+      10.8,
+      5.91
+     ]
+    },
+    {
+     "t": 15.74,
+     "at": [
+      11.6,
+      6.51
+     ]
+    },
+    {
+     "t": 15.99,
+     "at": [
+      11.6,
+      6.51
+     ]
+    },
+    {
+     "t": 17.12,
+     "at": [
+      10.8,
+      5.71
+     ]
+    },
+    {
+     "t": 18.72,
+     "at": [
+      10.8,
+      5.71
+     ]
+    },
+    {
+     "t": 19.58,
+     "at": [
+      11.4,
+      6.11
+     ]
+    },
+    {
+     "t": 20.5,
+     "at": [
+      11.4,
+      6.11
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "n3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.6,
+      8.11
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      5.6,
+      8.11
+     ]
+    },
+    {
+     "t": 1.77,
+     "at": [
+      5.2,
+      7.31
+     ]
+    },
+    {
+     "t": 2.9,
+     "at": [
+      5.2,
+      7.31
+     ]
+    },
+    {
+     "t": 4.13,
+     "at": [
+      6.2,
+      8.11
+     ]
+    },
+    {
+     "t": 6.53,
+     "at": [
+      6.2,
+      8.11
+     ]
+    },
+    {
+     "t": 7.51,
+     "at": [
+      5.4,
+      7.71
+     ]
+    },
+    {
+     "t": 9.36,
+     "at": [
+      5.4,
+      7.71
+     ]
+    },
+    {
+     "t": 10.4,
+     "at": [
+      6.2,
+      8.31
+     ]
+    },
+    {
+     "t": 20.5,
+     "at": [
+      6.2,
+      8.31
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      16.9,
+      7.5
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    11.8,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    5.2,
+    7.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.87
+  },
+  {
+   "t": 2.7,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    10.8,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.9,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    6.2,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.12,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 0.91,
+   "style": "roll"
+  },
+  {
+   "t": 6.53,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    5.4,
+    7.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8,
+   "type": "pass",
+   "from": "n2",
+   "to": "gk",
+   "flight": 0.66,
+   "newBall": true,
+   "flightStyle": "clipped",
+   "loft": 1.5
+  },
+  {
+   "t": 8.76,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    15.4,
+    7.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.36,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    6.2,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.79,
+   "type": "pass",
+   "from": "gk",
+   "to": "n2",
+   "flight": 0.89,
+   "style": "roll"
+  },
+  {
+   "t": 10.24,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    16.2,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.17,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    15.4,
+    7.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.96,
+   "type": "pass",
+   "from": "n3",
+   "to": "gk",
+   "flight": 1.56,
+   "newBall": true,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 14.69,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    16.4,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.69,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    11.6,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.99,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    10.8,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.39,
+   "type": "pass",
+   "from": "gk",
+   "to": "n3",
+   "flight": 0.84,
+   "style": "roll"
+  },
+  {
+   "t": 18.72,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    15.6,
+    7.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.72,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    11.4,
+    6
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Fatigue exposes lazy footwork first. The moment the feet stop moving, stop the round.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Three servers deliver in continuous rotation. Low, chest, high.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.5,
+   "text": "The keeper returns each ball and immediately faces the next.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.25,
+   "text": "Thirty seconds of work, thirty seconds of rest. Six rounds. Technique has to hold as the arms tire.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, a fourth server so the rotation is unpredictable. Too hard, two servers, slower.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.61
+}

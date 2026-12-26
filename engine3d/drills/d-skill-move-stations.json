@@ -1,0 +1,658 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "pole",
+   "at": [
+    7.8,
+    5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    7.8,
+    13
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    7.8,
+    21
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12.4,
+    4.9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    12.6,
+    13
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    2.8,
+    21
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.06,
+   4.96
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      12.6,
+      13.07
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      12.6,
+      13.07
+     ]
+    },
+    {
+     "t": 2.7,
+     "at": [
+      9,
+      13.07
+     ]
+    },
+    {
+     "t": 2.95,
+     "at": [
+      9,
+      13.07
+     ]
+    },
+    {
+     "t": 4.95,
+     "at": [
+      10.8,
+      9.47
+     ]
+    },
+    {
+     "t": 5.2,
+     "at": [
+      10.8,
+      9.47
+     ]
+    },
+    {
+     "t": 6.96,
+     "at": [
+      12.4,
+      11.67
+     ]
+    },
+    {
+     "t": 7.21,
+     "at": [
+      12.4,
+      11.67
+     ]
+    },
+    {
+     "t": 9.13,
+     "at": [
+      9,
+      13.07
+     ]
+    },
+    {
+     "t": 9.38,
+     "at": [
+      9,
+      13.07
+     ]
+    },
+    {
+     "t": 11.43,
+     "at": [
+      10.8,
+      16.87
+     ]
+    },
+    {
+     "t": 11.68,
+     "at": [
+      10.8,
+      16.87
+     ]
+    },
+    {
+     "t": 14.09,
+     "at": [
+      12.6,
+      20.67
+     ]
+    },
+    {
+     "t": 14.54,
+     "at": [
+      12.6,
+      20.67
+     ]
+    },
+    {
+     "t": 16.42,
+     "at": [
+      9.1,
+      21.07
+     ]
+    },
+    {
+     "t": 16.67,
+     "at": [
+      9.1,
+      21.07
+     ]
+    },
+    {
+     "t": 19.61,
+     "at": [
+      12.6,
+      22.47
+     ]
+    },
+    {
+     "t": 19.86,
+     "at": [
+      12.6,
+      22.47
+     ]
+    },
+    {
+     "t": 21.13,
+     "at": [
+      12.6,
+      20.87
+     ]
+    },
+    {
+     "t": 21.38,
+     "at": [
+      12.6,
+      20.87
+     ]
+    },
+    {
+     "t": 22.59,
+     "at": [
+      11.2,
+      20.47
+     ]
+    },
+    {
+     "t": 23.5,
+     "at": [
+      11.2,
+      20.47
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.8,
+      21.07
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      2.8,
+      21.07
+     ]
+    },
+    {
+     "t": 2.72,
+     "at": [
+      6.5,
+      21.07
+     ]
+    },
+    {
+     "t": 2.97,
+     "at": [
+      6.5,
+      21.07
+     ]
+    },
+    {
+     "t": 6.01,
+     "at": [
+      2.6,
+      22.47
+     ]
+    },
+    {
+     "t": 6.26,
+     "at": [
+      2.6,
+      22.47
+     ]
+    },
+    {
+     "t": 7.72,
+     "at": [
+      3,
+      20.47
+     ]
+    },
+    {
+     "t": 7.97,
+     "at": [
+      3,
+      20.47
+     ]
+    },
+    {
+     "t": 9.86,
+     "at": [
+      6.5,
+      21.07
+     ]
+    },
+    {
+     "t": 10.11,
+     "at": [
+      6.5,
+      21.07
+     ]
+    },
+    {
+     "t": 13.13,
+     "at": [
+      3.2,
+      18.67
+     ]
+    },
+    {
+     "t": 13.38,
+     "at": [
+      3.2,
+      18.67
+     ]
+    },
+    {
+     "t": 17.78,
+     "at": [
+      3.3,
+      5.27
+     ]
+    },
+    {
+     "t": 18.03,
+     "at": [
+      3.3,
+      5.27
+     ]
+    },
+    {
+     "t": 21.95,
+     "at": [
+      11.6,
+      6.67
+     ]
+    },
+    {
+     "t": 23.5,
+     "at": [
+      11.6,
+      6.67
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.5,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.2,
+    6.4
+   ],
+   "gait": "run",
+   "skill": "stepover"
+  },
+  {
+   "t": 2.95,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.8,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.97,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    2.6,
+    22.4
+   ],
+   "dur": 3.04,
+   "skill": "dragback",
+   "gait": "run"
+  },
+  {
+   "t": 5.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.4,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.41,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.2,
+    4.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.26,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3,
+    20.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.07,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.6,
+    6.4
+   ],
+   "gait": "run",
+   "skill": "stepover"
+  },
+  {
+   "t": 7.21,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.97,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.5,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.8,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.11,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3.2,
+    18.6
+   ],
+   "dur": 3.02,
+   "skill": "dragback",
+   "gait": "run"
+  },
+  {
+   "t": 11.32,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.6,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.68,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.6,
+    20.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.38,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3.3,
+    5.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.54,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.1,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.84,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.51,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.8,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.67,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.6,
+    22.4
+   ],
+   "dur": 2.94,
+   "skill": "dragback",
+   "gait": "run"
+  },
+  {
+   "t": 18.03,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.6,
+    6.6
+   ],
+   "dur": 3.93,
+   "skill": "stepover",
+   "gait": "run"
+  },
+  {
+   "t": 18.61,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.6,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.86,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.6,
+    20.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 20.43,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.4,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 21.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.2,
+    20.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 23.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Sell it with the shoulders and go. An ugly step over at speed beats everyone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One named move per station. Step over, Cruyff, drag back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Dribble in at pace, sell the move, accelerate away. The burst after the move is the point.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Rotate every few reps, both feet before moving on. Finish with a free run, any move.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23.5,
+   "text": "Too easy, a passive defender replaces the mannequin at one station. Too hard, walking pace, one foot.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 6.04
+}

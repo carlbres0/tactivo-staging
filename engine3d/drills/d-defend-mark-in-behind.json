@@ -1,0 +1,384 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    17,
+    30
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  32,
+  30
+ ],
+ "teams": {
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    17,
+    4.6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    23,
+    13.6
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    21.6,
+    15
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    17,
+    29
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   16.9,
+   4.94
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15.4,
+      4.2
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21.8,
+    12.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.2,
+    14.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    17.8,
+    28.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    16.6,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.41,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.3,
+    19.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.41,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    18.2,
+    28.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.41,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23,
+    19.9
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.28,
+   "type": "pass",
+   "from": "n1",
+   "to": "d1",
+   "flight": 1.53
+  },
+  {
+   "t": 5.21,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    17,
+    30
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 5.98,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    16.2,
+    4.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.03,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.5,
+    15.1
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.23,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22.4,
+    14.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.61,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    15.8,
+    4.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.57,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    16.6,
+    6
+   ],
+   "gait": "jog",
+   "newBall": true
+  },
+  {
+   "t": 9.62,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    17.4,
+    28.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.82,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22.2,
+    22.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.87,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    24.2,
+    22
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.19,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    21.2,
+    24
+   ],
+   "flight": 1.86,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 13.22,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 13.31,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    24,
+    23.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.85,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    17.8,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.71,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.63,
+   "toFeet": true
+  },
+  {
+   "t": 16.31,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22.8,
+    17.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.56,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.6,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.66,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 2.24
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Losing a runner is a head position problem. If they can only see the ball, they're already beaten.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Attackers make runs in behind from a central server on a random trigger.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Defenders see ball and runner. Never turn your back on either.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "Track the run all the way, shoulder to shoulder, no grabbing. Ten runs, then swap.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, two runners at once so defenders have to talk. Too hard, one runner, announced first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.98
+}

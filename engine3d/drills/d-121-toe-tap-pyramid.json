@@ -1,0 +1,296 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 10,
+  "length": 10
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7.2,
+    2.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.8,
+    2.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.2,
+    7.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.8,
+    7.2
+   ]
+  }
+ ],
+ "area": [
+  2.5,
+  2.5,
+  7.5,
+  7.5
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6.3,
+    6.2
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    4.6,
+    4.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.32,
+   5.85
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.3,
+    6.2
+   ],
+   "dur": 3.1,
+   "skill": "taps"
+  },
+  {
+   "t": 1.6,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.9,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.4,
+    4.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.46,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.9,
+    3.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.32,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.3,
+    4.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.44,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.7,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.57,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.2,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.81,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.2,
+    6.4
+   ],
+   "dur": 1.9,
+   "skill": "taps"
+  },
+  {
+   "t": 10.16,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.6,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.71,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.5,
+    4.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.01,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    6.2,
+    3.3
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 12.88,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.7,
+    4.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.91,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 15.63,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.2,
+    3.65
+   ],
+   "dur": 3.1,
+   "skill": "taps"
+  },
+  {
+   "t": 16.13,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.4,
+    4.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.73,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.8,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.98,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.2,
+    3.65
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The lap between floors resets the legs and hides the recovery inside the game.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Climb the pyramid. Ten toe taps, then twenty, then thirty, you counting.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Between floors, a lap of you dribbling with the weak foot only.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.75,
+   "text": "Fumble a floor, finish it anyway. The pyramid forgives, the clock doesn't.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.25,
+   "text": "Top floor reached, they're king of the pyramid. Photo pose optional.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, climb it against the watch, add a fifty floor summit. Too hard, smaller floors.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.44
+}

@@ -1,0 +1,206 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 30
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  18,
+  28
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15,
+    9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9,
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    10,
+    25
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.69,
+   8.84
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.4,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.5,
+   "style": "throw"
+  },
+  {
+   "t": 2.98,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.5,
+   "firstTime": true,
+   "flightStyle": "clipped",
+   "loft": 2.76
+  },
+  {
+   "t": 4.65,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.8,
+   "type": "pass",
+   "from": "a3",
+   "to": "a2",
+   "flight": 1.75
+  },
+  {
+   "t": 7.55,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.46,
+   "firstTime": true,
+   "flightStyle": "clipped",
+   "loft": 2.61
+  },
+  {
+   "t": 9.18,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.5,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.18,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.33,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 1.64
+  },
+  {
+   "t": 13.29,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.67
+  },
+  {
+   "t": 13.96,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.42,
+   "firstTime": true,
+   "flightStyle": "clipped",
+   "loft": 2.47
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     10,
+     25
+    ],
+    "w": 6,
+    "h": 6,
+    "color": "technical",
+    "label": "Land it here"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Clearing your lines is a skill, so give it a proper warm up.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Lob it up and volley it high, all the way to your mate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Now side foot this one straight back, first time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.25,
+   "text": "This comes from the side, so wrap your foot round and hook it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, call the foot late. Too hard, allow one touch first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.22
+}

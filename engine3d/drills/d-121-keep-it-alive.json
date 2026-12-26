@@ -1,0 +1,320 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    12,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    12
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  12
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7,
+    6.7
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    7,
+    10.7
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.12,
+   6.37
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.3,
+    7.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.5,
+    5.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.87,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.5,
+    4.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.92,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.5,
+    6.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.36,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.9,
+    7.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.41,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.5,
+    5.1
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.5,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.9,
+    8.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.06,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.1,
+    8.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.36,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.7,
+    10.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.7,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.1,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.3,
+    10.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.22,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.1,
+    8.1
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.4,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.3,
+    7.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.86,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.5,
+    7.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.1,
+    6.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.45,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.3,
+    5.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.75,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.3,
+    4.1
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.98,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.7,
+    3.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.49,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.8,
+    5.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.79,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.7,
+    4.7
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Ten seconds against a real press feels like a minute. This is the bravest drill in the plan.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One box, one ball, and you hunting it for real.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "They keep it alive any way they can. Shields, turns, escapes.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.75,
+   "text": "Every full ten seconds survived is a point, counted out loud. Three rounds, your hunger rising each one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, the box shrinks each round. Too hard, hands behind your back, one gear down.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.63
+}

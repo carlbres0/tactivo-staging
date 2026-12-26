@@ -1,0 +1,237 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15,
+    5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    15
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15,
+    15
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13.7,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5.71,
+    5.71
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.71,
+    14.29
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    14.29,
+    14.29
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    16.7,
+    3.3
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13.35,
+   5.03
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    16,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.8
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.32,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.86
+  },
+  {
+   "t": 4.17,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.5,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.86
+  },
+  {
+   "t": 6.35,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    16,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.67,
+   "type": "pass",
+   "from": "a4",
+   "to": "a5",
+   "flight": 0.93
+  },
+  {
+   "t": 8.52,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    16,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.92,
+   "type": "pass",
+   "from": "a5",
+   "to": "a1",
+   "flight": 1
+  },
+  {
+   "t": 10.77,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    7.2,
+    5
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 17.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your breathing can set the speed of the whole square.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Breathe out as you pass it on to the next corner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Now stroll after it, shoulders loose and legs heavy.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Round it goes, nobody hurrying, until the breathing is steady.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.5,
+   "text": "Too easy, weaker foot only. Too hard, make the square smaller.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.66
+}

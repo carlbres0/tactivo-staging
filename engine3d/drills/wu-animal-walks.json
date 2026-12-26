@@ -1,0 +1,549 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 19,
+  "length": 19
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    17,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13.25,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.5,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.75,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    17,
+    17
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13.25,
+    17
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.5,
+    17
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.75,
+    17
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    17
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  17,
+  17
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    17.45,
+    5.4
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15.1,
+    2.7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11.4,
+    2.7
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    7.6,
+    2.7
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    3.9,
+    2.7
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.2,
+   15.8
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14.7,
+      15.8
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11,
+      15.8
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.5,
+      15.8
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.1,
+    6
+   ],
+   "dur": 2.75,
+   "skill": "hop"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    6
+   ],
+   "dur": 2.75,
+   "skill": "hop"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    6
+   ],
+   "dur": 2.75,
+   "skill": "hop"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.9,
+    6
+   ],
+   "dur": 2.75,
+   "skill": "hop"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    18.2,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.55,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    18.2,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.1,
+    6
+   ],
+   "dur": 2,
+   "skill": "stretch"
+  },
+  {
+   "t": 3.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    6
+   ],
+   "dur": 2,
+   "skill": "stretch"
+  },
+  {
+   "t": 3.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    6
+   ],
+   "dur": 2,
+   "skill": "stretch"
+  },
+  {
+   "t": 4.05,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.9,
+    6
+   ],
+   "dur": 2,
+   "skill": "stretch"
+  },
+  {
+   "t": 6.05,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    16.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.05,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    18.2,
+    14.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.25,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.1,
+    16.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.25,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    16.3
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.45,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.9,
+    16.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.6,
+   "type": "collect",
+   "player": "a3"
+  },
+  {
+   "t": 9.86,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.1,
+    16.3
+   ],
+   "dur": 1.1,
+   "skill": "hop"
+  },
+  {
+   "t": 10.06,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.9,
+    16.3
+   ],
+   "dur": 1.1,
+   "skill": "hop"
+  },
+  {
+   "t": 10.59,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    16.3
+   ],
+   "dur": 2,
+   "skill": "stretch"
+  },
+  {
+   "t": 10.59,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    18.2,
+    12.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.35,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    7.6,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.41,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.9,
+    16.3
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 13.42,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    16.3
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 13.67,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.1,
+    12.2
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 13.67,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    11.8
+   ],
+   "dur": 2,
+   "skill": "stretch"
+  },
+  {
+   "t": 15.7,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    18.2,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.95,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    3.9,
+    11.8
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 15.95,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.1,
+    12.2
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 18.07,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    11.8
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 18.32,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.9,
+    11.8
+   ],
+   "dur": 2,
+   "skill": "stretch"
+  },
+  {
+   "t": 18.32,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    11.4,
+    12.2
+   ],
+   "gait": "run",
+   "newBall": true
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Little ones don't warm up, they play, so this is a warm-up disguised as a zoo.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Cross the square as whatever animal you call. Bear crawl, crab walk, frog jumps, flamingo balance.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Whistle means freeze like a statue. Last to freeze picks the next animal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Race the last two animals down the square, then everyone dribbles across as their favourite one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, add a ball from the start. Too hard, walk each animal through before racing.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.16
+}

@@ -1,0 +1,515 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 36,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    18,
+    22
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  34,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18,
+    11
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    17.4,
+    13
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    30.6,
+    15.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.4,
+    15.4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    23,
+    5.4
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    13.4,
+    5.6
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    18,
+    21.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   30.27,
+   15.28
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.4,
+      15.59
+     ]
+    },
+    {
+     "t": 4.9,
+     "at": [
+      5.4,
+      15.59
+     ]
+    },
+    {
+     "t": 6.36,
+     "at": [
+      5.6,
+      17.19
+     ]
+    },
+    {
+     "t": 22.5,
+     "at": [
+      5.6,
+      17.19
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      31.4,
+      14.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20,
+    13.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    21,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15.2,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.4,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18.4,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.9,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21.6,
+    15.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.83,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.9
+  },
+  {
+   "t": 3.93,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19.2,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.9,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    23,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.9,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.6,
+    17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.35,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    18,
+    22
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 6.44,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13,
+    5.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.91,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.91,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    17.4,
+    21.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.91,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    30.8,
+    14.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.4,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.51,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14.4,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.51,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    21.6,
+    6.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.94,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    12.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.01,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18.6,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.89,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    30.2,
+    16.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.32,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.4,
+    15.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 13.57,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 1.88,
+   "newBall": true
+  },
+  {
+   "t": 13.66,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    17,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.62,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    20.8,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.06,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    18,
+    22
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 17.16,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14.6,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.64,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    18.4,
+    10.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.64,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17,
+    12.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.64,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21.6,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.64,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    18,
+    21.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.64,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    30.7,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.81,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.2,
+    11.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The goal is scored by the movement two seconds earlier. Coach the yard they win, not the strike.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The striker starts marked by a defender on the penalty spot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "Movement first. Go across the defender to the near post, or drop then spin in behind.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "The server delivers as the movement starts, not before. Score inside two touches. Six goes, then swap.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, the server chooses the delivery so nothing's pre planned. Too hard, the defender follows without contesting.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.04
+}

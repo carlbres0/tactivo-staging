@@ -1,0 +1,304 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 34
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  26,
+  32
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14,
+    15.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.8,
+    16
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    18,
+    28.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.97,
+   5.35
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    15.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.4,
+    13.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.43,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.86
+  },
+  {
+   "t": 2.29,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.86,
+   "firstTime": true
+  },
+  {
+   "t": 2.46,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    16.6,
+    28.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.32,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.32,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    15.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.47,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.08
+  },
+  {
+   "t": 5.72,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    18,
+    28
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.42,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    12,
+    16.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.96,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.26,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.6
+  },
+  {
+   "t": 9.11,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.18,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 1.34
+  },
+  {
+   "t": 11.03,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.6,
+    16.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.68,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    19,
+    27
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.68,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.6,
+    16.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.84,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.09
+  },
+  {
+   "t": 14.1,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.6,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.8,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    16,
+    20.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.85,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.16,
+   "type": "pass",
+   "from": "a2",
+   "to": "a4",
+   "flight": 0.72
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your hips decide how much of the pitch you get to use.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Facing the passer, all you've really got is the way back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Turn halfway and suddenly that player out wide is on.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.75,
+   "text": "Now stand fully side on, and you can go all the way forward.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, passer picks the target late. Too hard, stop the ball and look.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 6.27
+}

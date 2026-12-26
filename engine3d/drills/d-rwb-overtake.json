@@ -1,0 +1,476 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15,
+    5.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    5.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15,
+    21
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    21
+   ]
+  },
+  {
+   "type": "pole",
+   "at": [
+    10,
+    13
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12.4,
+    5.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7.6,
+    5.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    12.4,
+    3.2
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    7.6,
+    3.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.4,
+   5.95
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7.6,
+      5.7
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      7.6,
+      5.7
+     ]
+    },
+    {
+     "t": 3.87,
+     "at": [
+      7.6,
+      9.7
+     ]
+    },
+    {
+     "t": 4.17,
+     "at": [
+      7.6,
+      9.7
+     ]
+    },
+    {
+     "t": 7.77,
+     "at": [
+      7.6,
+      21.9
+     ]
+    },
+    {
+     "t": 8.02,
+     "at": [
+      7.6,
+      21.9
+     ]
+    },
+    {
+     "t": 9.77,
+     "at": [
+      5,
+      22.7
+     ]
+    },
+    {
+     "t": 10.02,
+     "at": [
+      5,
+      22.7
+     ]
+    },
+    {
+     "t": 12.28,
+     "at": [
+      3.6,
+      19.1
+     ]
+    },
+    {
+     "t": 12.71,
+     "at": [
+      3.6,
+      19.1
+     ]
+    },
+    {
+     "t": 17.2,
+     "at": [
+      3.6,
+      10.1
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      3.6,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      12.4,
+      3.3
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      12.4,
+      3.3
+     ]
+    },
+    {
+     "t": 2.52,
+     "at": [
+      12.4,
+      5.3
+     ]
+    },
+    {
+     "t": 12.71,
+     "at": [
+      12.4,
+      5.3
+     ]
+    },
+    {
+     "t": 15.58,
+     "at": [
+      12.4,
+      13.5
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      12.4,
+      13.5
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7.6,
+      3.3
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      7.6,
+      3.3
+     ]
+    },
+    {
+     "t": 2.52,
+     "at": [
+      7.6,
+      5.3
+     ]
+    },
+    {
+     "t": 12.71,
+     "at": [
+      7.6,
+      5.3
+     ]
+    },
+    {
+     "t": 16.05,
+     "at": [
+      7.6,
+      9.7
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      7.6,
+      9.7
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.6,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.4,
+    5.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.6,
+    5.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.4,
+    13.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.17,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.6,
+    21.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.47,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.4,
+    17.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.17,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.4,
+    21.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.02,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    22.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.26,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15,
+    22.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.02,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.6,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.64,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.4,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.6,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.71,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.4,
+    13.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 12.71,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.6,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.4,
+    10
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Changing gear is what leaves a chaser standing.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One of you flies off while the other one tiptoes the ball along.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Reach the pole and swap, so the tortoise zooms past the hare.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.75,
+   "text": "Jog back round the outside while the next two set off.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, pick your own moment to overtake. Too hard, walk and jog it.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.4
+}

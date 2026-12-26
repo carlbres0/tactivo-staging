@@ -1,0 +1,275 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    9.6,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.6,
+    10.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    10.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.6,
+    19.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    19.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.6,
+    27.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    27.6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  10,
+  28
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7.2,
+    3.8
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.6,
+    4.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.2,
+   4.15
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.2,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.49,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.2,
+    22.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.59,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    22.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.01,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.2,
+    20.4
+   ],
+   "gait": "jog",
+   "skill": "dragback"
+  },
+  {
+   "t": 9.4,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    20.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.92,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.2,
+    12.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.03,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    12.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.25,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.25,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.2,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.27,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.2,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.27,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    5.2
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Most players own two gears. Matches are won in the changes between them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "A long channel. You jog alongside calling gears one to five.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Gear one is a crawl with tiny touches. Gear five is a sprint, ball driven ahead.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "The touch has to match the gear. Big at speed, small at a crawl.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.75,
+   "text": "Two lengths, gears shuffled cruelly on the second.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, gear five ends with a shot. Too hard, three gears, in order.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.6
+}

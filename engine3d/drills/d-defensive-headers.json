@@ -1,0 +1,369 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 30,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    23.6,
+    8.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    23.6,
+    12.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    8.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    12.4
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    15,
+    22
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  28,
+  22
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    15,
+    6.8
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17.2,
+    18
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    12.8,
+    18
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    26,
+    10.4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4,
+    10.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   15.07,
+   7.14
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.4,
+    15.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.4,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.4,
+    19.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.45,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 4.51,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    26,
+    9.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.51,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 1.13,
+   "header": true
+  },
+  {
+   "t": 4.51,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.6,
+    18.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.64,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.6,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.66,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.6,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.24,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.2,
+    18.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.79,
+   "type": "pass",
+   "from": "a3",
+   "to": "gk",
+   "flight": 0.94,
+   "flightStyle": "clipped",
+   "loft": 1.5
+  },
+  {
+   "t": 7.72,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18,
+    19.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.9,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    26,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.54,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.8,
+    19.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.4,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.6,
+    15.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.65,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 14.71,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4,
+    9.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.71,
+   "type": "pass",
+   "from": "a2",
+   "to": "a4",
+   "flight": 1.12,
+   "header": true
+  },
+  {
+   "t": 14.71,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.4,
+    18.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.86,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.43,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.6,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.98,
+   "type": "pass",
+   "from": "a4",
+   "to": "gk",
+   "flight": 0.94,
+   "flightStyle": "clipped",
+   "loft": 1.5
+  },
+  {
+   "t": 17.92,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    19
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Defensive heading is about the first step, not the jump. The one who moves first wins it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Soft serves lofted into the box. Defenders head clear through a wide gate to score.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "High, long and wide. The three rules of a defensive header.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Attack the ball, don't wait for it, and call away every time. Five headers each at most.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, for the older ones only, one attacker contests each serve. Too hard, catch and volley clear.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.36
+}

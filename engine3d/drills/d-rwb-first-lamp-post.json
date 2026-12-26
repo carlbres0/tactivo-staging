@@ -1,0 +1,392 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 21,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "pole",
+   "at": [
+    15,
+    13.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    6.5,
+    17.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    6,
+    6.5
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  19,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15,
+    6.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    15,
+    3.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    17.6,
+    3.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   15,
+   6.75
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15,
+      3.9
+     ]
+    },
+    {
+     "t": 1.4,
+     "at": [
+      15,
+      3.9
+     ]
+    },
+    {
+     "t": 3.26,
+     "at": [
+      15,
+      6.1
+     ]
+    },
+    {
+     "t": 6.26,
+     "at": [
+      15,
+      6.1
+     ]
+    },
+    {
+     "t": 8.72,
+     "at": [
+      15,
+      11.9
+     ]
+    },
+    {
+     "t": 9.92,
+     "at": [
+      15,
+      11.9
+     ]
+    },
+    {
+     "t": 12.43,
+     "at": [
+      10,
+      15.7
+     ]
+    },
+    {
+     "t": 12.68,
+     "at": [
+      10,
+      15.7
+     ]
+    },
+    {
+     "t": 14.78,
+     "at": [
+      7.2,
+      19.1
+     ]
+    },
+    {
+     "t": 15.03,
+     "at": [
+      7.2,
+      19.1
+     ]
+    },
+    {
+     "t": 16.69,
+     "at": [
+      4.8,
+      17.7
+     ]
+    },
+    {
+     "t": 16.94,
+     "at": [
+      4.8,
+      17.7
+     ]
+    },
+    {
+     "t": 18.88,
+     "at": [
+      5.8,
+      14.1
+     ]
+    },
+    {
+     "t": 20,
+     "at": [
+      5.8,
+      14.1
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.4,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.2,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    17,
+    4.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.36,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.26,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.46,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.2,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.96,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.73,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.8,
+    17.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.72,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.6,
+    15.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.92,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    15.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.21,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.2,
+    9.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.68,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.2,
+    19
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 13.03,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.88
+  },
+  {
+   "t": 14.07,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.2,
+    4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.78,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    15,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.03,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.8,
+    17.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 16.94,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.8,
+    14
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Looking ahead early tells you how big a touch can be.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Big touches to the first post, then stop it completely dead.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Head up for the next one, and whip all the way round the back of it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Race towards the last one and pass it home to your mate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, make them shout what you're holding up. Too hard, walk it first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.69
+}

@@ -1,0 +1,394 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    2
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  10,
+  12
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6,
+    10.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6,
+    3.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6,
+   10.45
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6,
+      3.25
+     ]
+    },
+    {
+     "t": 1.2,
+     "at": [
+      6,
+      3.25
+     ]
+    },
+    {
+     "t": 2.78,
+     "at": [
+      6,
+      5.55
+     ]
+    },
+    {
+     "t": 4.97,
+     "at": [
+      6,
+      5.55
+     ]
+    },
+    {
+     "t": 6.51,
+     "at": [
+      8.2,
+      5.55
+     ]
+    },
+    {
+     "t": 6.76,
+     "at": [
+      8.2,
+      5.55
+     ]
+    },
+    {
+     "t": 9.76,
+     "at": [
+      4.2,
+      5.55
+     ]
+    },
+    {
+     "t": 10.01,
+     "at": [
+      4.2,
+      5.55
+     ]
+    },
+    {
+     "t": 12.13,
+     "at": [
+      6,
+      1.45
+     ]
+    },
+    {
+     "t": 14.99,
+     "at": [
+      6,
+      1.45
+     ]
+    },
+    {
+     "t": 16.99,
+     "at": [
+      6,
+      5.45
+     ]
+    },
+    {
+     "t": 20,
+     "at": [
+      6,
+      5.45
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    5.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.03,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    8.5
+   ],
+   "dur": 1.1,
+   "skill": "stepover"
+  },
+  {
+   "t": 3.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    5.5
+   ],
+   "dur": 1.1,
+   "skill": "stepover"
+  },
+  {
+   "t": 4.48,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.2,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.97,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.2,
+    5.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.31,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.2,
+    8.5
+   ],
+   "gait": "run",
+   "skill": "dragback"
+  },
+  {
+   "t": 6.76,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.2,
+    5.5
+   ],
+   "dur": 3,
+   "skill": "dragback",
+   "gait": "run"
+  },
+  {
+   "t": 10.01,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    2.8,
+    9.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.01,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    1.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.6,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.33,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    12.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.26,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    1.4
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  },
+  {
+   "t": 13.55,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.99,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    5.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.29,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.24,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    5.4
+   ],
+   "dur": 1.1,
+   "skill": "stepover"
+  },
+  {
+   "t": 17.83,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    8.6
+   ],
+   "dur": 1.1,
+   "skill": "stepover"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Mirroring warms the skill. The race warms the intent. Both matter before one against ones.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pairs face each other with a ball each, a few steps apart.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "One leads with a move, step over, drag back, feint, and the partner copies.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "On your call, both drop the mirror and race to dribble through their end gate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, one ball between the pair, the partner defends on the call. Too hard, name the move.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3
+}

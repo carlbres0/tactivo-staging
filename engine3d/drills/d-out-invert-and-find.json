@@ -1,0 +1,329 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 30,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    22,
+    32
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    8,
+    32
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  28,
+  32
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    18,
+    14
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    11,
+    21.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    18,
+    11.5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    15,
+    19
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    12,
+    29
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.34,
+   7.92
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.82
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    17,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.19,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    16.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.19,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    16.5,
+    20
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.89,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.99,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    16,
+    17.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.99,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    17,
+    11.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.88,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    18.5,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.29,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 2.06,
+   "stride": 7.52
+  },
+  {
+   "t": 5.32,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    23
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.39,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    13,
+    28
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.52,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    21,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.52,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    10.5,
+    26
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.62,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    13.5,
+    27.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.62,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.89,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.19,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    8,
+    32
+   ]
+  }
+ ],
+ "duration": 12.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Trading places asks a marker a question they really hate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Your passer's head comes up, and the two midfielders trade places.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "The marker went with one, so pass into the other.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "They've got time to turn, so go and score.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Too easy, add a second marker. Too hard, the marker only walks.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.43
+}

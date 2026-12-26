@@ -1,0 +1,323 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    13,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -14.5,
+  -65,
+  40.5,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    20,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    13,
+    15
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13,
+    18
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    13,
+    25.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   19.8,
+   5.29
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      21.4,
+      4.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.21,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.05
+  },
+  {
+   "t": 1.31,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.6,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.13,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    12.2,
+    15.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.22,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.2,
+    17.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.12,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.19,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    10.6,
+    15.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.29,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.79,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    15,
+    17.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.03,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.6,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.62,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    14.6,
+    19.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.15,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    13,
+    26
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 10.25,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.6,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.31,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.94,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.67,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    13.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.9,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    21,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.08,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 1.28,
+   "newBall": true
+  },
+  {
+   "t": 13.18,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.4,
+    17
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Strikers who move the defender first get a clear sight of goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Come to meet it and let your first touch half turn you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Take it one way and make them slide across with you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Cut it back the other way, get past them and bury it early.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, allow only two touches after the cut. Too hard, start them further off.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.36
+}

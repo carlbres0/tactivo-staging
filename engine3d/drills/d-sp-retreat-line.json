@@ -1,0 +1,317 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    19.5,
+    10.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14,
+    10.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    10.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.5,
+    10.5
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    11,
+    22
+   ],
+   "width": 6.7,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    11,
+    0
+   ],
+   "width": 2,
+   "facing": "n"
+  }
+ ],
+ "lines": [
+  -7.5,
+  -33,
+  29.5,
+  22
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    11,
+    20.8
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    18.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14,
+    18.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    16,
+    9
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    12,
+    9
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    9.5,
+    6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11,
+   19.5
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    10,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.07,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 0.73,
+   "deadBall": true
+  },
+  {
+   "t": 4.01,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.67,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5,
+    7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.17,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    7.8,
+    8.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.17,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8.62,
+    11.28
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.95,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.03,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8,
+    3.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.13,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    6.2,
+    6.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.13,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8.6,
+    7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.91,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    11,
+    0
+   ]
+  }
+ ],
+ "duration": 14,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Waiting opponents give you a free head start, so grab it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Spread out wide, and the keeper looks for who's got space.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "Pass it to them, then off they go, straight past the cones.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Keep running and pop it in the little goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Too easy, let them chase sooner. Too hard, only use two chasers.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.1
+}

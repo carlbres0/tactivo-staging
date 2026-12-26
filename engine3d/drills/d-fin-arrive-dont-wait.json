@@ -1,0 +1,321 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    18,
+    30
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  26,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    5.5,
+    8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    23,
+    14.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    8,
+    15
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    16.5,
+    20
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    23.5,
+    19.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    18,
+    29.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   5.47,
+   8.35
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    16
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.5,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    23.5,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.04,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    25
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.14,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7,
+    22.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.14,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17.5,
+    25.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.14,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    16.8,
+    29
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.85,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    26.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.85,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    21,
+    23.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.1,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.5
+  },
+  {
+   "t": 10.2,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    19,
+    26.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.2,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    23.8,
+    25
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    18,
+    30
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 11.77,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.5,
+    27
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 14.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Strikers who get there early just give their marker something to hold.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Your winger's flying, but you two stay put for now.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "Now go, one to the near post and one to the far.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.75,
+   "text": "Low ball across, and you meet it first time without stopping.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Too easy, add a chasing defender. Too hard, take one away.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.07
+}

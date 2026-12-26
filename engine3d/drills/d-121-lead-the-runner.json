@@ -1,0 +1,270 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 19,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    17,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    17,
+    22
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    22
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  17,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12.2,
+    8
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    13.2,
+    18
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.01,
+   8.29
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.6,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.6,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.67,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.2,
+    15.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.82,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 2.42,
+   "stride": 6.41
+  },
+  {
+   "t": 6.41,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.8,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.41,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    4,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.95,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.8,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.55,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.59
+  },
+  {
+   "t": 9.4,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.4,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.01,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7,
+    10.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.14,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 2.09,
+   "stride": 14.4
+  },
+  {
+   "t": 12.18,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    13.6,
+    16.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 14.4,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.8,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.4,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    15.2,
+    13.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.79,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.8,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.3,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.68
+  }
+ ],
+ "duration": 18.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Passing to feet is taught everywhere. Passing to future feet is taught here.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "You jog arcs and diagonals across the area, changing pace without warning.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "They dribble and feed the ball into your path, never at your heels.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.75,
+   "text": "A pass you take without breaking stride scores. Ten feeds, then you add sudden sprints.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.5,
+   "text": "Too easy, you signal the sprint with a raised hand only. Too hard, a predictable circle.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.88
+}

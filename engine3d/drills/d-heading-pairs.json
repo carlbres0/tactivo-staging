@@ -1,0 +1,166 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 10
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2.5,
+  10,
+  7.5
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    8.1,
+    5
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    4.3,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.75,
+   5
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.15,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.31,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.3,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.13,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 8.19,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.87,
+   "header": true
+  },
+  {
+   "t": 9.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.3,
+    5.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.24,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.3,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.5,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 14.56,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.87,
+   "header": true
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Technique only, and if there's any doubt about volume, do fewer. Nobody ever regretted fewer headers.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The server holds the ball out. The header comes from standing, no jump.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Forehead, eyes open, neck firm, arms out for balance.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Progress to a gentle underarm serve. Five headers each at most, then swap.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, head it down to a target on the floor. Too hard, head it from the hands.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.65
+}

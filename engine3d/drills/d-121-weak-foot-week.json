@@ -1,0 +1,338 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 15,
+  "length": 15
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7.5,
+    4.4
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    7.5,
+    15
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  13,
+  15
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7.5,
+    3.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.2,
+    7.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   3.46,
+   7.16
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.6,
+      6.8
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.5,
+      7.8
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.4,
+      5.9
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.5,
+      8.7
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3,
+      8.8
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.1,
+      5.9
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.3,
+      7.3
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.9,
+      9.4
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.4,
+      9.3
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.2,
+    5.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.8,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.55
+  },
+  {
+   "t": 3.22,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.6,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.5,
+    15
+   ],
+   "corner": "left"
+  },
+  {
+   "t": 5.91,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.93,
+    7.55
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.95,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.4,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.92,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 1.05,
+   "newBall": true
+  },
+  {
+   "t": 9.84,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.2,
+    7.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.82,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.5,
+    15
+   ],
+   "corner": "right"
+  },
+  {
+   "t": 13.57,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.2,
+    5.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.13,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 1.28,
+   "newBall": true
+  },
+  {
+   "t": 16.28,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.8,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.27,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.5,
+    15
+   ],
+   "corner": "left"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Score the technique, not the outcome, for one honest week. The goals arrive the week after.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Everything today is the other foot. Dribble approach, set touch, finish.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "You serve easy and praise the miss that was struck properly.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Strong foot goals count one. Weak foot goals count three.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.75,
+   "text": "Ten finishes, and the score is only the threes.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, weak foot first time from a cutback serve. Too hard, weak foot for the finish only.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.01
+}

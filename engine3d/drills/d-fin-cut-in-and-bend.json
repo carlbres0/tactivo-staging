@@ -1,0 +1,321 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    16,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  30,
+  28
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    26.5,
+    14
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    26.5,
+    7
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    15,
+    19
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    24.5,
+    19
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    15.5,
+    23
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    16,
+    27.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   13.33,
+   9.12
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    28.2,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    26,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.43
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    24.5,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9.5,
+    21.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.5,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    24,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.6,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    25.5,
+    20.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.6,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14.9,
+    23.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.62,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    28,
+    20.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.35,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    19.5,
+    18.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.6,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22.5,
+    21.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.61,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    27.5,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.84,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    16,
+    28
+   ],
+   "corner": "right",
+   "curl": "in",
+   "outcome": "beaten"
+  },
+  {
+   "t": 7.94,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.94,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    25
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.12,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    26,
+    25
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 11,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "An overlap you never use can still win you the goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.75,
+   "text": "Take it wide and face up the full-back while your mate sets off.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "They've glanced at the overlap, so chop inside and go.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "Open your foot and wrap it round the keeper to the far side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Too easy, let the winger choose the overlap. Too hard, slow the full-back.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.55
+}

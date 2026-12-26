@@ -1,0 +1,310 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 10
+ },
+ "equipment": [
+  {
+   "type": "hoop",
+   "at": [
+    10.3,
+    5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    5.7,
+    5
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  8
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10.7,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4.7,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10.35,
+   5
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.3,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.54
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.5,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.21,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.1,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.09,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.7,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.34,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.54
+  },
+  {
+   "t": 5.19,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.5,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.35,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.9,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.24,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.3,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.49,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.54
+  },
+  {
+   "t": 8.34,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.5,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.5,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.1,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.38,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.7,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.63,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.54
+  },
+  {
+   "t": 11.48,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.5,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.64,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.9,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.53,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.3,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.78,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.54
+  },
+  {
+   "t": 14.63,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.9,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.18,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.3,
+    5
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  },
+  {
+   "t": 15.79,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.9,
+    5
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  },
+  {
+   "t": 16.88,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.6,
+    5
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Squashy feet are what keep this little egg in one piece.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Side of your foot, roll it gently and stop it soft.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Now roll it back, nice and slow, to your partner's nest.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Count every safe egg out loud and beat your best.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, take a big step back. Too hard, stop it with your hands.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.96
+}

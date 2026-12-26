@@ -1,0 +1,426 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 20
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  18,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12.4,
+    4.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16,
+    5.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    8.4,
+    4.6
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4.4,
+    5.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    10,
+    16.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.38,
+   4.95
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      16,
+      5.5
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      16,
+      5.5
+     ]
+    },
+    {
+     "t": 1.66,
+     "at": [
+      15.6,
+      6.1
+     ]
+    },
+    {
+     "t": 9.73,
+     "at": [
+      15.6,
+      6.1
+     ]
+    },
+    {
+     "t": 12.1,
+     "at": [
+      14.9,
+      11.5
+     ]
+    },
+    {
+     "t": 17,
+     "at": [
+      14.9,
+      11.5
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      8.4,
+      4.7
+     ]
+    },
+    {
+     "t": 2.47,
+     "at": [
+      8.4,
+      4.7
+     ]
+    },
+    {
+     "t": 3.44,
+     "at": [
+      8,
+      5.5
+     ]
+    },
+    {
+     "t": 6.71,
+     "at": [
+      8,
+      5.5
+     ]
+    },
+    {
+     "t": 7.51,
+     "at": [
+      8.2,
+      6.1
+     ]
+    },
+    {
+     "t": 11.7,
+     "at": [
+      8.2,
+      6.1
+     ]
+    },
+    {
+     "t": 13.36,
+     "at": [
+      8.2,
+      8.6
+     ]
+    },
+    {
+     "t": 17,
+     "at": [
+      8.2,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.4,
+      5.5
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      4.4,
+      5.5
+     ]
+    },
+    {
+     "t": 1.66,
+     "at": [
+      4.8,
+      6.1
+     ]
+    },
+    {
+     "t": 13.59,
+     "at": [
+      4.8,
+      6.1
+     ]
+    },
+    {
+     "t": 16.04,
+     "at": [
+      5.16,
+      9.35
+     ]
+    },
+    {
+     "t": 17,
+     "at": [
+      5.16,
+      9.35
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.6,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.8,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12.2,
+    8.2
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "style": "throw"
+  },
+  {
+   "t": 1.47,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.4,
+    15.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.47,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.24,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10.6,
+    15.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.27,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 6.71,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    14.8,
+    12.2
+   ],
+   "flight": 0.52,
+   "flightStyle": "ground",
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 6.71,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.2,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.68,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    8.2,
+    9.2
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 9.35,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11.8,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.73,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.9,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.53,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    5.2,
+    9.6
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 11.7,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.2,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.6,
+   "type": "collect",
+   "player": "a4"
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Monsters get very grumpy when a bouncy ball gets trapped first go.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Up it goes, one big bounce, then squash it with your sole.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Next friend's turn, and that monster is already counting.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.25,
+   "text": "Last one up. Chase it, foot softly on top and freeze.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, count to two. Too hard, let it bounce a few times.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.13
+}

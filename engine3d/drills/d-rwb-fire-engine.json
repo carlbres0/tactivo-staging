@@ -1,0 +1,329 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 21
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15,
+    11
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10,
+    16.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    11
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  19
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12,
+    4.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9.6,
+    3.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    7.4,
+    4.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.17,
+   5.11
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9.6,
+      3.7
+     ]
+    },
+    {
+     "t": 4.49,
+     "at": [
+      9.6,
+      3.7
+     ]
+    },
+    {
+     "t": 7.36,
+     "at": [
+      14.8,
+      10.1
+     ]
+    },
+    {
+     "t": 8.01,
+     "at": [
+      14.8,
+      10.1
+     ]
+    },
+    {
+     "t": 10.62,
+     "at": [
+      11.2,
+      15.9
+     ]
+    },
+    {
+     "t": 11.62,
+     "at": [
+      11.2,
+      15.9
+     ]
+    },
+    {
+     "t": 14.3,
+     "at": [
+      5,
+      12.3
+     ]
+    },
+    {
+     "t": 16,
+     "at": [
+      5,
+      12.3
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7.4,
+      4.7
+     ]
+    },
+    {
+     "t": 8.01,
+     "at": [
+      7.4,
+      4.7
+     ]
+    },
+    {
+     "t": 11.05,
+     "at": [
+      14.8,
+      10.1
+     ]
+    },
+    {
+     "t": 11.62,
+     "at": [
+      14.8,
+      10.1
+     ]
+    },
+    {
+     "t": 14.23,
+     "at": [
+      11.2,
+      15.9
+     ]
+    },
+    {
+     "t": 16,
+     "at": [
+      11.2,
+      15.9
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.8,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.49,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.8,
+    10
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.49,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.2,
+    15.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.01,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5,
+    12.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.01,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.2,
+    15.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.01,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14.8,
+    10
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.62,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    12.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.62,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.2,
+    15.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.62,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7,
+    4.8
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 16,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     10,
+     3.8
+    ],
+    "w": 8,
+    "h": 3.6,
+    "color": "technical",
+    "label": "Station"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Firefighters need to get there fast and stop on the spot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Nee-naw, drive to the first fire and stomp your brakes.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Fire's out, so zoom to the next one while your mate sets off.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Last fire done, now race back home to the station.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Too easy, shout which fire is burning. Too hard, just put out one.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.42
+}

@@ -1,0 +1,324 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 38
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    38
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  38
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    36.6
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17,
+    29
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.5,
+    16.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    15.5,
+    5.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.19,
+   36.31
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10.4,
+      36.8
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      13.4,
+      36.8
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.14,
+   "style": "roll",
+   "fromFeet": true
+  },
+  {
+   "t": 3.84,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.8,
+    35.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.58,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    18.6,
+    33
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.15,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.54,
+    36.32
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.03,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    16,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.46,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 1.64,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 10.55,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12.6,
+    35.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.55,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.4,
+    30
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.55,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.5,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.25,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    7.4,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.58,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13.15,
+    36.37
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.26,
+   "type": "pass",
+   "from": "gk",
+   "to": "a3",
+   "flight": 2.57,
+   "newBall": true,
+   "flightStyle": "clipped",
+   "loft": 4
+  },
+  {
+   "t": 17,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12,
+    36.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.7,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    14,
+    12
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     17,
+     29
+    ],
+    "w": 7,
+    "h": 5,
+    "color": "technical",
+    "label": "Roll"
+   },
+   {
+    "at": [
+     6.5,
+     16.5
+    ],
+    "w": 7,
+    "h": 5,
+    "color": "tactical",
+    "label": "Throw"
+   },
+   {
+    "at": [
+     15.5,
+     5.5
+    ],
+    "w": 7,
+    "h": 5,
+    "color": "physical",
+    "label": "Kick"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Keepers with three ranges always have somebody they can find.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Short one first, so get low and roll it flat to feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Further out now, so give it a big overarm throw.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Longest of all, so set your feet and drive it off the grass.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, call the target late. Too hard, bring everyone closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 7.4
+}

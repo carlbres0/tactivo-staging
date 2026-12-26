@@ -1,0 +1,509 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15.5,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    11.8
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  16
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    15.5,
+    13.1
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15.5,
+    5.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11,
+    5.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6.5,
+    5.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   15.5,
+   6.15
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11,
+      5.91
+     ]
+    },
+    {
+     "t": 2.6,
+     "at": [
+      11,
+      5.91
+     ]
+    },
+    {
+     "t": 4.05,
+     "at": [
+      11,
+      7.51
+     ]
+    },
+    {
+     "t": 4.3,
+     "at": [
+      11,
+      7.51
+     ]
+    },
+    {
+     "t": 5.75,
+     "at": [
+      11,
+      5.91
+     ]
+    },
+    {
+     "t": 22.5,
+     "at": [
+      11,
+      5.91
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.5,
+      5.91
+     ]
+    },
+    {
+     "t": 3.4,
+     "at": [
+      6.5,
+      5.91
+     ]
+    },
+    {
+     "t": 4.85,
+     "at": [
+      6.5,
+      7.51
+     ]
+    },
+    {
+     "t": 5.5,
+     "at": [
+      6.5,
+      7.51
+     ]
+    },
+    {
+     "t": 6.9,
+     "at": [
+      5.2,
+      6.71
+     ]
+    },
+    {
+     "t": 7.15,
+     "at": [
+      5.2,
+      6.71
+     ]
+    },
+    {
+     "t": 8.55,
+     "at": [
+      6.5,
+      7.51
+     ]
+    },
+    {
+     "t": 9.11,
+     "at": [
+      6.5,
+      7.51
+     ]
+    },
+    {
+     "t": 10.59,
+     "at": [
+      5.2,
+      6.51
+     ]
+    },
+    {
+     "t": 10.84,
+     "at": [
+      5.2,
+      6.51
+     ]
+    },
+    {
+     "t": 12.88,
+     "at": [
+      7.6,
+      7.11
+     ]
+    },
+    {
+     "t": 13.13,
+     "at": [
+      7.6,
+      7.11
+     ]
+    },
+    {
+     "t": 15.04,
+     "at": [
+      5.4,
+      7.71
+     ]
+    },
+    {
+     "t": 15.29,
+     "at": [
+      5.4,
+      7.71
+     ]
+    },
+    {
+     "t": 17.08,
+     "at": [
+      6.5,
+      5.91
+     ]
+    },
+    {
+     "t": 17.33,
+     "at": [
+      6.5,
+      5.91
+     ]
+    },
+    {
+     "t": 18.71,
+     "at": [
+      5.4,
+      6.91
+     ]
+    },
+    {
+     "t": 18.96,
+     "at": [
+      5.4,
+      6.91
+     ]
+    },
+    {
+     "t": 20.08,
+     "at": [
+      6.5,
+      7.11
+     ]
+    },
+    {
+     "t": 22.5,
+     "at": [
+      6.5,
+      7.11
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 2.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.4,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.5,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.4,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 0.46,
+   "style": "throw"
+  },
+  {
+   "t": 5.5,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.15,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.5,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.11,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.55,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11,
+    13.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.66,
+   "type": "pass",
+   "from": "a2",
+   "to": "gk",
+   "flight": 0.87,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 10.84,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.13,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.4,
+    7.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.86,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 0.46,
+   "style": "throw"
+  },
+  {
+   "t": 14.96,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.8,
+    7.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.29,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.5,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.87,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.5,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.33,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.4,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.96,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.5,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.01,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    6.5,
+    13.1
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Catching is easy once your feet have arrived before the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.25,
+   "text": "Catch it clean, send it back and get moving.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Get there early, then stop your feet before the throw.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.75,
+   "text": "Send that one back too, and be still again at the last cone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, call the cones in any order. Too hard, walk between them.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.5
+}

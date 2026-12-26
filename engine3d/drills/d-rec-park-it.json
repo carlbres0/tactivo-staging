@@ -1,0 +1,267 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  16,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    12.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9,
+    7.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9,
+    3.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.33,
+   12.29
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.2,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.42,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.72,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.51
+  },
+  {
+   "t": 3.57,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    12.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.55,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12.8,
+    7
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 5.45,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 8.81,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.64
+  },
+  {
+   "t": 9.62,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    7.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.66,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.5,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.32,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.8,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.77,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    3.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.14,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.39,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.51
+  },
+  {
+   "t": 13.24,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    12.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.23,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    5.2,
+    7
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 15.13,
+   "type": "collect",
+   "player": "a3"
+  },
+  {
+   "t": 18.49,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.64
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     13.5,
+     7
+    ],
+    "w": 4,
+    "h": 4,
+    "color": "technical",
+    "label": "Bay"
+   },
+   {
+    "at": [
+     4.5,
+     7
+    ],
+    "w": 4,
+    "h": 4,
+    "color": "tactical",
+    "label": "Bay"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Drivers check the space before they park, and you can too.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.5,
+   "text": "One gentle touch and steer it into the bay they've picked.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Send it back to the passer and zoom round behind the next driver.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "New driver, new bay, so watch which way they step before it comes.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, let the passer pretend first. Too hard, shout the bay early and roll it.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.5
+}

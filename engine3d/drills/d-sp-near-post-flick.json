@@ -1,0 +1,311 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 44,
+  "length": 19.4
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    2,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    29.5,
+    18
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2,
+  -73,
+  57,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    1.2,
+    18.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    21,
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    37,
+    5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    21.5,
+    16.3
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    18.8,
+    7.6
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    35.2,
+    16.3
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    29.5,
+    17.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   2.4,
+   17.7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    21,
+    7.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    19,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    36,
+    7.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.59,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22,
+    11
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.79,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    33.4,
+    13.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.75,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    24.8,
+    14
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.13,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 2.03,
+   "deadBall": true,
+   "flightStyle": "lofted",
+   "loft": 5.07,
+   "curl": "in"
+  },
+  {
+   "t": 6.23,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    22,
+    12
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.23,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    35.6,
+    15.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.23,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    28,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.33,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.86,
+   "header": true
+  },
+  {
+   "t": 8.42,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    29.5,
+    18
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 8.42,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22,
+    15.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.47,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    22,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.48,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23.5,
+    15
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 12,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Moving the ball a second time is how you beat a set defence.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.5,
+   "text": "Sprint across the front post as it comes swinging in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "Just brush it with your head and send it on across goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.75,
+   "text": "Arrive late at the far post and put it away first time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "Too easy, put a marker on the late runner. Too hard, defenders walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.55
+}

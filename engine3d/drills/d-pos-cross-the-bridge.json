@@ -1,0 +1,524 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    29.5,
+    2.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    21,
+    2.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    21,
+    13.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    29.5,
+    13.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11,
+    2.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.5,
+    2.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.5,
+    13.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11,
+    13.5
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  30,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    28.2,
+    8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    24,
+    12.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    24,
+    3.8
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    25.8,
+    8
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6.5,
+    3.8
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    6.5,
+    12.2
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    7,
+    8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   27.95,
+   8.25
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    25,
+    3.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.59
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    26.2,
+    9.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6.5,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.96,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.5,
+    4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    28.2,
+    6.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.11,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.85
+  },
+  {
+   "t": 3.21,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    24.4,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.12,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23,
+    12.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.28,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.42
+  },
+  {
+   "t": 5.38,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.5,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.41,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    26.2,
+    5.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.87,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    7.5,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.13,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22.5,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.02,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.77
+  },
+  {
+   "t": 7.25,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    26.5,
+    9.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.95,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.95,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    7,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.16,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23,
+    4.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.65,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    19,
+    8.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.75,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    4.5,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.51,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22,
+    8.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.57,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    8,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.91,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.5,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.2,
+   "type": "pass",
+   "from": "a2",
+   "to": "a5",
+   "flight": 0.41
+  },
+  {
+   "t": 14.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6.2,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.05,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.5,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.57,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    9.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.93,
+   "type": "pass",
+   "from": "a5",
+   "to": "a4",
+   "flight": 0.8
+  },
+  {
+   "t": 16.27,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6.5,
+    6.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.9,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    27.5,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.05,
+   "type": "pass",
+   "from": "a4",
+   "to": "a2",
+   "flight": 0.47
+  },
+  {
+   "t": 18.15,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15.5,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.62,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7,
+    5.5
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     16,
+     8
+    ],
+    "w": 10,
+    "h": 5,
+    "color": "technical",
+    "label": "Bridge"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Knowing when to stop passing is a skill too.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Get your four passes in and keep the defender working.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "That's four, so drive over the bridge as fast as you can.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "You're over, so find a teammate and start counting again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, let the chaser go early. Too hard, give yourself a head start.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.72
+}

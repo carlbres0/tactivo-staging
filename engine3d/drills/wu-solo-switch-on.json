@@ -1,0 +1,206 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 12
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    9.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    9.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.7,
+    9.7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  10,
+  10
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7.3,
+    8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   3.1,
+   3.2
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.1,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.1,
+    4.1
+   ],
+   "dur": 2.52,
+   "skill": "skip"
+  },
+  {
+   "t": 6.28,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 7.97,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.1,
+    3.55
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 11.07,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.4,
+    4.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.42,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.4,
+    4.4
+   ],
+   "dur": 2.18,
+   "skill": "insides"
+  },
+  {
+   "t": 15.9,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    5.8
+   ],
+   "gait": "jog",
+   "skill": "dragback"
+  },
+  {
+   "t": 18.59,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    5.8
+   ],
+   "dur": 4.66,
+   "skill": "juggle"
+  },
+  {
+   "t": 23.54,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.9,
+    6.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 25.31,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8,
+    5.8
+   ],
+   "gait": "run",
+   "skill": "dragback"
+  }
+ ],
+ "duration": 29.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Alone is where honest habits are built. No queue to hide in, so every touch is theirs.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two minutes moving. Jog the square edges, side steps, high knees, open the hips.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Ball in. Sole rolls on the move, inside inside pushes, drag backs at each corner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.25,
+   "text": "Thirty juggles, any surface, restart on a drop. Finish with ten sharp turns at full pace.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 29.5,
+   "text": "Too easy, juggle with the weaker foot and thigh only. Too hard, a bounce allowed between juggles.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ]
+}

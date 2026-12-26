@@ -1,0 +1,340 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    24,
+    0
+   ],
+   "width": 2,
+   "facing": "n"
+  },
+  {
+   "type": "goal",
+   "at": [
+    8,
+    0
+   ],
+   "width": 2,
+   "facing": "n"
+  }
+ ],
+ "area": [
+  2,
+  0,
+  30,
+  22
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    25,
+    17
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    16,
+    18
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    7,
+    17
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    23,
+    10
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16,
+    10.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9,
+    10
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.35,
+   17.96
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "d2",
+   "to": "d1",
+   "flight": 0.91
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    24.2,
+    14.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.43,
+   "type": "pass",
+   "from": "d1",
+   "to": "d2",
+   "flight": 0.91
+  },
+  {
+   "t": 3.56,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.58,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.6,
+    15.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.73,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.66,
+   "type": "pass",
+   "from": "d2",
+   "to": "d3",
+   "flight": 0.91
+  },
+  {
+   "t": 5.75,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    14.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.08,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.09,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.6,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.72,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    18,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.88,
+   "type": "shoot",
+   "player": "d3",
+   "at": [
+    13.6,
+    10.4
+   ],
+   "flight": 0.93,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 8.23,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18,
+    8.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.48,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.6,
+    11.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.91,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 10.01,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    5,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.19,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7,
+    9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.16,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.63
+  }
+ ],
+ "duration": 15,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "One clear voice makes three defenders very hard to pass.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Nearest one shouts and goes, and the other two squeeze in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.75,
+   "text": "Ball's moved, so it's a new shout and a new presser.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "They try to slide it through, but the cover's already there.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Too easy, give the attackers one touch. Too hard, make them stop it first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.6
+}

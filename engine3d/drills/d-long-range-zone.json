@@ -1,0 +1,372 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    20,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    20,
+    8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    8
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    14,
+    20
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  26,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11.4,
+    4.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5.6,
+    15.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    23,
+    16.4
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    19.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   5.76,
+   15.09
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.4,
+      16
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23,
+    15.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.6,
+    4.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.28
+  },
+  {
+   "t": 3.35,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.2,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.72,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22.4,
+    14.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.02,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    20
+   ],
+   "corner": "left",
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     21,
+     13.6
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 6.74,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    14.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.77,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.71,
+   "type": "collect",
+   "player": "a3"
+  },
+  {
+   "t": 9.46,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.6,
+    15.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.31,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    14,
+    20
+   ],
+   "outcome": "beaten"
+  },
+  {
+   "t": 11.91,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.31,
+   "newBall": true
+  },
+  {
+   "t": 12.06,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.09,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.4,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.19,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13.4,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.44,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.44,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7,
+    14.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.74,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    20
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 17.49,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.4,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.12,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    4.8
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     14,
+     6
+    ],
+    "w": 12,
+    "h": 4,
+    "color": "technical",
+    "label": "Shooting zone"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "From range, on target is the win. A working keeper spills more than they hold.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Strikes only from inside the coned zone. One touch out of the feet, then hit it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Laces through the middle of the ball, head steady, land on the striking foot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.5,
+   "text": "Two for a clean strike on target, five for a goal. First to twenty.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, the serve arrives bouncing for a half volley. Too hard, bring the zone closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.96
+}

@@ -1,0 +1,487 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    14,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -13.5,
+  -65,
+  41.5,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11.8,
+    11.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    21.2,
+    8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    8.2,
+    8
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    23.8,
+    8
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    5.4,
+    8.4
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    10.5,
+    5.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    25
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   14,
+   16.55
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.5,
+    13.55
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20.9,
+    8.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.4,
+    8.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23.4,
+    8.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5.8,
+    8.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    10.6,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14.7,
+    25
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.7,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20.4,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.7,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.8,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.7,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.7,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6.2,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.7,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11.2,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.7,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14,
+    25
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.11,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.3,
+    15.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.21,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.6,
+    17.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.73,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    26
+   ],
+   "deadBall": true,
+   "corner": "right",
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     9.4,
+     15.8
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 4.83,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20.6,
+    17.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.83,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6.6,
+    15
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.83,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    12,
+    13.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.33,
+   "type": "collect",
+   "player": "a3"
+  },
+  {
+   "t": 7.62,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.6,
+    19.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.69,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.5,
+    16.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.22,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19.4,
+    20
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.3,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    10,
+    17.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.4,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    12.2,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.23,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8,
+    17.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.01,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    14,
+    26
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 11.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.6,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.71,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    13.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.71,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21.4,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.71,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5.4,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.71,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    10.8,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.76,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.8,
+    13.8
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 15.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Saved penalties are only half saved until somebody reaches the rebound.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Everyone waits outside, on their toes, while the taker steps up.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "It's struck, the keeper pushes it out, and the race is on.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "First one there takes a touch and buries it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.5,
+   "text": "Too easy, finish it first time. Too hard, start the defenders further back.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2
+}

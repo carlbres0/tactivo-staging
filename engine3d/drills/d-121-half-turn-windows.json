@@ -1,0 +1,258 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    12,
+    7.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    9.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    7.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    9.6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    7.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    8,
+    3.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8,
+   3.55
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.49,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.54
+  },
+  {
+   "t": 2.34,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10.6,
+    3.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.9,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.2,
+    8.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.96,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.8,
+    8.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.11,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    12.3,
+    3.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.81,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 0.76
+  },
+  {
+   "t": 6.66,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.2,
+    8.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.44,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    9.4,
+    3.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.58,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.53
+  },
+  {
+   "t": 10.43,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6,
+    3.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.98,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.8,
+    8.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.09,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.1,
+    8.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.27,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    3.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.93,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 1.09
+  }
+ ],
+ "duration": 16.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The glance before the ball arrives is the whole drill. A player who peeks twice is flying.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "They stand between two gates, the windows, back to you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.5,
+   "text": "You serve firmly and silently point left or right as it travels.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "They glance over a shoulder mid flight, receive on the half turn, carry through the pointed window.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.5,
+   "text": "Too easy, delay the point until the ball's a stride away. Too hard, call the side out loud.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.63
+}

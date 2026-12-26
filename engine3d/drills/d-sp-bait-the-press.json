@@ -1,0 +1,357 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 40,
+  "length": 36
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    20,
+    36
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -7.5,
+  -55,
+  47.5,
+  36
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    20,
+    34.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    27,
+    29.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    13,
+    29.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6,
+    21
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    34,
+    21
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    20,
+    17.5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    28,
+    18
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    12,
+    18
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   20,
+   32.8
+  ]
+ },
+ "events": [
+  {
+   "t": 1.4,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 0.81,
+   "deadBall": true
+  },
+  {
+   "t": 1.5,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    27.5,
+    23.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.5,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.5,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    15,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.21,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.81,
+   "firstTime": true,
+   "toFeet": true
+  },
+  {
+   "t": 2.41,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.99,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21,
+    27.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.01,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    15,
+    26.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.1,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    26.5,
+    27
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.61,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    16.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.86,
+   "type": "pass",
+   "from": "gk",
+   "to": "a3",
+   "flight": 1.84,
+   "flightStyle": "clipped",
+   "loft": 4
+  },
+  {
+   "t": 6.6,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20.56,
+    29.85
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.87,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    30,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.87,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    30,
+    24.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.87,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    25.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.57,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    5,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.67,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    8,
+    15
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.67,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    23,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.47,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19,
+    24
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.74,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    8,
+    5
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 13,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Sometimes the short pass is only there to invite them forward.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Go short into the box and watch all three of them come.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Bounce it straight back, and now they're chasing your keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Clip it over the top to the full-back, who has the whole side free.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13,
+   "text": "Too easy, send a fourth presser. Too hard, stop them at the box.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.64
+}

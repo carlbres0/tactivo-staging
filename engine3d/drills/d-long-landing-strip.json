@@ -1,0 +1,231 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 32
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  14,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6,
+    28
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8.98,
+   4.35
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    8.5,
+    14.5
+   ],
+   "flight": 1.05,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 1.42,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 6.81,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.5,
+    26.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.5,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.11,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    8,
+    11.5
+   ],
+   "flight": 1.51,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 12.46,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 16.36,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    28
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.86,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    5.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 19.61,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    8.5,
+    23.5
+   ],
+   "flight": 1.8,
+   "flightStyle": "ground"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     8,
+     8.5
+    ],
+    "w": 10,
+    "h": 3,
+    "color": "technical",
+    "label": "1"
+   },
+   {
+    "at": [
+     8,
+     11.5
+    ],
+    "w": 10,
+    "h": 3,
+    "color": "tactical",
+    "label": "2"
+   },
+   {
+    "at": [
+     8,
+     14.5
+    ],
+    "w": 10,
+    "h": 3,
+    "color": "physical",
+    "label": "3"
+   },
+   {
+    "at": [
+     8,
+     17.5
+    ],
+    "w": 10,
+    "h": 3,
+    "color": "social",
+    "label": "4"
+   },
+   {
+    "at": [
+     8,
+     20.5
+    ],
+    "w": 10,
+    "h": 3,
+    "color": "technical",
+    "label": "5"
+   },
+   {
+    "at": [
+     8,
+     23.5
+    ],
+    "w": 10,
+    "h": 3,
+    "color": "tactical",
+    "label": "6"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Weight is the part of passing that everybody forgets to practise.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Hit it just hard enough to stop inside a strip.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "Nice, that one's yours, so now your partner picks another.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.25,
+   "text": "Save the far one for when your legs have found the range.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, name your strip first. Too hard, aim at the middle ones.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 11.79
+}

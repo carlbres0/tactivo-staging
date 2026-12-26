@@ -1,0 +1,319 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    8,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    8
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  12
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10.8,
+    3.2
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    8.4,
+    5.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10.75,
+   3.55
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.4,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.6,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.53,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.6,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.83,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    3.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.57,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.1,
+    7.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.67,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.8,
+    7.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.18,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.41,
+    12.91
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.41,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.8,
+    10.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.44,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.71,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.4,
+    10.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.88,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5,
+    7.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.17,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.2,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.84,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.93,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.4,
+    7.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.33,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.9,
+    6.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.73,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10.2,
+    7
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     7,
+     7
+    ],
+    "w": 10,
+    "h": 10,
+    "color": "technical"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Corners are where matches are lost. Five escapes here buy calm everywhere else.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "They start with the ball in the corner of the box, you pressing them in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Two exit gates on the far sides. Escape through either.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "You press for real but give the first step. Five escapes a set, every corner gets a turn.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, no first step, and you shepherd them into a trap. Too hard, walking pace, arms folded.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.74
+}

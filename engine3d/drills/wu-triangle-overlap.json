@@ -1,0 +1,302 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15,
+    5.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    5.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10,
+    13.9
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14.6,
+    4.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4.2,
+    6.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    10,
+    12.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.26,
+   4.28
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.4,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.8,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.29,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.92
+  },
+  {
+   "t": 2.14,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.6,
+    5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.08,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.6,
+    7.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.01,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10,
+    12.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.25,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.41
+  },
+  {
+   "t": 5.82,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.8,
+    5.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.1,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    6.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.53,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.4,
+    13.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.01,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.6,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.32,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.91
+  },
+  {
+   "t": 11.17,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.2,
+    4.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 12.1,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    12,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.12,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.73
+  },
+  {
+   "t": 14.75,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.4,
+    12.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.97,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14.2,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.72,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.8,
+    4.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 19.09,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.4,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.4,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.9
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The run starts as the pass is struck, not after it arrives.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Threes work round a triangle. Pass, overlap the receiver, take their cone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "The overlapping run goes outside the receiver and at pace.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Change direction every two minutes. Add a return pass into the overlap once the timing's right.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, underlap instead, the run goes inside. Too hard, pass and follow with no overlap.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.79
+}

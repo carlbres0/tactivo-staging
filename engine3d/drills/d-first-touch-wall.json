@@ -1,0 +1,256 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    3.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    8,
+    12.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8,
+   3.55
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.4,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.2,
+    7.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.9,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.4
+  },
+  {
+   "t": 2.75,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.2,
+    3.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.17,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    7.2,
+    9.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.01,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.4
+  },
+  {
+   "t": 5.58,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.2,
+    3.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.86,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.8,
+    8.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.73,
+   "type": "pass",
+   "from": "a3",
+   "to": "a2",
+   "flight": 0.46
+  },
+  {
+   "t": 7.58,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    12.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.06,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    8.8,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.68,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.4
+  },
+  {
+   "t": 10.25,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.6,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.53,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.6,
+    3.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.95,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.6,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.45,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    3.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.75,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.46
+  }
+ ],
+ "duration": 16,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Good for fixing the touch that goes nowhere.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One working player stands between two servers.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "The first server passes in, and the touch has to point at the second server.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.5,
+   "text": "Then the pass goes on. Every touch travels towards where the next pass is going.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "Forty five seconds each, then rotate. Three turns apiece.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Too easy, servers throw it in at knee and chest height. Too hard, allow two touches.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.49
+}

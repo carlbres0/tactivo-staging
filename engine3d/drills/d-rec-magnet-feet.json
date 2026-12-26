@@ -1,0 +1,236 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 11,
+  "length": 12
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  9,
+  10
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6.2,
+    3.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.2,
+    8.2
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.2,
+    6.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.2,
+   4.15
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.8,
+    7.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.5,
+   "style": "roll"
+  },
+  {
+   "t": 3.1,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.8,
+    4.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.07,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.4
+  },
+  {
+   "t": 5.92,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.6,
+    7.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.79,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.47,
+   "style": "roll"
+  },
+  {
+   "t": 8.66,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.17,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.4,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.42,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.74
+  },
+  {
+   "t": 11.27,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    7.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.48,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.49,
+   "style": "roll"
+  },
+  {
+   "t": 14.37,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.4,
+    5.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.86,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.9,
+    4.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.11,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.43,
+   "style": "roll"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Magnets never let go, and neither will your feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Sole first, so pop your foot on top and hold it still.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "Inside next, so turn your foot out and let the ball snuggle in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Outside now, so catch it with the little toe side and send it home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, shout the foot part late. Too hard, shout it before the roll.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.91
+}

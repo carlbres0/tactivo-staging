@@ -1,0 +1,381 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15,
+    5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    15
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15,
+    15
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    10,
+    15
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    15,
+    10
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    10,
+    10
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.75,
+   5.25
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    10.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.77
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.97,
+    10.48
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.13,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.8,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.13,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.29,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.72
+  },
+  {
+   "t": 3.46,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.51,
+    13.47
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.17,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.17,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.33,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.65
+  },
+  {
+   "t": 5.99,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.31,
+    11.07
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.14,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.6,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.18,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.5,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.29,
+   "type": "pass",
+   "from": "a4",
+   "to": "a1",
+   "flight": 0.74
+  },
+  {
+   "t": 8.37,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.85,
+    7.05
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.12,
+    5.85
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.28,
+   "type": "tackle",
+   "player": "d1",
+   "from": "a1"
+  },
+  {
+   "t": 12.38,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.3,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    8,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.4,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.4,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.87,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.87,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    11
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Soup this hot burns anyone who hangs on to it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Get it round the pot quickly, and show your mate where you are.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "Hang on to it this long and the chef will pinch your soup.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.75,
+   "text": "Swap places, so now you're the chef and it's your turn to hunt.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, allow two touches at most. Too hard, make the chef walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.95
+}

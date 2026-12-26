@@ -1,0 +1,416 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    28.5,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    24.5,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    18,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.5,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.5,
+    4
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    16,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  30,
+  28
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    16,
+    26.4
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    25,
+    17
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16,
+    13
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    7,
+    17
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    20,
+    12
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   24.76,
+   17.25
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 1.3,
+   "toFeet": true
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.82,
+   "type": "dribble",
+   "player": "gk",
+   "to": [
+    14.4,
+    25.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.02,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.76,
+   "type": "pass",
+   "from": "gk",
+   "to": "a3",
+   "flight": 1.12
+  },
+  {
+   "t": 6.73,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18,
+    24
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.05,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    26,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.75,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    6.5,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.67,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.65,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    25,
+    17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.95,
+   "type": "pass",
+   "from": "a3",
+   "to": "gk",
+   "flight": 1.31,
+   "toFeet": true
+  },
+  {
+   "t": 10.87,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.42,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19.5,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.58,
+   "type": "dribble",
+   "player": "gk",
+   "to": [
+    16.4,
+    25
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.73,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.63,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 0.95
+  },
+  {
+   "t": 15.53,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12,
+    23.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.74,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    26,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.74,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.44,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    16,
+    4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.45,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.5,
+    24
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 19.29,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    17,
+    18
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 23,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A chaser can only shut one door at a time, never all three.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "They've shut this side off.",
+   "hold": 1.8,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Go the other way, with a good first touch to set it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "Now they're shutting the other side, so look for the middle.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23,
+   "text": "Too easy, make the keeper pass first time. Too hard, the chaser jogs.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.39
+}

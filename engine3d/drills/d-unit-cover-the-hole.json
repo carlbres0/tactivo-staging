@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    17,
+    30
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  32,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    28,
+    21
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    21,
+    21.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    13,
+    21.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6,
+    21
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    15,
+    8
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    20,
+    19.5
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    29,
+    11
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    17,
+    28.8
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   6.34,
+   9.92
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    20.6,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "d4",
+   "to": "d1",
+   "flight": 0.92
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20.8,
+    19.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.44,
+   "type": "pass",
+   "from": "d1",
+   "to": "d2",
+   "flight": 1.06
+  },
+  {
+   "t": 3.54,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20.6,
+    18.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.54,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    24,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.54,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    17.5,
+    22.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.54,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.5,
+   "type": "pass",
+   "from": "d2",
+   "to": "d1",
+   "flight": 1.06,
+   "firstTime": true
+  },
+  {
+   "t": 4.67,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    27,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.73,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    23.6,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.88,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    21.4,
+    23.8
+   ],
+   "flight": 1.7,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 6.98,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22.4,
+    23.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.51,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    23.6,
+    21
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.78,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 10.04,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.04,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.04,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.91,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.69,
+   "toFeet": true
+  },
+  {
+   "t": 11,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    26,
+    19
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 14.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Every time a centre-back steps out, a door opens right behind them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Follow your striker out, and get tight so they can't turn.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.75,
+   "text": "The other two shut the gap straight away, before anybody can use it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "Runner goes for the space, but you're already standing in it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Too easy, let the striker turn. Too hard, make the runner jog.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.91
+}

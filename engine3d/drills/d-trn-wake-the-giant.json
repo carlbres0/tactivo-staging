@@ -1,0 +1,328 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    11,
+    22
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    11,
+    0
+   ],
+   "width": 2,
+   "facing": "n"
+  }
+ ],
+ "area": [
+  2,
+  0,
+  20,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7.5,
+    5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    12.4,
+    7.4
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    11,
+    15
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.65,
+   4.05
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.94,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.89
+  },
+  {
+   "t": 2.04,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.79,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.15,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.94,
+   "stride": 5.27
+  },
+  {
+   "t": 4.25,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.27,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    12.2,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.96,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.38,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.5,
+    19
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.39,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.71,
+    16.87
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.26,
+   "type": "tackle",
+   "player": "d1",
+   "from": "a3"
+  },
+  {
+   "t": 10.36,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.36,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.5,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.23,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    11,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.33,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.6,
+    6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 12.33,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.4,
+    6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 15.78,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    11,
+    0
+   ]
+  },
+  {
+   "t": 15.88,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10,
+    11
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Giants are slow until you hand them the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3,
+   "text": "Creep and pass while the giant plods, and don't stray close.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Oh no, you've woken the giant, and now it has your ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "Turn round and chase, because it's flat out for the other goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, add a second giant. Too hard, let the awake giant only jog.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.16
+}

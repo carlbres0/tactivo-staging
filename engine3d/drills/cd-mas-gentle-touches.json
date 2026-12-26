@@ -1,0 +1,676 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 20
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  18,
+  18
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    10,
+    10
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5.7,
+    7.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.7,
+    12.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    10,
+    15
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    14.3,
+    12.5
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    14.3,
+    7.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10,
+   5.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.7,
+      7.6
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      5.7,
+      7.6
+     ]
+    },
+    {
+     "t": 1.96,
+     "at": [
+      6.7,
+      8.2
+     ]
+    },
+    {
+     "t": 2.21,
+     "at": [
+      6.7,
+      8.2
+     ]
+    },
+    {
+     "t": 3.37,
+     "at": [
+      5.7,
+      7.6
+     ]
+    },
+    {
+     "t": 15,
+     "at": [
+      5.7,
+      7.6
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.7,
+      12.6
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      5.7,
+      12.6
+     ]
+    },
+    {
+     "t": 1.96,
+     "at": [
+      6.7,
+      12
+     ]
+    },
+    {
+     "t": 2.21,
+     "at": [
+      6.7,
+      12
+     ]
+    },
+    {
+     "t": 3.37,
+     "at": [
+      5.7,
+      12.6
+     ]
+    },
+    {
+     "t": 15,
+     "at": [
+      5.7,
+      12.6
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10,
+      15.1
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      10,
+      15.1
+     ]
+    },
+    {
+     "t": 1.98,
+     "at": [
+      10,
+      13.9
+     ]
+    },
+    {
+     "t": 2.23,
+     "at": [
+      10,
+      13.9
+     ]
+    },
+    {
+     "t": 3.41,
+     "at": [
+      10,
+      15.1
+     ]
+    },
+    {
+     "t": 15,
+     "at": [
+      10,
+      15.1
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a5",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14.3,
+      12.6
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      14.3,
+      12.6
+     ]
+    },
+    {
+     "t": 1.96,
+     "at": [
+      13.3,
+      12
+     ]
+    },
+    {
+     "t": 2.21,
+     "at": [
+      13.3,
+      12
+     ]
+    },
+    {
+     "t": 3.37,
+     "at": [
+      14.3,
+      12.6
+     ]
+    },
+    {
+     "t": 15,
+     "at": [
+      14.3,
+      12.6
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a6",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14.3,
+      7.6
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      14.3,
+      7.6
+     ]
+    },
+    {
+     "t": 1.96,
+     "at": [
+      13.3,
+      8.2
+     ]
+    },
+    {
+     "t": 2.21,
+     "at": [
+      13.3,
+      8.2
+     ]
+    },
+    {
+     "t": 3.37,
+     "at": [
+      14.3,
+      7.6
+     ]
+    },
+    {
+     "t": 15,
+     "at": [
+      14.3,
+      7.6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.7,
+    8.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.7,
+    11.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    13.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    13.3,
+    11.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    13.3,
+    8.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.2,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.02,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.21,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.7,
+    7.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.21,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.7,
+    12.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.21,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    14.3,
+    12.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.21,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    14.3,
+    7.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.23,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.24,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.52,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    5
+   ],
+   "dur": 5.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 3.62,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.7,
+    7.5
+   ],
+   "dur": 5.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 3.62,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.7,
+    12.5
+   ],
+   "dur": 5.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 3.62,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    14.3,
+    12.5
+   ],
+   "dur": 5.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 3.62,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    14.3,
+    7.5
+   ],
+   "dur": 5.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 3.66,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    15
+   ],
+   "dur": 5.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 3.87,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.28,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10.8,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.46,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10.8,
+    9.4
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 9.57,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    5
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 9.67,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.7,
+    7.5
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 9.67,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.7,
+    12.5
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 9.67,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    14.3,
+    12.5
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 9.67,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    14.3,
+    7.5
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 9.71,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    15
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  }
+ ],
+ "duration": 15,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Quiet feet at the end help a busy head switch off.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Slow little touches, out in front and back again, nice and quiet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Now roll it gently across to the side, and breathe all the way out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "Bring it back, stop it still, and get ready to sit and stretch.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Too easy, close your eyes for five breaths. Too hard, just do the rolls.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.81
+}

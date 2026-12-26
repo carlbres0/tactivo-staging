@@ -1,0 +1,285 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15.6,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.4,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10,
+    18.6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10,
+    6.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    10,
+    13
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    8.6,
+    3.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10,
+   6.55
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.6,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.86,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    12.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.29,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.6
+  },
+  {
+   "t": 3.14,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.76,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    14,
+    13.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.84,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.14,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.82
+  },
+  {
+   "t": 7.5,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    12.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.28,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.63,
+   "stride": 9.08
+  },
+  {
+   "t": 9.08,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6,
+    13.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.4,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.2,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.67,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.6,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.98,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.82
+  },
+  {
+   "t": 11.96,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    12.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 13.12,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.05
+  },
+  {
+   "t": 13.97,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.04,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    10,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.49,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.06
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Looking up before it arrives is the habit that saves you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3,
+   "text": "Spot the number first, then send your touch towards that cone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "New number, new way out, so get that look in early.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "Sometimes it's behind you, so turn on your touch and go.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, show the number late. Too hard, show it before the pass.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.88
+}

@@ -1,0 +1,509 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    11,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14.6,
+    5.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7.4,
+    5.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    12.6,
+    19
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    9.4,
+    19
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    11,
+    23.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   14.5,
+   5.74
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7.4,
+      5.51
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      7.4,
+      5.51
+     ]
+    },
+    {
+     "t": 1.77,
+     "at": [
+      7,
+      6.31
+     ]
+    },
+    {
+     "t": 2.95,
+     "at": [
+      7,
+      6.31
+     ]
+    },
+    {
+     "t": 3.93,
+     "at": [
+      7.4,
+      5.51
+     ]
+    },
+    {
+     "t": 5.69,
+     "at": [
+      7.4,
+      5.51
+     ]
+    },
+    {
+     "t": 7.04,
+     "at": [
+      7,
+      6.91
+     ]
+    },
+    {
+     "t": 9.05,
+     "at": [
+      7,
+      6.91
+     ]
+    },
+    {
+     "t": 10.21,
+     "at": [
+      7.6,
+      7.91
+     ]
+    },
+    {
+     "t": 13.37,
+     "at": [
+      7.6,
+      7.91
+     ]
+    },
+    {
+     "t": 15.67,
+     "at": [
+      7.6,
+      13.11
+     ]
+    },
+    {
+     "t": 15.92,
+     "at": [
+      7.6,
+      13.11
+     ]
+    },
+    {
+     "t": 17.48,
+     "at": [
+      7.2,
+      15.51
+     ]
+    },
+    {
+     "t": 17.73,
+     "at": [
+      7.2,
+      15.51
+     ]
+    },
+    {
+     "t": 20.66,
+     "at": [
+      7.2,
+      10.11
+     ]
+    },
+    {
+     "t": 21.5,
+     "at": [
+      7.2,
+      10.11
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    12.2,
+    18.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.2,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12.2,
+    23
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.95,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    11,
+    24
+   ],
+   "corner": "left",
+   "outcome": "save"
+  },
+  {
+   "t": 2.95,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.09,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.8,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.09,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    9.8,
+    18.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.69,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    7,
+    6.8
+   ],
+   "gait": "walk",
+   "newBall": true
+  },
+  {
+   "t": 7.04,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.04,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    12.6,
+    19.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.05,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    7.6,
+    7.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.15,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.6,
+    22.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.48,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    9.2,
+    19
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.21,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    12.2,
+    18.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.07,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.4,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.07,
+   "type": "pass",
+   "from": "a2",
+   "to": "n2",
+   "flight": 1.13
+  },
+  {
+   "t": 13.2,
+   "type": "shoot",
+   "player": "n2",
+   "at": [
+    12.6,
+    21.2
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "firstTime": true
+  },
+  {
+   "t": 13.37,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.6,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.77,
+   "type": "collect",
+   "player": "gk"
+  },
+  {
+   "t": 14.05,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    8.8,
+    20.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.43,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.2,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.92,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.2,
+    15.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.08,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    9.2,
+    19
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.68,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.4,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.73,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.2,
+    10
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Sight lines are worth more than reflexes. A step sideways beats a dive nine times in ten.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Shots from distance with bodies blocking the keeper's view.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "The keeper moves to find a sight line rather than guessing.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.25,
+   "text": "Deflections count. Every shot is live until the ball is dead. Ten shots a set, two sets.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, blockers can deflect the ball on purpose. Too hard, one blocker fewer and slower shots.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.68
+}

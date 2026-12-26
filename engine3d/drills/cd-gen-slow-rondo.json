@@ -1,0 +1,349 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  16,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4.7,
+    6.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    4.7,
+    11.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    9,
+    14
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    13.3,
+    11.5
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    13.3,
+    6.5
+   ]
+  },
+  {
+   "id": "a7",
+   "team": "white",
+   "number": 7,
+   "start": [
+    9,
+    9
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8.83,
+   4.3
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    10.2,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.86
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.8,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.23,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    9,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.48,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.63,
+   "type": "pass",
+   "from": "a3",
+   "to": "a5",
+   "flight": 0.86
+  },
+  {
+   "t": 4.63,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.2,
+    7.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.48,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.4,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.04,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.4,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.93,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.06,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.06,
+   "type": "pass",
+   "from": "a5",
+   "to": "a7",
+   "flight": 0.86
+  },
+  {
+   "t": 8.91,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    11.4,
+    9.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.41,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.7,
+    11.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.49,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.4,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.49,
+   "type": "pass",
+   "from": "a7",
+   "to": "a1",
+   "flight": 0.86
+  },
+  {
+   "t": 11.49,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    13.6,
+    7.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.55,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.34,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    7.8,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.11,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.3,
+    11.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.79,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    10.4,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.77,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    9,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.06,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9,
+    4
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "This is one game where winning the ball doesn't matter at all.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Play a soft pass, then wander into the middle for your turn.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Middle player, stroll out and fill the gap they've left.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Keep chatting, and keep it slow enough to finish your sentence.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, use your other foot. Too hard, swap places before passing.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.68
+}

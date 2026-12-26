@@ -1,0 +1,348 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 10,
+  "length": 17
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    8,
+    2.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    2.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    16.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    16.8
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    5,
+    17
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  8,
+  17
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    5.6,
+    3.8
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    5,
+    15.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   4.92,
+   14.86
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    4.8,
+    14.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.4,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.41,
+   "type": "pass",
+   "from": "d1",
+   "to": "a1",
+   "flight": 0.88
+  },
+  {
+   "t": 3.26,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.4,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.16,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.6,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.62,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    4.8,
+    13.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.72,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.2,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.84,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    5,
+    12
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 8.41,
+   "type": "collect",
+   "player": "d1"
+  },
+  {
+   "t": 8.69,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.8,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.01,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    4,
+    14.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.11,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.79,
+   "type": "pass",
+   "from": "d1",
+   "to": "a1",
+   "flight": 0.87
+  },
+  {
+   "t": 12.64,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.6,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.53,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.2,
+    7.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.02,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    4.6,
+    13.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.17,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    2.9,
+    11.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.38,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    1.3,
+    12.6
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 17.47,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    3.8,
+    13.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.23,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.4,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.65,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    3.8,
+    13.4
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     5,
+     9.5
+    ],
+    "w": 6,
+    "h": 15,
+    "color": "technical"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Show them the touchline. It defends with you, and it never gets dribbled past.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "A narrow channel per pair. The defender passes in and closes as the ball travels.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Slow down on arrival. Low, side on, showing them one way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Jockey and delay. Tackle only on a loose touch or at the line.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Three defends each, then swap. A forced error is a win.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, two gates to score through. Too hard, the attacker walks it.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.6
+}

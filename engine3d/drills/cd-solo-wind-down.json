@@ -1,0 +1,145 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 12
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  10,
+  10
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    4.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.77,
+   4.66
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.6,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.26,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.6,
+    6
+   ],
+   "dur": 6.36,
+   "skill": "juggle"
+  },
+  {
+   "t": 9.92,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.6,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.27,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.6,
+    6.4
+   ],
+   "dur": 4,
+   "skill": "stretch"
+  },
+  {
+   "t": 15.52,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.6,
+    6.4
+   ],
+   "dur": 4,
+   "skill": "stretch_low"
+  },
+  {
+   "t": 19.81,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.6,
+    4.4
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 23.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Naming your own fix works twice as fast as waiting to be told it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two minutes of walking juggle and catch, breathing slowing with the pace.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Hold the big stretches. Quads, hamstrings, hips and calves, thirty seconds each.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.25,
+   "text": "Pick tonight's one win and one thing to fix, and say them out loud.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Set the next session's target before the ball goes away.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23.5,
+   "text": "If it's late, just the stretches and the one win. If there's time, write the target down.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ]
+}

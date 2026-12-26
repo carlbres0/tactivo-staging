@@ -1,0 +1,302 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 30,
+  "length": 15
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    15,
+    15
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  28,
+  15
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    15,
+    13.6
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    26.5,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    3.5,
+    5
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    20,
+    10
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    13.2,
+    9
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   26.42,
+   5.34
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.5,
+      5.16
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    16.2,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    20,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    14.2,
+    9.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    25.5,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.78,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    20.4,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.78,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    17.6,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.31,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 7.04,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    21,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.04,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    10,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.74,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 0.99,
+   "style": "roll"
+  },
+  {
+   "t": 11.22,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    9.6,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.89,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    15,
+    12.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.25,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12.4,
+    9.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.59,
+   "type": "pass",
+   "from": "a2",
+   "to": "gk",
+   "flight": 1.56,
+   "newBall": true,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 18.32,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    18,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 20.02,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 1.23,
+   "style": "roll"
+  }
+ ],
+ "duration": 24,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Nothing about a busy box should stop you coming to collect.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Watch the winger and pick your way through before they strike.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Shout for it, get in front of the traffic and take it high.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Give it back, then do it all again from the other side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 24,
+   "text": "Too easy, let the traffic block you. Too hard, keep them still.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.91
+}

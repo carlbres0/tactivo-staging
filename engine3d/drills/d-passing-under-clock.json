@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    18.3,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    15.7,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    15.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    18.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.3,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.7,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    5.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    8.3
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    16.8,
+    5.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    15.4,
+    18
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    4.6,
+    18.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    19.8,
+    10.4
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    4,
+    11
+   ]
+  },
+  {
+   "id": "n3",
+   "team": "neutral",
+   "number": 3,
+   "start": [
+    9.6,
+    8.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.76,
+   5.75
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n1",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      19.8,
+      10.52
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      19.8,
+      10.52
+     ]
+    },
+    {
+     "t": 2.69,
+     "at": [
+      20.2,
+      7.52
+     ]
+    },
+    {
+     "t": 2.94,
+     "at": [
+      20.2,
+      7.52
+     ]
+    },
+    {
+     "t": 4.76,
+     "at": [
+      17.4,
+      6.92
+     ]
+    },
+    {
+     "t": 6.77,
+     "at": [
+      17.4,
+      6.92
+     ]
+    },
+    {
+     "t": 8.78,
+     "at": [
+      16.6,
+      10.12
+     ]
+    },
+    {
+     "t": 9.5,
+     "at": [
+      16.6,
+      10.12
+     ]
+    },
+    {
+     "t": 10.9,
+     "at": [
+      15,
+      11.12
+     ]
+    },
+    {
+     "t": 14.5,
+     "at": [
+      15,
+      11.12
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.6,
+    19.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    20.2,
+    7.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.2,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    9.4,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17,
+    16.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.48,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.08
+  },
+  {
+   "t": 2.33,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.73,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.2,
+    17.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.85,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    7.6,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.94,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    17.4,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.11,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    6,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.88,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.89
+  },
+  {
+   "t": 4.73,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.6,
+    19.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.94,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    4.4,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.98,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    7.8,
+    7.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.5,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.6,
+    13.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.64,
+   "type": "pass",
+   "from": "n1",
+   "to": "n2",
+   "flight": 0.96,
+   "newBall": true
+  },
+  {
+   "t": 6.77,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    16.6,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.77,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.4,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.6,
+    20.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.67,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    6.4,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.72,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.2,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.57,
+   "type": "pass",
+   "from": "n2",
+   "to": "n3",
+   "flight": 0.92
+  },
+  {
+   "t": 9.29,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.4,
+    20.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.42,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    10.2,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.5,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    15,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.79,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    14.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.81,
+   "type": "pass",
+   "from": "n3",
+   "to": "n1",
+   "flight": 0.93
+  },
+  {
+   "t": 11.66,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    4.4,
+    16.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 14.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The competition does the coaching. You just have to keep score honestly.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Teams of three with one ball. A point for every cone gate the ball is passed through.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "The same gate can't be used twice in a row.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.5,
+   "text": "Ninety second rounds, then rest and compare. Three rounds, beat your own best.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Too easy, a gate only counts if a teammate receives it. Too hard, wider gates, no repeat rule.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.03
+}

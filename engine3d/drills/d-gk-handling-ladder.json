@@ -1,0 +1,226 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    7,
+    14
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  14
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    7.4,
+    10.8
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    6.8,
+    4.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.83,
+   4.55
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.8,
+      3.6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.9,
+    10.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.25,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.87
+  },
+  {
+   "t": 4.99,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.24,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 0.73,
+   "style": "roll"
+  },
+  {
+   "t": 8.17,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9,
+    4.8
+   ],
+   "dur": 1.3,
+   "skill": "taps"
+  },
+  {
+   "t": 9.42,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    6.5,
+    10.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.77,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 12.79,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7,
+    4.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.97,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 0.8,
+   "style": "roll"
+  },
+  {
+   "t": 16.1,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.87,
+   "firstTime": true
+  },
+  {
+   "t": 16.95,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.92,
+    4.09
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.82,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.85,
+   "newBall": true,
+   "style": "throw",
+   "flightStyle": "lofted",
+   "loft": 3
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Pinned to the chest is a save. Loose in front is a rebound. Watch the hands.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "A ladder of serves, ten each. Rolled to the side, bounced at the chest, driven low, floated high.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.25,
+   "text": "Cup for low balls, W hands at the chest and above, body behind the line of the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Reset the feet between every serve.",
+   "hold": 2.33,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, the second serve arrives the moment the first is returned. Too hard, everything rolled.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.8
+}

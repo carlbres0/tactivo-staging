@@ -1,0 +1,349 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    9.4,
+    4.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.6,
+    4.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.4,
+    11.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.6,
+    11.6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  14
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    7,
+    4.6
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    7,
+    11.4
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.2,
+    6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.93,
+   4.94
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "gk",
+   "at": [
+    5.6,
+    11.4
+   ],
+   "flight": 0.87,
+   "flightStyle": "ground",
+   "style": "roll"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    5.6,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.04,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.47,
+   "type": "collect",
+   "player": "gk2"
+  },
+  {
+   "t": 4.92,
+   "type": "shoot",
+   "player": "gk2",
+   "at": [
+    8.4,
+    4.6
+   ],
+   "flight": 0.92,
+   "flightStyle": "ground",
+   "style": "roll"
+  },
+  {
+   "t": 5.02,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.4,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.28,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.24,
+   "type": "collect",
+   "player": "gk"
+  },
+  {
+   "t": 7.52,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.3,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    7,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.69,
+   "type": "shoot",
+   "player": "gk",
+   "at": [
+    8.4,
+    11.4
+   ],
+   "flight": 0.85,
+   "flightStyle": "ground",
+   "style": "roll"
+  },
+  {
+   "t": 9.74,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    8.4,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.77,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.22,
+   "type": "collect",
+   "player": "gk2"
+  },
+  {
+   "t": 12.01,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.07,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    7,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.67,
+   "type": "shoot",
+   "player": "gk2",
+   "at": [
+    5.6,
+    4.6
+   ],
+   "flight": 0.92,
+   "flightStyle": "ground",
+   "style": "roll"
+  },
+  {
+   "t": 13.51,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    5.6,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.25,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.99,
+   "type": "collect",
+   "player": "gk"
+  },
+  {
+   "t": 16.05,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    7,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.49,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    6
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your own little gate makes every single ball feel worth stopping.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Roll it at your friend's gate, and they step across to scoop it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Now it's their turn to roll, so get across and scoop it up.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Hop back to the middle each time, and count your saves out loud.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, make your gates wider. Too hard, kneel down and roll it closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.05
+}

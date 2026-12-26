@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 38,
+  "length": 34
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  36,
+  32
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    29,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    20,
+    9
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    31,
+    14
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6,
+    21
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    17,
+    15
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    26,
+    11
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    19,
+    15
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    27,
+    20
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    12,
+    21
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   28.67,
+   6.11
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    31,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.95
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    27.97,
+    7.71
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    20,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    15,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.32,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    31.5,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.47,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.25
+  },
+  {
+   "t": 3.57,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    20,
+    11.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.57,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    28,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.69,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    19,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.89,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    15,
+    20
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.89,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6,
+    28
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.04,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 2.35,
+   "flightStyle": "clipped",
+   "loft": 4
+  },
+  {
+   "t": 6.14,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    29.59,
+    16.41
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.56,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    12,
+    23
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.26,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    7.5,
+    29.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.35,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    12,
+    25
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.35,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.05,
+   "type": "pass",
+   "from": "a4",
+   "to": "a5",
+   "flight": 0.79
+  },
+  {
+   "t": 11.15,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    25,
+    11
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 14.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     7,
+     29
+    ],
+    "w": 10,
+    "h": 6,
+    "color": "technical",
+    "label": "Score here"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Pressing teams love to hunt in packs, so let them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two short ones, and watch them all come piling over to our side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Now go long to the far corner, where nobody's left at home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Carry it into the zone, and your support's right behind you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Too easy, let the defenders score too. Too hard, take one of them out.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.71
+}

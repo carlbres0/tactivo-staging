@@ -1,0 +1,384 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    20,
+    11
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    16,
+    11
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    11
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    11
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    12,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    12,
+    0
+   ],
+   "width": 6.7,
+   "facing": "n"
+  }
+ ],
+ "area": [
+  2,
+  0,
+  22,
+  28
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    1.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6,
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    10,
+    18
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    11,
+    10
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    12,
+    21
+   ]
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    12,
+    27.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   12.27,
+   1.42
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.5,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1,
+   "style": "roll"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    18,
+    12.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.5,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.7,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.5,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.7,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.85,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.1
+  },
+  {
+   "t": 4.95,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.12,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    16,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.82,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.92,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.5,
+    11
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.92,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    9,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.1,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.5,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.88,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.18,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.07
+  },
+  {
+   "t": 10.28,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.42,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    20
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.87,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    12,
+    28
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 16,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     12,
+     5.5
+    ],
+    "w": 20,
+    "h": 11,
+    "color": "technical",
+    "label": "Your zone"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Having two ways out means one guard can never cover both.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The guard has picked one gate, so which way will you go?",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Pass it across to the side nobody's guarding.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Dribble through the open gate, then go and have a shot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Too easy, let the guard swap gates. Too hard, take the chaser away.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.24
+}

@@ -1,0 +1,747 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    21.5,
+    7.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.5,
+    7.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    21.5,
+    10.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.5,
+    10.5
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  16
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    12,
+    14.4
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    19.2,
+    7.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14.4,
+    7.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9.6,
+    7.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4.8,
+    7.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    19.2,
+    10.5
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    14.4,
+    10.5
+   ]
+  },
+  {
+   "id": "a7",
+   "team": "white",
+   "number": 7,
+   "start": [
+    9.6,
+    10.5
+   ]
+  },
+  {
+   "id": "a8",
+   "team": "white",
+   "number": 8,
+   "start": [
+    4.8,
+    10.5
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.8,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.8,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.2,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.2,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    17.8,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    15.8,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    8.2,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    6.2,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.38,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.5,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.38,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.38,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.5,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.78,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    20.5,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.78,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    13,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.78,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    11,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.78,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    3.5,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.2,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.4,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.6,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.8,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.98,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    19.2,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.98,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    14.4,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.98,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    9.6,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.98,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    4.8,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.16,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    12,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.16,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.1,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.16,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.3,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.16,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.5,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.16,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.7,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.41,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    20.3,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.41,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    15.5,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.41,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    10.7,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.41,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    5.9,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.79,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.2,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.79,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.4,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.79,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.6,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.79,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.8,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.04,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    19.2,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.04,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    14.4,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.04,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    9.6,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.04,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    4.8,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.68,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    17.8,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.68,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    15.8,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.68,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    8.2,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.68,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    6.2,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.83,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.8,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.83,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.8,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.83,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.2,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.83,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.2,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.11,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    20.4,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.11,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    13.2,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.11,
+   "type": "move",
+   "player": "a7",
+   "to": [
+    10.8,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.11,
+   "type": "move",
+   "player": "a8",
+   "to": [
+    3.6,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.41,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.4,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.41,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.2,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.41,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.8,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.41,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.6,
+    10.5
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 14,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Reading somebody else's hips is how every good marker starts.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Leaders, try and lose them, and mirrors, stick like glue.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "There's the whistle, so cross over to the other side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "New leaders now, so off you go straight away.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Too easy, go forward and back too. Too hard, leaders walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.89
+}

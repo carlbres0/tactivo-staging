@@ -1,0 +1,463 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 20
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  16,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9.5,
+    5.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5.2,
+    7.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    12.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    8.5,
+    14.8
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    13,
+    13
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    13.2,
+    7.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.22,
+   5.71
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.8,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    14.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    13.4,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    12.4,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.2,
+    14.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11.2,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    13.2,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.83,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    11,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.13,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.4
+  },
+  {
+   "t": 3.98,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.4,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.2,
+    14.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.35,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    12.4,
+    12.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.4,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    5.2,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.4,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    13,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.54,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    9.4,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.81,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.81,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    13,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.81,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    12.2,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.81,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    8,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.81,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.4,
+    14.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.38,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.76
+  },
+  {
+   "t": 8.23,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    13.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.38,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    6.6,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.46,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    13.2,
+    9.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.52,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    11,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.77,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.8,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.01,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    11,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.58,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.2,
+    14.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.58,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9.6,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.58,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    5.6,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.58,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.58,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    13,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.89,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 1.02
+  }
+ ],
+ "duration": 13.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Going home with a kind word makes people want to come back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Walk with it and tell a teammate one thing they did well today.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "Then roll it gently to their feet, and keep on walking.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Pick somebody who hasn't had it yet, so nobody gets missed.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Too easy, praise something they did for someone else. Too hard, just name something fun.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.4
+}

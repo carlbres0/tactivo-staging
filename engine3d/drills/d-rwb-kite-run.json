@@ -1,0 +1,524 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "pole",
+   "at": [
+    16,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    13,
+    18.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    10,
+    18
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    7,
+    18.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    4,
+    18
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14.5,
+    4.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    10,
+    4.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.5,
+    4.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.5,
+   4.85
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10,
+      4.6
+     ]
+    },
+    {
+     "t": 1.4,
+     "at": [
+      10,
+      4.6
+     ]
+    },
+    {
+     "t": 3.27,
+     "at": [
+      10,
+      8.1
+     ]
+    },
+    {
+     "t": 3.52,
+     "at": [
+      10,
+      8.1
+     ]
+    },
+    {
+     "t": 5.64,
+     "at": [
+      10,
+      12.6
+     ]
+    },
+    {
+     "t": 5.89,
+     "at": [
+      10,
+      12.6
+     ]
+    },
+    {
+     "t": 7.95,
+     "at": [
+      10,
+      15.1
+     ]
+    },
+    {
+     "t": 8.2,
+     "at": [
+      10,
+      15.1
+     ]
+    },
+    {
+     "t": 9.56,
+     "at": [
+      11.4,
+      14.7
+     ]
+    },
+    {
+     "t": 9.81,
+     "at": [
+      11.4,
+      14.7
+     ]
+    },
+    {
+     "t": 11.29,
+     "at": [
+      11.8,
+      13.1
+     ]
+    },
+    {
+     "t": 11.54,
+     "at": [
+      11.8,
+      13.1
+     ]
+    },
+    {
+     "t": 14.57,
+     "at": [
+      11.2,
+      5.1
+     ]
+    },
+    {
+     "t": 15.5,
+     "at": [
+      11.2,
+      5.1
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.5,
+      4.6
+     ]
+    },
+    {
+     "t": 1.1,
+     "at": [
+      5.5,
+      4.6
+     ]
+    },
+    {
+     "t": 3.18,
+     "at": [
+      5.5,
+      8.9
+     ]
+    },
+    {
+     "t": 3.46,
+     "at": [
+      5.5,
+      8.9
+     ]
+    },
+    {
+     "t": 5.65,
+     "at": [
+      5.5,
+      13.7
+     ]
+    },
+    {
+     "t": 5.9,
+     "at": [
+      5.5,
+      13.7
+     ]
+    },
+    {
+     "t": 7.62,
+     "at": [
+      5.5,
+      15.7
+     ]
+    },
+    {
+     "t": 7.87,
+     "at": [
+      5.5,
+      15.7
+     ]
+    },
+    {
+     "t": 9.33,
+     "at": [
+      7,
+      15.1
+     ]
+    },
+    {
+     "t": 9.58,
+     "at": [
+      7,
+      15.1
+     ]
+    },
+    {
+     "t": 11.06,
+     "at": [
+      7.4,
+      13.5
+     ]
+    },
+    {
+     "t": 11.31,
+     "at": [
+      7.4,
+      13.5
+     ]
+    },
+    {
+     "t": 14.44,
+     "at": [
+      6.8,
+      5.1
+     ]
+    },
+    {
+     "t": 15.5,
+     "at": [
+      6.8,
+      5.1
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.1,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.5,
+    8.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.5,
+    9.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.4,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.46,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.5,
+    13.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.52,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    12.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.76,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.5,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.89,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.9,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.5,
+    15.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.18,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.5,
+    15.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.8,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.8,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.87,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    14.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.94,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.2,
+    13.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.58,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.4,
+    13.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.81,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.8,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.56,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.6,
+    5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.31,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.8,
+    5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.54,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.2,
+    5
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 15.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Letting it run ahead is how little legs get to go fast.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Let your kite fly out in front, then chase after it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "Uh oh, trees ahead, so reel it in with tiny little touches.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Turn round and fly it home before the wind changes.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.5,
+   "text": "Too easy, shout when the wind changes. Too hard, walk the kite.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.31
+}

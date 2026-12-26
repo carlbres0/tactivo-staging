@@ -1,0 +1,305 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 17
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    8,
+    17
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  17
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    8,
+    3.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    8,
+    8.8
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    12.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8,
+   3.95
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8,
+    8.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.32,
+   "type": "pass",
+   "from": "d1",
+   "to": "d2",
+   "flight": 0.45
+  },
+  {
+   "t": 1.42,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.64,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    6.4,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.3,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.94,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.6,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.24,
+   "type": "pass",
+   "from": "d2",
+   "to": "d1",
+   "flight": 0.63
+  },
+  {
+   "t": 4.83,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.2,
+    10.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.61,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8.4,
+    8.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.19,
+   "type": "pass",
+   "from": "d1",
+   "to": "d2",
+   "flight": 0.44,
+   "stride": 6.8
+  },
+  {
+   "t": 6.29,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.4,
+    10.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.8,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    10.4,
+    9.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.72,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.4,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.29,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.02,
+    10.12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.86,
+   "type": "tackle",
+   "player": "a1",
+   "from": "d2"
+  },
+  {
+   "t": 10.96,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.83,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.4,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.93,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.8,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.25,
+   "type": "pass",
+   "from": "a1",
+   "to": "d1",
+   "flight": 0.56
+  },
+  {
+   "t": 15.34,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.8,
+    8.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    11.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Too tight and they spin you. Too loose and they turn. The distance is the whole skill.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The striker receives with their back to goal, the defender tight behind.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Touch tight when the ball's in front. Half a yard off as it comes in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Deny the turn. Front foot in, body strong, no fouling. Six goes each, then swap.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, the striker can lay it off and spin. Too hard, the striker can't turn at all.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.98
+}

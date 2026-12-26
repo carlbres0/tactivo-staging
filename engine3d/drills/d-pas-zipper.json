@@ -1,0 +1,309 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 34
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    13,
+    34
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  24,
+  34
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8,
+    9.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    18,
+    14
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    8,
+    18.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    14,
+    3.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   17.68,
+   5.14
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a5",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14,
+      3.73
+     ]
+    },
+    {
+     "t": 17.19,
+     "at": [
+      14,
+      3.73
+     ]
+    },
+    {
+     "t": 19.7,
+     "at": [
+      18,
+      5.63
+     ]
+    },
+    {
+     "t": 20.5,
+     "at": [
+      18,
+      5.63
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.1
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21.5,
+    14
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.62,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.1
+  },
+  {
+   "t": 4.47,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.5,
+    18.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.43,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18,
+    23
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.04,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 1.1
+  },
+  {
+   "t": 6.89,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    21.5,
+    23
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.85,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    27.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.46,
+   "type": "pass",
+   "from": "a4",
+   "to": "a1",
+   "flight": 1.1
+  },
+  {
+   "t": 9.31,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.27,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    16,
+    30
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.87,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.1
+  },
+  {
+   "t": 13.29,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.84
+  },
+  {
+   "t": 15.75,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    13,
+    34
+   ]
+  },
+  {
+   "t": 17.19,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    18,
+    5.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.19,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18,
+    20
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.19,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    20
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Moving the whole line forward takes legs as well as passes.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Zip it across and forward, side to side, up the pitch.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Passed it already? Get round the outside and be the next tooth.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.25,
+   "text": "Last one at the front tucks it into the little goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, one touch only. Too hard, jog the overlaps and take two.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.1
+}

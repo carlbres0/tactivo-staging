@@ -1,0 +1,264 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 19
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.7,
+    5.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    5.4
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  17
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7.6,
+    5.4
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    6.4,
+    5.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    7,
+    2.8
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    3.6,
+    3.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7,
+   3.15
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    3.4,
+    4.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    7,
+    13.4
+   ],
+   "flight": 1.33,
+   "flightStyle": "ground",
+   "style": "roll"
+  },
+  {
+   "t": 2.2,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.4,
+    12.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.2,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.3,
+    12.7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.87,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.6,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.29,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 6.54,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    7.6,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.54,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.4,
+    2.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.04,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.4,
+    16.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.14,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.3,
+    15.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.41,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 1.37
+  },
+  {
+   "t": 9.51,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.4,
+    5.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.26,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.6,
+    10
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 15,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     7,
+     16.5
+    ],
+    "w": 10,
+    "h": 1,
+    "color": "technical"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Legal is shoulder, same height, ball in reach. Say it before every round and pull anything else.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two players start hip to hip. The server rolls a ball past them into the grid.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Both chase. Shoulder to shoulder, arms in, legal contact only.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Whoever wins it shields and stops the ball on the far line to score. Everyone duels everyone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Too easy, bouncing serves. Too hard, roll it closer to one player.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 0.97
+}

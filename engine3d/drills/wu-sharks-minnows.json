@@ -1,0 +1,698 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 29
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  22,
+  27
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8.2,
+    3.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    19.6,
+    3.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    15.8,
+    3.2
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    12,
+    3.4
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    4.4,
+    3.2
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    14.6,
+    14.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8.2,
+   3.75
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      19.6,
+      3.52
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      19.6,
+      3.52
+     ]
+    },
+    {
+     "t": 1.85,
+     "at": [
+      19.6,
+      4.52
+     ]
+    },
+    {
+     "t": 2.25,
+     "at": [
+      19.6,
+      4.52
+     ]
+    },
+    {
+     "t": 5.68,
+     "at": [
+      19.8,
+      14.12
+     ]
+    },
+    {
+     "t": 5.93,
+     "at": [
+      19.8,
+      14.12
+     ]
+    },
+    {
+     "t": 9.83,
+     "at": [
+      18.6,
+      25.52
+     ]
+    },
+    {
+     "t": 10.08,
+     "at": [
+      18.6,
+      25.52
+     ]
+    },
+    {
+     "t": 14.44,
+     "at": [
+      20,
+      16.92
+     ]
+    },
+    {
+     "t": 16,
+     "at": [
+      20,
+      16.92
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15.8,
+      3.32
+     ]
+    },
+    {
+     "t": 1.1,
+     "at": [
+      15.8,
+      3.32
+     ]
+    },
+    {
+     "t": 2.21,
+     "at": [
+      15.8,
+      4.42
+     ]
+    },
+    {
+     "t": 2.55,
+     "at": [
+      15.8,
+      4.42
+     ]
+    },
+    {
+     "t": 6.02,
+     "at": [
+      17.1,
+      14.12
+     ]
+    },
+    {
+     "t": 6.27,
+     "at": [
+      17.1,
+      14.12
+     ]
+    },
+    {
+     "t": 10.19,
+     "at": [
+      15.4,
+      25.52
+     ]
+    },
+    {
+     "t": 10.56,
+     "at": [
+      15.4,
+      25.52
+     ]
+    },
+    {
+     "t": 13.31,
+     "at": [
+      15.6,
+      20.52
+     ]
+    },
+    {
+     "t": 16,
+     "at": [
+      15.6,
+      20.52
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      12,
+      3.52
+     ]
+    },
+    {
+     "t": 1,
+     "at": [
+      12,
+      3.52
+     ]
+    },
+    {
+     "t": 2.05,
+     "at": [
+      12,
+      4.52
+     ]
+    },
+    {
+     "t": 2.35,
+     "at": [
+      12,
+      4.52
+     ]
+    },
+    {
+     "t": 5.83,
+     "at": [
+      14.1,
+      14.12
+     ]
+    },
+    {
+     "t": 6.08,
+     "at": [
+      14.1,
+      14.12
+     ]
+    },
+    {
+     "t": 9.98,
+     "at": [
+      11.8,
+      25.32
+     ]
+    },
+    {
+     "t": 10.26,
+     "at": [
+      11.8,
+      25.32
+     ]
+    },
+    {
+     "t": 13.97,
+     "at": [
+      11.4,
+      18.12
+     ]
+    },
+    {
+     "t": 16,
+     "at": [
+      11.4,
+      18.12
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a5",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.4,
+      3.32
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      4.4,
+      3.32
+     ]
+    },
+    {
+     "t": 1.91,
+     "at": [
+      4.4,
+      4.42
+     ]
+    },
+    {
+     "t": 2.45,
+     "at": [
+      4.4,
+      4.42
+     ]
+    },
+    {
+     "t": 5.9,
+     "at": [
+      4,
+      14.12
+     ]
+    },
+    {
+     "t": 6.15,
+     "at": [
+      4,
+      14.12
+     ]
+    },
+    {
+     "t": 10.06,
+     "at": [
+      5.4,
+      25.52
+     ]
+    },
+    {
+     "t": 10.31,
+     "at": [
+      5.4,
+      25.52
+     ]
+    },
+    {
+     "t": 15.2,
+     "at": [
+      3.8,
+      15.72
+     ]
+    },
+    {
+     "t": 16,
+     "at": [
+      3.8,
+      15.72
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19.6,
+    4.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.4,
+    4.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    12,
+    4.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.1,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.8,
+    4.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.2,
+    4.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.6,
+    14.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.25,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19.8,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.35,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14.1,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.45,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.55,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    17.1,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.55,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.6,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.87,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.6,
+    13.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.47,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.34,
+    12.67
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.93,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18.6,
+    25.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.08,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11.8,
+    25.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.15,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    5.4,
+    25.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.27,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.4,
+    25.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.08,
+   "type": "tackle",
+   "player": "d1",
+   "from": "a1"
+  },
+  {
+   "t": 9.79,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    3.4,
+    9
+   ],
+   "flight": 0.62,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 9.89,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.08,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20,
+    16.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.26,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11.4,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.31,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    3.8,
+    15.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.56,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.6,
+    20.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.64,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.26,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    13.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 16,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     12,
+     14.5
+    ],
+    "w": 20,
+    "h": 8,
+    "color": "technical",
+    "label": "Shark zone"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "This one gets their heads up without you saying a word. Nobody survives round three watching their feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Everyone lines up on the end line with a ball. One shark waits in the middle.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.75,
+   "text": "On your call they dribble to the far line without losing their ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Lose your ball and you're a shark next round. Last one dribbling wins.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Too easy, let the sharks roam anywhere. Too hard, widen the area and keep it to one shark.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.72
+}

@@ -1,0 +1,302 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 34
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    14,
+    34
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -9,
+  -30,
+  37,
+  34
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14,
+    3.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    14,
+    19
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    20,
+    3.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    33.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   14,
+   3.85
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      20,
+      3.65
+     ]
+    },
+    {
+     "t": 14.23,
+     "at": [
+      20,
+      3.65
+     ]
+    },
+    {
+     "t": 17.31,
+     "at": [
+      16.6,
+      11.15
+     ]
+    },
+    {
+     "t": 19.5,
+     "at": [
+      16.6,
+      11.15
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14,
+    18
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.65,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.4,
+    17.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.75,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.2,
+    20.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.31,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10,
+    21.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.41,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.97,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.2,
+    26.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.07,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.6,
+    23.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.07,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13,
+    32.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.48,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    34
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 12.58,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12,
+    25.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.23,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.5,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.23,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    16.6,
+    11
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 14.33,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.4,
+    19
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Lots of grass ahead is a gift, so use it quickly.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Get your head up and push it out in front while there's room.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Aim straight at their shoulder, shorten your touches and then burst past.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.25,
+   "text": "Stay ahead of them and slide it across the keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, add a chaser. Too hard, stop the defender from tackling.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.62
+}

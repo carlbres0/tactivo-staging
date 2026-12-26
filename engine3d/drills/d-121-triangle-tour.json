@@ -1,0 +1,373 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.1,
+    5.1
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12.9,
+    4.1
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.9,
+    5.1
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.1,
+    4.1
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    10.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    12.5
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12.6,
+    6.6
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    2.6,
+    8.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.5,
+   6.26
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    4.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.27,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8,
+    3.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.45,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4,
+    4.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.05,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.4,
+    12.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.35,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.6,
+    6.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.34,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.4,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.8,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.9,
+    11.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.95,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.9,
+    11.5
+   ],
+   "dur": 1.9,
+   "skill": "taps"
+  },
+  {
+   "t": 9.1,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.85,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    10.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.13,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.5,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.06,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.4,
+    6.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.53,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.01,
+    4.69
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.48,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.2,
+    7.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.78,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.4,
+    6.4
+   ],
+   "gait": "run",
+   "skill": "dragback"
+  },
+  {
+   "t": 16.74,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.5,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.21,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8,
+    11.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 19.11,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.1,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.4,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.4,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 20.33,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.6,
+    6.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 21.79,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4,
+    4.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 22.91,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.1,
+    6.4
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  }
+ ],
+ "duration": 25,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The tour hides two hundred touches inside one small adventure.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Three gates make a wide triangle. They tour them in a figure of weave.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Each gate crossed a different way. Left foot only, right foot only, sole taps.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "You spin the rules every lap. New foot, new gate order.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Three clean tours, then one for the stopwatch.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 25,
+   "text": "Too easy, you walk the triangle as slow traffic to weave round. Too hard, one rule, no stopwatch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.11
+}

@@ -1,0 +1,494 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 34
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    24,
+    34
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    10,
+    34
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    24,
+    0
+   ],
+   "width": 2,
+   "facing": "n"
+  },
+  {
+   "type": "goal",
+   "at": [
+    10,
+    0
+   ],
+   "width": 2,
+   "facing": "n"
+  }
+ ],
+ "area": [
+  2,
+  0,
+  32,
+  34
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    20,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    25,
+    16
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    11,
+    17
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    8,
+    23
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    18,
+    11.5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    22,
+    21
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    15,
+    23
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    24,
+    27
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   20.17,
+   7.31
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      22.5,
+      28
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.03
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    23,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.23,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.1,
+   "firstTime": true
+  },
+  {
+   "t": 2.33,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    13,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.4,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    23,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.1,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    18,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.26,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9,
+    25
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.33,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 1.03,
+   "firstTime": true,
+   "stride": 4.53
+  },
+  {
+   "t": 3.5,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    24,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.62,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    17,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.53,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.53,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    10,
+    29.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.72,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    12,
+    24
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.63,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    19,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.82,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.99,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    22.92,
+    27.72
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    13,
+    28
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.12,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    10,
+    34
+   ]
+  },
+  {
+   "t": 9.29,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.64,
+   "type": "pass",
+   "from": "d4",
+   "to": "d2",
+   "flight": 0.96,
+   "newBall": true
+  },
+  {
+   "t": 10.74,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    21,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.74,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.4,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.6,
+   "type": "pass",
+   "from": "d2",
+   "to": "d3",
+   "flight": 1.65,
+   "firstTime": true
+  },
+  {
+   "t": 11.76,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.6,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.5,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.6,
+    21.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.25,
+   "type": "pass",
+   "from": "d3",
+   "to": "d1",
+   "flight": 0.95,
+   "firstTime": true
+  },
+  {
+   "t": 13.35,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.4,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.6,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.4,
+    19.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 16,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     17,
+     17
+    ],
+    "w": 30,
+    "h": 6,
+    "color": "technical",
+    "label": "One touch"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Crowded middles punish anyone who wants a second look.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Into the strip, and it's one touch across, then one touch out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Now you're clear of it, so take your touches and finish.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "The other team's turn, and the same rule catches them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Too easy, make every goal go through the strip. Too hard, allow two touches.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.24
+}

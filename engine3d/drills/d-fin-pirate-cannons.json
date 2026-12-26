@@ -1,0 +1,662 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    13.5,
+    7.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10,
+    7.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    7.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13.5,
+    14.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10,
+    14.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    14.5
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15,
+    4.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    10,
+    3.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    3.8
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    15,
+    18.2
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    10,
+    18.2
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    5,
+    18.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.84,
+   5.11
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10,
+      3.9
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      10,
+      3.9
+     ]
+    },
+    {
+     "t": 1.98,
+     "at": [
+      10,
+      5.1
+     ]
+    },
+    {
+     "t": 4.55,
+     "at": [
+      10,
+      5.1
+     ]
+    },
+    {
+     "t": 5.33,
+     "at": [
+      10,
+      5.7
+     ]
+    },
+    {
+     "t": 10.87,
+     "at": [
+      10,
+      5.7
+     ]
+    },
+    {
+     "t": 12.82,
+     "at": [
+      11.5,
+      3.9
+     ]
+    },
+    {
+     "t": 17.48,
+     "at": [
+      11.5,
+      3.9
+     ]
+    },
+    {
+     "t": 18.97,
+     "at": [
+      10,
+      4.6
+     ]
+    },
+    {
+     "t": 22,
+     "at": [
+      10,
+      4.6
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      3.9
+     ]
+    },
+    {
+     "t": 9.91,
+     "at": [
+      5,
+      3.9
+     ]
+    },
+    {
+     "t": 11.09,
+     "at": [
+      5,
+      5.1
+     ]
+    },
+    {
+     "t": 13.92,
+     "at": [
+      5,
+      5.1
+     ]
+    },
+    {
+     "t": 14.77,
+     "at": [
+      4.5,
+      5.6
+     ]
+    },
+    {
+     "t": 22,
+     "at": [
+      4.5,
+      5.6
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "d3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      18.3
+     ]
+    },
+    {
+     "t": 1.47,
+     "at": [
+      5,
+      18.3
+     ]
+    },
+    {
+     "t": 3.02,
+     "at": [
+      6.7,
+      18.7
+     ]
+    },
+    {
+     "t": 8.94,
+     "at": [
+      6.7,
+      18.7
+     ]
+    },
+    {
+     "t": 10.47,
+     "at": [
+      5,
+      17.1
+     ]
+    },
+    {
+     "t": 10.77,
+     "at": [
+      5,
+      17.1
+     ]
+    },
+    {
+     "t": 13.32,
+     "at": [
+      6.32,
+      14.9
+     ]
+    },
+    {
+     "t": 13.82,
+     "at": [
+      6.32,
+      14.9
+     ]
+    },
+    {
+     "t": 16.18,
+     "at": [
+      5.4,
+      17.7
+     ]
+    },
+    {
+     "t": 19.05,
+     "at": [
+      5.4,
+      17.7
+     ]
+    },
+    {
+     "t": 20.15,
+     "at": [
+      4.5,
+      18.3
+     ]
+    },
+    {
+     "t": 22,
+     "at": [
+      4.5,
+      18.3
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    10,
+    14.5
+   ],
+   "flight": 1.09,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15,
+    17.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.42,
+   "type": "collect",
+   "player": "d2"
+  },
+  {
+   "t": 1.47,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    6.7,
+    18.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.9,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    16,
+    18.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.45,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    10,
+    17.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.55,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.44,
+   "type": "shoot",
+   "player": "d2",
+   "at": [
+    13.5,
+    7.5
+   ],
+   "flight": 1.05,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 7.54,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    5.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.94,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    5,
+    17
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.31,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    6.5,
+    14.5
+   ],
+   "flight": 0.96,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 9.41,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.5,
+    18
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.58,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15,
+    17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.91,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.77,
+   "type": "collect",
+   "player": "d3"
+  },
+  {
+   "t": 10.87,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.5,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.82,
+   "type": "dribble",
+   "player": "d3",
+   "to": [
+    5.4,
+    17.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.92,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.5,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.92,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.5,
+    4.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.38,
+   "type": "shoot",
+   "player": "d3",
+   "at": [
+    10,
+    7.5
+   ],
+   "flight": 1.11,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 17.48,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    4.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.95,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    13.5,
+    14.5
+   ],
+   "flight": 1.27,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 19.05,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    4.5,
+    18.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.05,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10,
+    17.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.85,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    5.5
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     10,
+     11
+    ],
+    "w": 16,
+    "h": 3.6,
+    "color": "technical",
+    "label": "Sea"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Aiming at something beats just kicking it as hard as you can.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Cannons ready, so fire across the sea at their ship.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Here comes their cannonball, so fire one straight back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "Stop it on your deck, take it back and aim again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, use your weaker foot for the middle cone. Too hard, bring the ships closer together.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.51
+}

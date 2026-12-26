@@ -1,0 +1,293 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 34
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    14,
+    34
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  34
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    19,
+    6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    15,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7,
+    7
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    15,
+    25
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    33.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   18.98,
+   6.35
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    15
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    18.5,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15,
+    12
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15,
+    24
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.97,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    18.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.27,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.5,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.37,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18,
+    17
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.37,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.96,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.27,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.99,
+   "stride": 8.43
+  },
+  {
+   "t": 7.37,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15.2,
+    21.38
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.37,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.43,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    10,
+    25
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.9,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13.5,
+    25
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.5,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    16,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.6,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    14,
+    34
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 14,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Speed with the ball matters most when somebody is chasing you home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Big touches into the grass, while the chaser sprints to catch you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Cut straight across their path, then lift your head early.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Release it before they arrive, and your mate does the rest.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Too easy, give the chaser a head start. Too hard, start them further back.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.33
+}

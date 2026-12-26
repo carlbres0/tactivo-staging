@@ -1,0 +1,321 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 40,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    28,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -4,
+  -76,
+  60,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    3.6,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    23,
+    7
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    28.5,
+    6.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    17,
+    6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   4.8,
+   7.8
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.4,
+      8.8
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23.6,
+    6.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    28,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    16.6,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.27,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    31,
+    14
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.27,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    21,
+    14
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.27,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    26,
+    14.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.58,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 2.02,
+   "deadBall": true,
+   "flightStyle": "lofted",
+   "loft": 4.98,
+   "curl": "in"
+  },
+  {
+   "t": 5.77,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    28,
+    24
+   ],
+   "header": true
+  },
+  {
+   "t": 6.69,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    28.5,
+    6.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.69,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    17,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.92,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.66,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.81,
+    8.51
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.16,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    29,
+    14.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    24.5,
+    15.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.41,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    20.5,
+    13.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 12.26,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 2.16,
+   "newBall": true,
+   "flightStyle": "lofted",
+   "loft": 5.7,
+   "curl": "in"
+  },
+  {
+   "t": 14.59,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    28,
+    24
+   ],
+   "header": true
+  },
+  {
+   "t": 14.63,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    24.5,
+    17.5
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     26.5,
+     14.75
+    ],
+    "w": 15,
+    "h": 4.5,
+    "color": "technical",
+    "label": "Landing strip"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Runners can only time it when they know where it's coming down.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "First ball drops in the strip and whoever gets there finishes it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Jog back out while the taker sets up exactly the same way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "Same strip again, and this time it's a different runner who scores.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, narrow the strip. Too hard, move the ball closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.43
+}

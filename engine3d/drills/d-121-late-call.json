@@ -1,0 +1,327 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.6,
+    17.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.6,
+    17.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    12.6
+   ]
+  },
+  {
+   "type": "flag",
+   "at": [
+    6.4,
+    17.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "flag",
+   "at": [
+    4.4,
+    17.6
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    4.6
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.6,
+    9.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8,
+   4.95
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9.2,
+      3.8
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.8,
+      3.8
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      8,
+      2.9
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.8,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.94,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.24,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.8,
+    13.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.79,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.8,
+    14.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.93,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    9.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.23,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    10.7,
+    19.4
+   ],
+   "flight": 0.53,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 7.08,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.18,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.2,
+    4.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.5,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    13.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.2,
+    4.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.95,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.9,
+    13.4
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 15.84,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.1,
+    15.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.83,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.4,
+    10.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.13,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    5.3,
+    19.4
+   ],
+   "flight": 0.43,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 17.98,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.6,
+    9
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Match decisions arrive with no cone at all, so the decision cone creeps closer every week.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two coloured gates ahead. They dribble at them from distance.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "You call the colour only when they hit the decision cone, a few strides out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Adjust and finish through the called gate without slowing down. Ten runs, later calls each time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, the call lies one time in five, trust the point. Too hard, call earlier, gates wide.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.79
+}

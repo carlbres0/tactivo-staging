@@ -1,0 +1,269 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    18.5,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    4.2
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    11,
+    18
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    16.5,
+    10.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8.5,
+    4.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.22,
+   10.29
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      17.8,
+      10.2
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      18.4,
+      9.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.8,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.72,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    12.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.12,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.77
+  },
+  {
+   "t": 5.29,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    11,
+    18
+   ],
+   "firstTime": true
+  },
+  {
+   "t": 6.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12,
+    5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.04,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.5,
+    10.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.5,
+    4.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.03,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.31,
+    10.31
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.23,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.2,
+    12.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 14.16,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.77,
+   "newBall": true
+  },
+  {
+   "t": 14.33,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    11,
+    18
+   ],
+   "firstTime": true
+  },
+  {
+   "t": 15.09,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.08,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.5,
+    10.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.07,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.5,
+    4.5
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Hitting it while you're running is how most goals really happen.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Roll it out in front, so the runner never has to slow down.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "Get your standing foot beside it and pass it in first time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "Now swap over, and the passer gets a turn to score.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, serve from the other side. Too hard, let them take a touch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 6.12
+}

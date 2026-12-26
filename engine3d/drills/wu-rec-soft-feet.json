@@ -1,0 +1,280 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 21
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  16,
+  19
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    4.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9,
+    10.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9,
+    16.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9,
+   4.75
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9,
+      16.68
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      9,
+      16.68
+     ]
+    },
+    {
+     "t": 1.85,
+     "at": [
+      8,
+      16.68
+     ]
+    },
+    {
+     "t": 2.1,
+     "at": [
+      8,
+      16.68
+     ]
+    },
+    {
+     "t": 3.14,
+     "at": [
+      9,
+      16.68
+     ]
+    },
+    {
+     "t": 9.57,
+     "at": [
+      9,
+      16.68
+     ]
+    },
+    {
+     "t": 12.58,
+     "at": [
+      9,
+      11.08
+     ]
+    },
+    {
+     "t": 17.5,
+     "at": [
+      9,
+      11.08
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    16.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.4,
+   "style": "throw"
+  },
+  {
+   "t": 2.1,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    16.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.2,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.4,
+   "flightStyle": "clipped",
+   "loft": 1.5
+  },
+  {
+   "t": 5.05,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    11.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.3,
+   "type": "pass",
+   "from": "a3",
+   "to": "a2",
+   "flight": 0.4,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 8.3,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.4,
+   "flightStyle": "clipped",
+   "loft": 1.5
+  },
+  {
+   "t": 9.15,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.8,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.57,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    9,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.37,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.6,
+    15.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.35,
+   "type": "pass",
+   "from": "a3",
+   "to": "a2",
+   "flight": 1.24
+  }
+ ],
+ "duration": 17.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Soft touches are warmed up, just like your legs are.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3,
+   "text": "Step in to the throw and cushion it straight back to them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Spin round, find the other thrower and go again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "When your set's done, swap places so everybody gets a turn.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.5,
+   "text": "Too easy, call which foot late. Too hard, let it bounce once first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.65
+}

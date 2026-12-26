@@ -1,0 +1,359 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 38,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    29.5,
+    32
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2,
+  -59,
+  57,
+  32
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    16,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4,
+    14
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    21,
+    15
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    17,
+    17
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    6,
+    21
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    25,
+    23
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    29.5,
+    31
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   15.7,
+   7.18
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.52,
+   "stride": 2.89
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.5,
+    20.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.7,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.8,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.89,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.89,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    19,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.89,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    5.8,
+    19.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.99,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.4,
+    22.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.83,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    2.8,
+    24
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.93,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    24,
+    25
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.95,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.2,
+    24.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.21,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    23.5,
+    28.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.21,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.51,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    4,
+    29.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.61,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6,
+    27
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.61,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    21,
+    27
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.51,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    8.5,
+    30.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.27,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22.6,
+    23.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.79,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.57
+  },
+  {
+   "t": 13.76,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    29.5,
+    32
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 13.86,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    21.4,
+    25.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.53,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    23,
+    29.2
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Wingers with a touchline beside them still have a way out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3,
+   "text": "Drive at their front foot and take one touch inside.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Now push it down the outside and sprint before they can turn.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "Pull it back low for the late runner to hit first time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, start the full-back closer. Too hard, let them only jog.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.33
+}

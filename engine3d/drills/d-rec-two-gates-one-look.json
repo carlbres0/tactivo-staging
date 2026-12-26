@@ -1,0 +1,317 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.4,
+    17
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.6,
+    17
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.4,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.6,
+    7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18,
+    12
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    10,
+    12
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    4.5,
+    6
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    6,
+    14
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   17.65,
+   12
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.57,
+    17.24
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.8
+  },
+  {
+   "t": 2.87,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    10,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.22,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.6,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.9,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    10.4,
+    4.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.59,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.89,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.05
+  },
+  {
+   "t": 7.76,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.1,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.12,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.4,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.26,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.8,
+   "stride": 10.23
+  },
+  {
+   "t": 10.23,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    10,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.11,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.57,
+    6.76
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    10.4,
+    19.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.46,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.6,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.69,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.99,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 1.05
+  },
+  {
+   "t": 14.62,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    12.4,
+    5.6
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 18.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Deciding before the ball gets there is what buys you time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Coach shuts one end, so look, then touch towards the other.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.5,
+   "text": "Lovely, out the open end, now send it back home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "Next one in, and now the other gate gets closed.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.5,
+   "text": "Too easy, coach fakes first. Too hard, shut the gate early.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.42
+}

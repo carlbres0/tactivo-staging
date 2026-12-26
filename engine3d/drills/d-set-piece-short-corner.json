@@ -1,0 +1,531 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 25.4
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    9,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -14,
+  -46,
+  32,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    32.8,
+    24.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    22,
+    19.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6.8,
+    13
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    15.6,
+    10.6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    19,
+    17.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    6.2,
+    15.4
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    14.4,
+    19.6
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    9,
+    23.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   31.6,
+   23.7
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      31,
+      22.6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15.2,
+    11.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    24.6,
+    20.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.9,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.89,
+   "deadBall": true
+  },
+  {
+   "t": 2,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21.6,
+    20.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    15,
+    20.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.96,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.96,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    28.6,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.16,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.54
+  },
+  {
+   "t": 5.26,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22.4,
+    21.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.79,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14.6,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.79,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.4,
+    18.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.01,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    27.6,
+    21.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.02,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 1.82
+  },
+  {
+   "t": 7.12,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8.4,
+    19.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.12,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    14.4,
+    20.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.24,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    9,
+    24
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 8.34,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19,
+    17.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.01,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    31.6,
+    23.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.73,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    26.6,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.73,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15.4,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.73,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8,
+    16.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.73,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    14.6,
+    19.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.73,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    9.4,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.99,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7,
+    14.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.95,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.79,
+   "newBall": true
+  },
+  {
+   "t": 12.05,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23.2,
+    19.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.91,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    28,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.61,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    20.2,
+    15.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.71,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    17.4,
+    18.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.43,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21.8,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.25,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.8,
+    18.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 16.25,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14.8,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.15,
+   "type": "pass",
+   "from": "a1",
+   "to": "a4",
+   "flight": 0.77
+  },
+  {
+   "t": 17.25,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.8,
+    19.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 17.32,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    9,
+    24
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 18.08,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.6,
+    13.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A corner routine worth having, and it works by moving one defender out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two players at the corner, the rest set in the box.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "The short ball drags a defender out, and that opens the cross.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "Three versions, the return cross, the drive inside, the pull back to the edge.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Nobody in the box moves until the second pass. Eight corners a side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, defenders send two out to the short corner. Too hard, defenders ignore it completely.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.83
+}

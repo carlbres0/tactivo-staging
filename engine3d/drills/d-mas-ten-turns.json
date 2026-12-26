@@ -1,0 +1,706 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "pole",
+   "at": [
+    16,
+    5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    16,
+    10
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    16,
+    15
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    4,
+    5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    4,
+    10
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    4,
+    15
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14.6,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5.4,
+    10
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    14.6,
+    15
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.25,
+   5
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.4,
+      10.1
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      5.4,
+      10.1
+     ]
+    },
+    {
+     "t": 3.92,
+     "at": [
+      13.8,
+      10.1
+     ]
+    },
+    {
+     "t": 4.32,
+     "at": [
+      13.8,
+      10.1
+     ]
+    },
+    {
+     "t": 7.24,
+     "at": [
+      6.2,
+      10.1
+     ]
+    },
+    {
+     "t": 7.54,
+     "at": [
+      6.2,
+      10.1
+     ]
+    },
+    {
+     "t": 8.81,
+     "at": [
+      5.4,
+      11.5
+     ]
+    },
+    {
+     "t": 9.06,
+     "at": [
+      5.4,
+      11.5
+     ]
+    },
+    {
+     "t": 12.18,
+     "at": [
+      13.8,
+      11.3
+     ]
+    },
+    {
+     "t": 12.43,
+     "at": [
+      13.8,
+      11.3
+     ]
+    },
+    {
+     "t": 14.02,
+     "at": [
+      15,
+      9.1
+     ]
+    },
+    {
+     "t": 14.27,
+     "at": [
+      15,
+      9.1
+     ]
+    },
+    {
+     "t": 17.5,
+     "at": [
+      6.2,
+      9.9
+     ]
+    },
+    {
+     "t": 17.75,
+     "at": [
+      6.2,
+      9.9
+     ]
+    },
+    {
+     "t": 18.95,
+     "at": [
+      5.4,
+      11.1
+     ]
+    },
+    {
+     "t": 19.2,
+     "at": [
+      5.4,
+      11.1
+     ]
+    },
+    {
+     "t": 20.75,
+     "at": [
+      7,
+      9.3
+     ]
+    },
+    {
+     "t": 21,
+     "at": [
+      7,
+      9.3
+     ]
+    },
+    {
+     "t": 23.62,
+     "at": [
+      13.8,
+      10.1
+     ]
+    },
+    {
+     "t": 24.5,
+     "at": [
+      13.8,
+      10.1
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14.6,
+      15.1
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      14.6,
+      15.1
+     ]
+    },
+    {
+     "t": 3.92,
+     "at": [
+      6.2,
+      15.1
+     ]
+    },
+    {
+     "t": 4.32,
+     "at": [
+      6.2,
+      15.1
+     ]
+    },
+    {
+     "t": 7.24,
+     "at": [
+      13.8,
+      15.1
+     ]
+    },
+    {
+     "t": 7.54,
+     "at": [
+      13.8,
+      15.1
+     ]
+    },
+    {
+     "t": 8.81,
+     "at": [
+      14.6,
+      16.5
+     ]
+    },
+    {
+     "t": 9.06,
+     "at": [
+      14.6,
+      16.5
+     ]
+    },
+    {
+     "t": 12.18,
+     "at": [
+      6.2,
+      16.3
+     ]
+    },
+    {
+     "t": 12.43,
+     "at": [
+      6.2,
+      16.3
+     ]
+    },
+    {
+     "t": 14.02,
+     "at": [
+      5,
+      14.1
+     ]
+    },
+    {
+     "t": 14.27,
+     "at": [
+      5,
+      14.1
+     ]
+    },
+    {
+     "t": 17.5,
+     "at": [
+      13.8,
+      14.9
+     ]
+    },
+    {
+     "t": 17.75,
+     "at": [
+      13.8,
+      14.9
+     ]
+    },
+    {
+     "t": 18.95,
+     "at": [
+      14.6,
+      16.1
+     ]
+    },
+    {
+     "t": 19.2,
+     "at": [
+      14.6,
+      16.1
+     ]
+    },
+    {
+     "t": 20.75,
+     "at": [
+      13,
+      14.3
+     ]
+    },
+    {
+     "t": 21,
+     "at": [
+      13,
+      14.3
+     ]
+    },
+    {
+     "t": 23.62,
+     "at": [
+      6.2,
+      15.1
+     ]
+    },
+    {
+     "t": 24.5,
+     "at": [
+      6.2,
+      15.1
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.8,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.2,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.2,
+    5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.32,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.2,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.32,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.8,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.62,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.8,
+    5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.54,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.4,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.54,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14.6,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.84,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.6,
+    6.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.95,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.2,
+    6.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.06,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.8,
+    11.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.06,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.2,
+    16.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.19,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5,
+    4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.43,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.43,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.6,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.8,
+    4.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.27,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.2,
+    9.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.27,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.8,
+    14.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.95,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.6,
+    6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.75,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.4,
+    11
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 17.75,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14.6,
+    16
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 17.99,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13,
+    4.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.98,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.2,
+    5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 19.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    9.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 19.2,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    14.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 21,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.8,
+    10
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 21,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.2,
+    15
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 24.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Changing direction in a hurry is how you lose a defender.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "Slow down near the pole, turn, and come out quicker than you went in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Back at the other end, so find a new way to turn.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.75,
+   "text": "Last one, so turn and sprint as if somebody's chasing you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 24.5,
+   "text": "Too easy, call the turn late. Too hard, stick with one turn.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5
+}

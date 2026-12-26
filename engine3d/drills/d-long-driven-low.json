@@ -1,0 +1,196 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7.2,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.8,
+    12
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.2,
+    18
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.8,
+    18
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  10,
+  28
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6,
+    4.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6,
+    25.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6,
+   4.85
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.43,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    24.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.73,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.85
+  },
+  {
+   "t": 4.75,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.45,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.97,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.8
+  },
+  {
+   "t": 8.94,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    25
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.64,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.39,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.8
+  }
+ ],
+ "duration": 15,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Soft passes over a long way arrive late and get nicked.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Little touch first, so you've got room to swing.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Laces through the middle and drive it through both gates.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "Cushion it, set yourself and send it straight back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Too easy, use your weaker foot. Too hard, step closer and widen the gates.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 17.7
+}

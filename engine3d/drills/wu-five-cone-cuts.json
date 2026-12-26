@@ -1,0 +1,449 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    19.8,
+    9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    19.8,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14.8,
+    9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    19.8,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    24.8,
+    9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.2,
+    9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.2,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13.2,
+    9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.2,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.2,
+    9
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  26,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    19.1,
+    8.1
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    23.4,
+    5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    8.9,
+    8.1
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4.6,
+    5
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.3,
+    12.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.7,
+    12.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22.6,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.4,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.7,
+    9.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.22,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.3,
+    9.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.9,
+    9.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.1,
+    9.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.65,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23.6,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.65,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.4,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.14,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22.6,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.14,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.4,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    23.6,
+    10.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.22,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.4,
+    10.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.48,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23.4,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.48,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.6,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.25,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.8,
+    8.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.25,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.2,
+    8.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 12.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.3,
+    5.1
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 12.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.7,
+    5.1
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 14.43,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22.6,
+    3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.43,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.4,
+    3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.58,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20.8,
+    8.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 14.58,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.2,
+    8.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 16.73,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20.2,
+    12.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 16.73,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.8,
+    12.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 19.11,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19.04,
+    9.65
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 19.11,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.96,
+    9.65
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A low hip and a wide outside plant is what survives into matches.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Start at the centre. Sprint to a cone, plant the outside foot, cut back to the middle.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Forward to the top cone, side shuffle to the wide ones, backpedal to the bottom.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.25,
+   "text": "One full diamond a rep. Two rounds of quality, then race the next group.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, you call the cones in random order mid rep. Too hard, walk it, plant and push.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.29
+}

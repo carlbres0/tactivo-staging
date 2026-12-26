@@ -1,0 +1,471 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 22
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  16,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6,
+    4
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    9,
+    11
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10.88,
+   4.33
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6,
+      4.08
+     ]
+    },
+    {
+     "t": 1.8,
+     "at": [
+      6,
+      4.08
+     ]
+    },
+    {
+     "t": 2.96,
+     "at": [
+      6.6,
+      5.09
+     ]
+    },
+    {
+     "t": 3.62,
+     "at": [
+      6.6,
+      5.09
+     ]
+    },
+    {
+     "t": 4.66,
+     "at": [
+      5.8,
+      4.48
+     ]
+    },
+    {
+     "t": 7.63,
+     "at": [
+      5.8,
+      4.48
+     ]
+    },
+    {
+     "t": 10.03,
+     "at": [
+      8,
+      8.08
+     ]
+    },
+    {
+     "t": 10.28,
+     "at": [
+      8,
+      8.08
+     ]
+    },
+    {
+     "t": 12.04,
+     "at": [
+      5.4,
+      8.88
+     ]
+    },
+    {
+     "t": 12.29,
+     "at": [
+      5.4,
+      8.88
+     ]
+    },
+    {
+     "t": 14.87,
+     "at": [
+      11,
+      11.68
+     ]
+    },
+    {
+     "t": 15.12,
+     "at": [
+      11,
+      11.68
+     ]
+    },
+    {
+     "t": 17.48,
+     "at": [
+      10.6,
+      17.08
+     ]
+    },
+    {
+     "t": 17.73,
+     "at": [
+      10.6,
+      17.08
+     ]
+    },
+    {
+     "t": 19.38,
+     "at": [
+      11.6,
+      18.68
+     ]
+    },
+    {
+     "t": 21.5,
+     "at": [
+      11.6,
+      18.68
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.6,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.6,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.6,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.62,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.8,
+    4.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.92,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.02,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.6,
+    11.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.92,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.6,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.02,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.2,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.55,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.8,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.63,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.05,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.28,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.4,
+    8.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.32,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5,
+    17.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.42,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6,
+    11.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.1,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.6,
+    15.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.29,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.47,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    4.6,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.15,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.25,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    4,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.12,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.6,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.93,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    10.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.03,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    3.2,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.73,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.6,
+    18.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.97,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    5
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     9,
+     11
+    ],
+    "w": 14,
+    "h": 4,
+    "color": "technical",
+    "label": "Island"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Little ones love sending somebody the wrong way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.5,
+   "text": "Creep up close and take the ball over to one side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "Now scoot away the other way, all the way past the island.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Next one's turn, and try going the opposite way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, make the area narrower. Too hard, the defender walks with hands on head.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.35
+}

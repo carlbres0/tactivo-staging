@@ -1,0 +1,491 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 47
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    17.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  45
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14,
+    25.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6,
+    3.8
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6,
+    35.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14,
+   4.35
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      13.1,
+      3.7
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14.8,
+      3.7
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6,
+      3.94
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      6,
+      3.94
+     ]
+    },
+    {
+     "t": 1.58,
+     "at": [
+      6,
+      4.54
+     ]
+    },
+    {
+     "t": 6.14,
+     "at": [
+      6,
+      4.54
+     ]
+    },
+    {
+     "t": 7.3,
+     "at": [
+      5.4,
+      3.54
+     ]
+    },
+    {
+     "t": 11.04,
+     "at": [
+      5.4,
+      3.54
+     ]
+    },
+    {
+     "t": 12.16,
+     "at": [
+      6.5,
+      3.44
+     ]
+    },
+    {
+     "t": 16.52,
+     "at": [
+      6.5,
+      3.44
+     ]
+    },
+    {
+     "t": 22.69,
+     "at": [
+      4.4,
+      16.14
+     ]
+    },
+    {
+     "t": 23.5,
+     "at": [
+      4.4,
+      16.14
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.1,
+      3.7
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.8,
+      3.7
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    4.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.6,
+    34.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.8,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.72,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.42,
+   "flightStyle": "clipped",
+   "loft": 2.47
+  },
+  {
+   "t": 3.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.4,
+    3.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.3,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.2,
+    31
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.76,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 2.22,
+   "newBall": true,
+   "flightStyle": "clipped",
+   "loft": 4
+  },
+  {
+   "t": 6.14,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.4,
+    3.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.14,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.2,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.16,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.13,
+   "newBall": true,
+   "flightStyle": "clipped",
+   "loft": 1.57
+  },
+  {
+   "t": 8.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.5,
+    3.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.46,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.6,
+    27
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.91,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 1.97,
+   "newBall": true,
+   "flightStyle": "clipped",
+   "loft": 4
+  },
+  {
+   "t": 11.04,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.5,
+    3.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.04,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.4,
+    21.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.84,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.53,
+   "newBall": true,
+   "flightStyle": "clipped",
+   "loft": 2.87
+  },
+  {
+   "t": 13.53,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.6,
+    31.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.99,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 2.36,
+   "newBall": true,
+   "flightStyle": "clipped",
+   "loft": 4
+  },
+  {
+   "t": 16.52,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.4,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.52,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.52,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.6,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.22,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    7.4,
+    19
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 23.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     10,
+     21
+    ],
+    "w": 16,
+    "h": 5,
+    "color": "technical",
+    "label": "1"
+   },
+   {
+    "at": [
+     10,
+     31
+    ],
+    "w": 16,
+    "h": 5,
+    "color": "tactical",
+    "label": "2"
+   },
+   {
+    "at": [
+     10,
+     41
+    ],
+    "w": 16,
+    "h": 5,
+    "color": "physical",
+    "label": "3"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Scoring turns a boring technique drill into one they ask for. Always keep score at range.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Three target zones at increasing range. Every player takes three balls at each.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "Three points for landing in the zone, one for close.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Instep for range, laces for a driven ball. Keep individual scores and run the ladder twice.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23.5,
+   "text": "Too easy, strike a moving ball rolled across the body. Too hard, use only the nearest two zones.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.26
+}

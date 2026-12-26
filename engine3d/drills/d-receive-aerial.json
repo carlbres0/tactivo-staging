@@ -1,0 +1,416 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    3.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    3.2
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    5,
+    12.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11,
+   3.55
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      3.27
+     ]
+    },
+    {
+     "t": 1.6,
+     "at": [
+      5,
+      3.27
+     ]
+    },
+    {
+     "t": 2.74,
+     "at": [
+      4.7,
+      4.37
+     ]
+    },
+    {
+     "t": 3.2,
+     "at": [
+      4.7,
+      4.37
+     ]
+    },
+    {
+     "t": 4.34,
+     "at": [
+      5,
+      3.27
+     ]
+    },
+    {
+     "t": 12.58,
+     "at": [
+      5,
+      3.27
+     ]
+    },
+    {
+     "t": 13.68,
+     "at": [
+      5,
+      4.47
+     ]
+    },
+    {
+     "t": 14.76,
+     "at": [
+      5,
+      4.47
+     ]
+    },
+    {
+     "t": 15.77,
+     "at": [
+      5.2,
+      5.47
+     ]
+    },
+    {
+     "t": 21,
+     "at": [
+      5.2,
+      5.47
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11.8,
+      2.9
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.2,
+      12.5
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.8,
+    9.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.55,
+   "style": "throw"
+  },
+  {
+   "t": 1.6,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.7,
+    4.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.3,
+    10.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.2,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    3.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.72,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5,
+    12.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.35,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.66
+  },
+  {
+   "t": 5.31,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.1,
+    11.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.63,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.67,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 6.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.2,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.11,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    10.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.9,
+   "type": "pass",
+   "from": "a4",
+   "to": "a3",
+   "flight": 0.8
+  },
+  {
+   "t": 8.97,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.33,
+    3.08
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.87,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.5,
+    12.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.32,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.82,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 11.07,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.8,
+    12.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.58,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.33,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.8,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.74,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.92
+  },
+  {
+   "t": 14.76,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.28,
+   "type": "pass",
+   "from": "a4",
+   "to": "a3",
+   "flight": 0.58,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 15.96,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.46,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.7
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Get the body behind the flight early. Most bad touches are footwork problems, not foot problems.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The server throws to thigh height, then chest, then over the shoulder.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "The receiver cushions it dead in one touch and returns it along the floor.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "The receiving surface withdraws on contact. Meet it firmly and it bounces away.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, take it out of the air away from a passive defender. Too hard, underarm only.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.69
+}

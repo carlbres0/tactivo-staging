@@ -1,0 +1,265 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "hoop",
+   "at": [
+    10.8,
+    10
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    5.2,
+    10
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    4.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11.3,
+    11.7
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    4.7,
+    11.7
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8.15,
+   4.92
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.8,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.67,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.61
+  },
+  {
+   "t": 2.75,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.6,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.61
+  },
+  {
+   "t": 4.45,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.3,
+    11.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.53,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.61
+  },
+  {
+   "t": 6.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.8,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.45,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.61
+  },
+  {
+   "t": 8.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.7,
+    11.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.38,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.61
+  },
+  {
+   "t": 10.46,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.31,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.61
+  },
+  {
+   "t": 12.16,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.3,
+    11.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.24,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.61
+  },
+  {
+   "t": 14.31,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10.8,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.16,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.61
+  },
+  {
+   "t": 16.01,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.7,
+    11.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.09,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.61
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Balls stop dead when your foot is as soft as a pillow.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Hop into your hoop and catch it nice and gently.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Lovely catch. Now the next friend gets a turn.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "Round we go again. How many can you all catch?",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, use your other foot. Too hard, roll it in by hand.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.97
+}

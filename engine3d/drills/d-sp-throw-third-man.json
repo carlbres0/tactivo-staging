@@ -1,0 +1,366 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 29
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  20,
+  27
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    20.2,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11.6,
+    10.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    15.5,
+    16
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6,
+    6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    10.8,
+    12.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    14.6,
+    18.4
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    5,
+    10
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   19.87,
+   7.13
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.6,
+    10.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14.4,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.68,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.52,
+   "style": "throw"
+  },
+  {
+   "t": 2.78,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.6,
+    17.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.78,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    5,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.28,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.7,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.2,
+    6.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.82,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.44
+  },
+  {
+   "t": 6.92,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.43,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.67,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.4,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.87,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    17.4,
+    21
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.58,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 1.44,
+   "stride": 10.19
+  },
+  {
+   "t": 8.68,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14.8,
+    21.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.19,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    14.4,
+    25
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.29,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    5.4,
+    18.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.29,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.4,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.45,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.6,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.45,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.07,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.6,
+    23
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.42,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 1.18
+  },
+  {
+   "t": 12.97,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.4,
+    21.4
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 15.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Most throw-ins are given straight back to the other team.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One player comes short and drags a marker out of the way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "It's thrown to feet and set straight back to the thrower.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "The third player has already spun, so play it early down the line.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.5,
+   "text": "Too easy, let markers follow anyone. Too hard, take one marker away.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.67
+}

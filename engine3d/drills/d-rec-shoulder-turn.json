@@ -1,0 +1,339 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15,
+    23.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    17.6,
+    23.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.4,
+    23.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    23.6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    4.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11,
+    13
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.5,
+    11
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    9.8,
+    14.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11,
+   4.85
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.5,
+    12.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.56,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.81
+  },
+  {
+   "t": 3.54,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.5,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.24,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    13.2,
+    14.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.33,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.8,
+    15.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.46,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    16.4,
+    24.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.08,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.6,
+    22.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.75,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.4,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.06,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 2.08
+  },
+  {
+   "t": 9.18,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.6,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.45,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.85
+  },
+  {
+   "t": 12.54,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.2,
+    14.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.17,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    8.8,
+    14.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.22,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.26,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.2,
+    15.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.34,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    5.6,
+    24.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.01,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.4,
+    22.6
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Knowing what's behind you turns a scary pass into a free run.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Peek over both shoulders before it gets to you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Marker leans one way, so open up the other way and drive.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "They've swapped sides now, so your turn flips too.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, let the marker poke at it. Too hard, marker shows an arm.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.09
+}

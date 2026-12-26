@@ -1,0 +1,322 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 15,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7.5,
+    8
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    7.5,
+    16
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  13,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7.5,
+    9.2
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    7.5,
+    4.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.5,
+   5.15
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      8.4,
+      4.4
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      8.8,
+      3.6
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7.9,
+      3.4
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7,
+      3.4
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.3,
+      3.8
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.5,
+    8.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.66,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.4
+  },
+  {
+   "t": 2.93,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.2,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.25,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.3,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.55,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.5,
+    16
+   ],
+   "corner": "right"
+  },
+  {
+   "t": 6.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.6,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.86,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.4,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.3,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.92,
+   "newBall": true
+  },
+  {
+   "t": 9.15,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9,
+    8.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.09,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.4,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.42,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.9,
+    14.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 13.13,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.4,
+    14
+   ],
+   "flight": 0.47,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 14.19,
+   "type": "collect",
+   "player": "n1"
+  },
+  {
+   "t": 15.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.4,
+    9.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.79,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    9.6,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.52,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    8.6,
+    5.8
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The swivel is decided by the first touch. Straight back to you is the one mistake.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "They start at the penalty spot, back to goal. You serve from the arc.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.75,
+   "text": "Receive, swivel either way, finish. Three touches at most.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "You call keeper on some serves and sprint to the line to save.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Ten serves, count the goals, swap the swivel side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, awkward heights and two touch finishes. Too hard, roll to the strong side, no keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.43
+}

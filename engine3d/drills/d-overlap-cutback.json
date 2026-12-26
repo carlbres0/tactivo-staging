@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 31,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    18,
+    30
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  29,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.5,
+    13.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    4.5,
+    4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    18,
+    16.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    26.5,
+    11.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    7.5,
+    17
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    19.8,
+    20
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    18,
+    29.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   16.72,
+   6.2
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3.6,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.29
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.6,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.66,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.36,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    11,
+    16.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.46,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.2,
+    19.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.46,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    19.4,
+    21.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.38,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    3.4,
+    20.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.72,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15.2,
+    25.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.72,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    24.2,
+    17.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.01,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.85,
+   "stride": 7.04
+  },
+  {
+   "t": 6.11,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17.4,
+    24.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.03,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.5,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.04,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    6.2,
+    27
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.13,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.4,
+    23
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.59,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    21.8,
+    20.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.72,
+   "type": "pass",
+   "from": "a3",
+   "to": "a5",
+   "flight": 1.69
+  },
+  {
+   "t": 10.81,
+   "type": "shoot",
+   "player": "a5",
+   "at": [
+    18,
+    30
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 13.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Getting to the byline is worth more than any cross from deep.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.75,
+   "text": "The winger comes inside and takes a defender along with them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "That opens the outside, and the overlap goes flat out to reach the byline.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "The striker clears the near post and the late runner meets the cut-back first time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Too easy, let the winger choose to shoot. Too hard, take the centre-back out.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.48
+}

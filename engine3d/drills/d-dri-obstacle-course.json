@@ -1,0 +1,639 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "ladder",
+   "at": [
+    15.2,
+    5.2
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hurdle",
+   "at": [
+    15.2,
+    8.4
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hurdle",
+   "at": [
+    15.2,
+    9.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    15.2,
+    12
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    15.2,
+    13.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    15.2,
+    15.2
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    15.2,
+    20
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "ladder",
+   "at": [
+    6.8,
+    5.2
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hurdle",
+   "at": [
+    6.8,
+    8.4
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hurdle",
+   "at": [
+    6.8,
+    9.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    6.8,
+    12
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    6.8,
+    13.6
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    6.8,
+    15.2
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    6.8,
+    20
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    15.2,
+    26
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    6.8,
+    26
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15.2,
+    2.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    19.1,
+    17.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    17.4,
+    1.2
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    5.7,
+    12
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    2.9,
+    17.2
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    4.4,
+    1
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   5.98,
+   12.21
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15.1,
+      11.1
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      16,
+      11.2
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.8,
+      11.1
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.2,
+    7.6
+   ],
+   "dur": 3.36,
+   "skill": "skip"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    7.9,
+    13.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    16.6,
+    1.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18.4,
+    16.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.62,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    5.7,
+    15.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.04,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    6.8,
+    2.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.34,
+   "type": "pass",
+   "from": "d1",
+   "to": "d2",
+   "flight": 0.4
+  },
+  {
+   "t": 4.41,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.2,
+    10.4
+   ],
+   "dur": 2.75,
+   "skill": "hop"
+  },
+  {
+   "t": 5.53,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.6,
+    17.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.06,
+   "type": "pass",
+   "from": "d2",
+   "to": "d1",
+   "flight": 0.4,
+   "stride": 6.63
+  },
+  {
+   "t": 6.61,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    6.8,
+    7.6
+   ],
+   "dur": 3.36,
+   "skill": "skip"
+  },
+  {
+   "t": 6.63,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    5.3,
+    20.7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.91,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    2.6,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.21,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    6.8,
+    26
+   ]
+  },
+  {
+   "t": 9.59,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.3,
+    12
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 9.68,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19.1,
+    17.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.68,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.2,
+    2.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.96,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.4,
+    24.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.22,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    6.8,
+    9
+   ],
+   "dur": 1.1,
+   "skill": "hop"
+  },
+  {
+   "t": 10.7,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.1,
+    13.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.98,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    3,
+    3.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.82,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.3,
+    15.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.55,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    3,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.24,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.2,
+    7.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.24,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    6.8,
+    10.4
+   ],
+   "dur": 1.1,
+   "skill": "hop"
+  },
+  {
+   "t": 13.54,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.4
+  },
+  {
+   "t": 14.72,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.4,
+    17.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 15.26,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.4,
+   "stride": 15.83
+  },
+  {
+   "t": 15.83,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.2,
+    10.2
+   ],
+   "dur": 2.2,
+   "skill": "hop"
+  },
+  {
+   "t": 15.83,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.8,
+    20
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.49,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.8,
+    21.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.48,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19.4,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.78,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    15.2,
+    26
+   ]
+  },
+  {
+   "t": 19.1,
+   "type": "dribble",
+   "player": "d3",
+   "to": [
+    5.7,
+    12.4
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 19.53,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.6,
+    23.9
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Obstacle races are the sneakiest fitness work you'll ever set.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Light feet through the ladder, over the hurdles and round the poles.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Take the pass, curl round the mannequin and pop it in the goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "The other team's right behind, so hurry back for your mates.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, weaker foot only. Too hard, take the hurdles away.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.7
+}

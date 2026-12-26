@@ -1,0 +1,727 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    17,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    17
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    17,
+    17
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11.5,
+    10.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    15,
+    8.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    14.6,
+    14.8
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    12,
+    5.2
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    5.2,
+    12
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    12,
+    18.8
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    18.8,
+    12
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11.81,
+   10.96
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15,
+      8.92
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      15,
+      8.92
+     ]
+    },
+    {
+     "t": 2.19,
+     "at": [
+      13.5,
+      8.72
+     ]
+    },
+    {
+     "t": 3.42,
+     "at": [
+      13.5,
+      8.72
+     ]
+    },
+    {
+     "t": 4.94,
+     "at": [
+      15,
+      9.52
+     ]
+    },
+    {
+     "t": 5.61,
+     "at": [
+      15,
+      9.52
+     ]
+    },
+    {
+     "t": 6.71,
+     "at": [
+      14,
+      9.12
+     ]
+    },
+    {
+     "t": 9.55,
+     "at": [
+      14,
+      9.12
+     ]
+    },
+    {
+     "t": 11.22,
+     "at": [
+      11.6,
+      7.72
+     ]
+    },
+    {
+     "t": 11.47,
+     "at": [
+      11.6,
+      7.72
+     ]
+    },
+    {
+     "t": 13.53,
+     "at": [
+      11,
+      3.52
+     ]
+    },
+    {
+     "t": 14.5,
+     "at": [
+      11,
+      3.52
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9,
+      10.12
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      9,
+      10.12
+     ]
+    },
+    {
+     "t": 3.46,
+     "at": [
+      8.8,
+      14.92
+     ]
+    },
+    {
+     "t": 3.71,
+     "at": [
+      8.8,
+      14.92
+     ]
+    },
+    {
+     "t": 5.31,
+     "at": [
+      9,
+      13.12
+     ]
+    },
+    {
+     "t": 5.61,
+     "at": [
+      9,
+      13.12
+     ]
+    },
+    {
+     "t": 7.49,
+     "at": [
+      10,
+      11.12
+     ]
+    },
+    {
+     "t": 8.75,
+     "at": [
+      10,
+      11.12
+     ]
+    },
+    {
+     "t": 9.83,
+     "at": [
+      9,
+      11.72
+     ]
+    },
+    {
+     "t": 14.5,
+     "at": [
+      9,
+      11.72
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14.6,
+      14.92
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      14.6,
+      14.92
+     ]
+    },
+    {
+     "t": 1.55,
+     "at": [
+      15,
+      15.32
+     ]
+    },
+    {
+     "t": 3.42,
+     "at": [
+      15,
+      15.32
+     ]
+    },
+    {
+     "t": 4.39,
+     "at": [
+      15.4,
+      14.52
+     ]
+    },
+    {
+     "t": 5.61,
+     "at": [
+      15.4,
+      14.52
+     ]
+    },
+    {
+     "t": 6.8,
+     "at": [
+      15.6,
+      13.32
+     ]
+    },
+    {
+     "t": 8.75,
+     "at": [
+      15.6,
+      13.32
+     ]
+    },
+    {
+     "t": 10.31,
+     "at": [
+      14,
+      11.72
+     ]
+    },
+    {
+     "t": 14.5,
+     "at": [
+      14,
+      11.72
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.5,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.8,
+    14.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    15.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    9,
+    18.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.5,
+    5.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5.2,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.24,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.42,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.42,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15.4,
+    14.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.71,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.4,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.71,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.81,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    7.6,
+    18.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.81,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    18.8,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.61,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.61,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15.6,
+    13.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.61,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.91,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.4,
+    15.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.01,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15,
+    5.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.61,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    10.4,
+    19
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.97,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.2,
+    20.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.75,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.75,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.05,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16,
+    19.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.15,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    12.6,
+    18.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.15,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5.2,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.55,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.6,
+    7.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.73,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.6,
+    15.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.75,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    5.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.47,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    3.4
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 14.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     12,
+     12
+    ],
+    "w": 10,
+    "h": 10,
+    "color": "technical",
+    "label": "The box"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Spotting the unguarded side is half the battle for any dribbler.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Go towards one guard, and watch what the others do.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "That side is empty, so burst through it before anyone gets back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Straight back in, then go hunting for the next gap.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Too easy, ban using a side twice. Too hard, take one defender away.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.35
+}

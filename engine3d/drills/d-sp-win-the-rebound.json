@@ -1,0 +1,322 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    15,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -12.5,
+  -63,
+  42.5,
+  28
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13.4,
+    15.4
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    20,
+    8.5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    17.8,
+    8.3
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11,
+    8.3
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    8.8,
+    8.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    29,
+    10
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    15,
+    26.8
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   15,
+   18.55
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    29,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.64,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    15,
+    28
+   ],
+   "deadBall": true,
+   "corner": "left",
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     22,
+     21
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 2.74,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21.5,
+    18.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.74,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    19
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.74,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    29,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.94,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    18.5,
+    17
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.94,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    8,
+    18
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.26,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 6.31,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.36,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.16,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    19,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.57,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    29,
+    16.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.42,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    29.5,
+    18
+   ],
+   "flight": 0.8,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 9.52,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    19,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.69,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.27,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    23,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.39,
+   "type": "collect",
+   "player": "a3"
+  }
+ ],
+ "duration": 13.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Winning the race starts with where you put your shoulder.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Stand right next to them on the arc and watch the taker.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "Get across them as it's kicked, and beat them to the loose one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "No fancy stuff now, just send it out wide to safety.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Too easy, give the attacker the inside. Too hard, start a step ahead.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.21
+}

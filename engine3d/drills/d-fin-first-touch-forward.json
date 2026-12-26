@@ -1,0 +1,293 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "mannequin",
+   "at": [
+    14,
+    16
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    14,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  26,
+  24
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    23.5,
+    6
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14,
+    10
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4.5,
+    13
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    23.5,
+    13
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    10,
+    6
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    23.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   4.83,
+   12.89
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      23.5,
+      13.15
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.83,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.2,
+    12.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.77,
+   "stride": 2.14
+  },
+  {
+   "t": 2.14,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.2,
+    16.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.69,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.99,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    24
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 5.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.5,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.74,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.84,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 2.27,
+   "stride": 8.29,
+   "newBall": true
+  },
+  {
+   "t": 6.98,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15.8,
+    12.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.29,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    16.8,
+    16.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.5,
+    6.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.14,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    14,
+    24
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 12.31,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    8
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 15.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Shooting gets easier when your first touch does the hard work.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Come to meet it, then knock it forward, past the mannequin.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Don't let it settle, your very next touch is the shot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Other side now, and see if you can beat that time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.5,
+   "text": "Too easy, the passer calls the side late. Too hard, allow an extra touch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.9
+}

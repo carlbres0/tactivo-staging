@@ -1,0 +1,290 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    13.6,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13.6,
+    13.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    13.6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    6.8,
+    10.8
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12.5,
+    3.3
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.54,
+   10.57
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.9,
+    3.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    5,
+    9.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.2,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.5,
+    5.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.5,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    6.6,
+    7.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.4,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.5,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.7,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    8.2,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.7,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.1,
+    3.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.99,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    7.6,
+    8.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.45,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.6,
+    5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.45,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    6.6,
+    5.3
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 10.3,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7,
+    7.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.66,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 13.46,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.8,
+    9.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.46,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.1,
+    3.7
+   ],
+   "gait": "run",
+   "skill": "dragback"
+  },
+  {
+   "t": 17.11,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 0.78
+  },
+  {
+   "t": 18.06,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.5,
+    3.3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.76,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    5.2,
+    10.6
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "They're learning to read a body, not chase a ball. Praise the wait.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "You dribble casually in the box. They watch from a cone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.25,
+   "text": "The moment your touch is heavy or your head drops, go. Sprint and win it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13,
+   "text": "Pressing on a good touch loses the point. The trigger is everything.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.75,
+   "text": "Six presses, then your bad touches get better disguised.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, you escape the first press and they re press in three seconds. Too hard, shout oops.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.28
+}

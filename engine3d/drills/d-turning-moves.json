@@ -1,0 +1,553 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    13.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    13.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13.7,
+    13.7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  14,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11.6,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4.4,
+    9
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    12.4,
+    5
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    3.6,
+    11
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11.53,
+   7.34
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.4,
+      9.07
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      4.4,
+      9.07
+     ]
+    },
+    {
+     "t": 3.15,
+     "at": [
+      5.2,
+      5.07
+     ]
+    },
+    {
+     "t": 3.55,
+     "at": [
+      5.2,
+      5.07
+     ]
+    },
+    {
+     "t": 6.84,
+     "at": [
+      7,
+      9.87
+     ]
+    },
+    {
+     "t": 7.13,
+     "at": [
+      7,
+      9.87
+     ]
+    },
+    {
+     "t": 8.76,
+     "at": [
+      4.8,
+      10.87
+     ]
+    },
+    {
+     "t": 9.22,
+     "at": [
+      4.8,
+      10.87
+     ]
+    },
+    {
+     "t": 10.42,
+     "at": [
+      3.6,
+      11.67
+     ]
+    },
+    {
+     "t": 10.67,
+     "at": [
+      3.6,
+      11.67
+     ]
+    },
+    {
+     "t": 13.08,
+     "at": [
+      4,
+      6.07
+     ]
+    },
+    {
+     "t": 13.33,
+     "at": [
+      4,
+      6.07
+     ]
+    },
+    {
+     "t": 14.9,
+     "at": [
+      5.8,
+      4.67
+     ]
+    },
+    {
+     "t": 15.15,
+     "at": [
+      5.8,
+      4.67
+     ]
+    },
+    {
+     "t": 17.15,
+     "at": [
+      9,
+      5.47
+     ]
+    },
+    {
+     "t": 18,
+     "at": [
+      9,
+      5.47
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11.8,
+    9.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.2,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.2,
+    6.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.8,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.55,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11.6,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.55,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    9.8
+   ],
+   "dur": 3.29,
+   "skill": "dragback",
+   "gait": "run"
+  },
+  {
+   "t": 3.55,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.4,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.85,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.6,
+    6.4
+   ],
+   "gait": "run",
+   "skill": "dragback"
+  },
+  {
+   "t": 4.95,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10.6,
+    9.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.95,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    5.2,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.13,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.4,
+    6.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.8,
+    10.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.13,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    6.6,
+    9.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.43,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.2,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.22,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11.1,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.22,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.6,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.22,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.9,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.52,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.4,
+    4.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.61,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.67,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4,
+    6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.9,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10.1,
+    7.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.9,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    5.9,
+    8.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.85,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.4,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.14,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 0.4
+  },
+  {
+   "t": 13.33,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.8,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.99,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.8,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.41,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    7.8,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.63,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    7,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.15,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    5.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A turn is worthless without the acceleration after it. Coach the three touches, not the trick.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One turn per round. Cruyff, drag back, inside hook, outside hook.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Dribble, turn on your call, then accelerate away for three touches.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Add a shadow defender who follows without tackling.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "Last round, they pick the turn based on which side the defender shows.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, the defender goes live for the last two minutes. Too hard, turn on a cone instead.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 0.98
+}

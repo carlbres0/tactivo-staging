@@ -1,0 +1,373 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15,
+    6.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11,
+    6.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9,
+    6.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    6.6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    6.6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13,
+    4.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7,
+    6.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    7,
+    4.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13.02,
+   6.95
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7,
+      6.7
+     ]
+    },
+    {
+     "t": 7.3,
+     "at": [
+      7,
+      6.7
+     ]
+    },
+    {
+     "t": 9.84,
+     "at": [
+      6.4,
+      13.1
+     ]
+    },
+    {
+     "t": 10.09,
+     "at": [
+      6.4,
+      13.1
+     ]
+    },
+    {
+     "t": 13.04,
+     "at": [
+      7.4,
+      21.7
+     ]
+    },
+    {
+     "t": 13.53,
+     "at": [
+      7.4,
+      21.7
+     ]
+    },
+    {
+     "t": 15.46,
+     "at": [
+      4.4,
+      22.5
+     ]
+    },
+    {
+     "t": 18.5,
+     "at": [
+      4.4,
+      22.5
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.4,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.4,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.12,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.6,
+    21.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.22,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.4,
+    13
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.6,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16,
+    22.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.7,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.2,
+    17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.7,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6.4,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.99,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.6,
+    15.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.09,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    21.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.09,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.8,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.42,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.53,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.4,
+    22.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.84,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.4,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.94,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.03,
+    6.36
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.94,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    19
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 18.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     10,
+     22
+    ],
+    "w": 16,
+    "h": 4,
+    "color": "technical",
+    "label": "Safe"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A chaser behind you makes every slow touch expensive.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Off you go, so knock it ahead and chase after your own ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Don't look back, just keep your stride long into the safe zone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Next pair's off, while you two jog back and swap jobs.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.5,
+   "text": "Too easy, let the hound tackle. Too hard, give the hare more of a start.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.91
+}

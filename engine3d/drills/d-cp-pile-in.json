@@ -1,0 +1,516 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 24
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  20,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    17,
+    11
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    14,
+    16
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    8.5,
+    14
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    17,
+    18.6
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.2,
+    4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11.25,
+   5.25
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    13.4,
+    16.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.85
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.1,
+    12.45
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    16.6,
+    16.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.4,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.37,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    11,
+    11.55
+   ],
+   "flight": 0.6,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 3.64,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.64,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15.4,
+    18.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.14,
+   "type": "collect",
+   "player": "d1"
+  },
+  {
+   "t": 4.24,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.6,
+    9
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.24,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    12.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.24,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    13.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.24,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11,
+    17.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.44,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    10.2,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.99,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.8,
+    14.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.08,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    17.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.2,
+    12.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.31,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.6,
+    14.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.41,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.41,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10.12,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.9,
+   "type": "tackle",
+   "player": "a4",
+   "from": "d1"
+  },
+  {
+   "t": 9.21,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.6,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.21,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.4,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.21,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.6,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.59,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14.6,
+    16.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.84,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.84,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.4,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.87,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    8.8,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.89,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.54,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13.4,
+    14.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.56,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.4,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.22,
+   "type": "pass",
+   "from": "a4",
+   "to": "a3",
+   "flight": 0.4
+  },
+  {
+   "t": 13.31,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.2,
+    13.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.41,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.4,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.07,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10.4,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.94,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.76
+  },
+  {
+   "t": 15.03,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13.4,
+    10.6
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     11,
+     20.75
+    ],
+    "w": 18,
+    "h": 2.5,
+    "color": "technical",
+    "label": "Cave"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Treasure never stays lost for long when the whole crew wants it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Oh no, a thief's got it, so every pirate pile in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Get your foot in and nick it back before five.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "You've saved the treasure, so share it out with your crew.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, only count to four. Too hard, make the thieves walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.28
+}

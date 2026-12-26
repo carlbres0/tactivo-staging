@@ -1,0 +1,364 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    30,
+    15.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    30,
+    19.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    15.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    19.5
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    16,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  30,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    20,
+    6.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    12,
+    6.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    21.4,
+    18.5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    10.6,
+    18.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    16,
+    22.6
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   19.92,
+   6.84
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      12.2,
+      9
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    19.2,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    17,
+    22.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.64,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    16,
+    24
+   ],
+   "corner": "left",
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     27,
+     17.5
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 5.35,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.4,
+   "type": "collect",
+   "player": "d1"
+  },
+  {
+   "t": 5.5,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.65,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.51,
+    8.61
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.59,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    29,
+    10
+   ],
+   "flight": 0.79,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 9.68,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.54,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    12.6,
+    10.6
+   ],
+   "gait": "jog",
+   "newBall": true
+  },
+  {
+   "t": 10.64,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    15,
+    22.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.64,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10.7,
+    18.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.64,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21,
+    18.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.28,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    16,
+    24
+   ],
+   "corner": "right",
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     5,
+     17.5
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 14.02,
+   "type": "collect",
+   "player": "d2"
+  },
+  {
+   "t": 14.11,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.24,
+   "type": "shoot",
+   "player": "d2",
+   "at": [
+    3,
+    10
+   ],
+   "flight": 0.79,
+   "flightStyle": "ground"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Where the ball goes after your save matters as much as stopping it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.25,
+   "text": "Push it out wide, away from anyone waiting in the middle.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "Your defender gets there first and sends it clear.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "Other side now, so steer this one out too.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, send a rebounder in. Too hard, shoot more gently.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.39
+}

@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 34
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    17,
+    34
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  32,
+  34
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    27,
+    13
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    12,
+    13
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15,
+    8.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    29.5,
+    7
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    20,
+    24
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    12,
+    25
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    17,
+    33.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   26.65,
+   13
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    20,
+    24.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    12,
+    25.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    18,
+    13
+   ],
+   "flight": 0.9,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 1.47,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    29.5,
+    18
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.47,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    18
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.6,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18,
+    12.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.15,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 4.82,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7,
+    23
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.09,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    28,
+    23
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.33,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    17,
+    20
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.43,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.43,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.43,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    13,
+    29
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.43,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    18.2,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.2,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.4,
+    28
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    24,
+    27.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.35,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.02
+  },
+  {
+   "t": 10.45,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    20.6,
+    25.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.45,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    15,
+    30
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.77,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    17,
+    34
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 14,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Stealing it on the move puts two opponents behind you at once.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Sneak in front of the pass and keep your feet going.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Carry it forward fast while your mates spread out wide.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "Here comes a defender, so slip your mate through to score.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Too easy, add a third defender. Too hard, make them pass slowly.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.14
+}

@@ -1,0 +1,277 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 15
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15,
+    5.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    5.4
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    10,
+    15
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  18,
+  15
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    10,
+    13.6
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14.2,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.43,
+    6.78
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.03,
+   6.31
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 2.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.8,
+    7.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.09,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.2,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.87,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.8,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.12,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 1.09,
+   "style": "roll"
+  },
+  {
+   "t": 6.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.4,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.9,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.2,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.86,
+   "type": "pass",
+   "from": "a2",
+   "to": "gk",
+   "flight": 1.09,
+   "style": "roll"
+  },
+  {
+   "t": 10.03,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.2,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.81,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.2,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.59,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.2,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.71,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.09,
+   "style": "roll"
+  },
+  {
+   "t": 15.81,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.6,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.49,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.8,
+    7.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.65,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.8,
+    6
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your hands need a different shape for every height of ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "High one first, thumbs behind it and pull it in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Now the other side rolls it, so get down with little fingers together.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.25,
+   "text": "Up tall and roll it back, because the next one's high again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, servers mix it up. Too hard, shout the height first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 6.93
+}

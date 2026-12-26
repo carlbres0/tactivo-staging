@@ -1,0 +1,341 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 30,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    13,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -10,
+  -47,
+  36,
+  26
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    25.5,
+    13
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    24,
+    22
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    18,
+    21
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    11,
+    18
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    7,
+    21
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    5.5,
+    12
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    22.4,
+    5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    14.5,
+    6.8
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    9,
+    9
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    15,
+    24.6
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   20,
+   8.2
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20,
+    17.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18.3,
+    17.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    16.6,
+    16.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14.9,
+    16.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.8,
+    24.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21.4,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.84,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    9,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.84,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.68,
+   "type": "pass",
+   "from": "d1",
+   "to": "d2",
+   "flight": 0.68,
+   "deadBall": true
+  },
+  {
+   "t": 5.53,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    8.5,
+    18
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.98,
+   "type": "shoot",
+   "player": "d2",
+   "at": [
+    13,
+    26
+   ],
+   "corner": "right",
+   "outcome": "save"
+  },
+  {
+   "t": 7.08,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    5.5,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.12,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    12,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.12,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.72,
+   "type": "pass",
+   "from": "gk",
+   "to": "a5",
+   "flight": 1.14,
+   "style": "roll"
+  },
+  {
+   "t": 11.82,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    10,
+    15
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 16,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Keepers who shout early get the wall they actually want.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Whistle goes, so you four sprint and squeeze in shoulder to shoulder.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Keeper, take the other side and stay on your toes.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "They tap it round the end, and you're already there waiting.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Too easy, give only three seconds. Too hard, start them closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.75
+}

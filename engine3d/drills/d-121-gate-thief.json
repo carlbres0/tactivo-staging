@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    14,
+    5.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    5.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    4.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    6.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10,
+    9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13,
+    11.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13,
+    13.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    12.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.4,
+    12.8
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  16,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    6.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    13,
+    6.7
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9,
+   6.75
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    12,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.37,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11.6,
+    12.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.9,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.2,
+    9.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.07,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13,
+    7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.84,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13,
+    3.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.15,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.6,
+    11.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.44,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10,
+    3.7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.73,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.2,
+    5.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.62,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.4,
+    5.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.39,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.8,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.75,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.6,
+    10.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.55,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7.6,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.28,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.2,
+    12.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.12,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.6,
+    12.6
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your walking pace is the difficulty dial. Turn it, don't announce it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Five gates scattered in the box. You guard whichever one you're nearest.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "They dribble through any unguarded gate, a point each.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "You walk gate to gate, and the thief reads which one is safe next.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Ninety seconds, count the haul, go again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, you jog and a stolen gate closes for ten seconds. Too hard, guard one gate only.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.41
+}

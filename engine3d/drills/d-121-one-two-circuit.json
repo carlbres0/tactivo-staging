@@ -1,0 +1,305 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    13.8,
+    4.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.2,
+    4.2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.2,
+    13.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    13.8,
+    13.8
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  16,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13.6,
+    2.7
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    9.4,
+    9.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13.25,
+   2.7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.4,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.8,
+    2.7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.98,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 0.73
+  },
+  {
+   "t": 5.31,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    2.7,
+    7
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.71,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 1,
+   "firstTime": true,
+   "stride": 6.88
+  },
+  {
+   "t": 6.87,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.4,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.88,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    2.7,
+    14.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.51,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 0.73
+  },
+  {
+   "t": 9.84,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7,
+    15.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.24,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 1,
+   "firstTime": true,
+   "stride": 11.41
+  },
+  {
+   "t": 11.4,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.6,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.41,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.2,
+    15.3
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.04,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 0.73
+  },
+  {
+   "t": 14.37,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.3,
+    11
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 14.77,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 1,
+   "firstTime": true,
+   "stride": 15.94
+  },
+  {
+   "t": 15.93,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.6,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.94,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.3,
+    5.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.86,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.8,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.13,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.3,
+    7.4
+   ],
+   "gait": "run",
+   "skill": "dragback"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Give the return where they will be, not where they are.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Four cones make a circuit, and you stand in the middle as the wall.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Dribble cone to cone, but round each corner with a one two off you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "The return arrives into the path, never to the feet that passed.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "A clean lap scores. Then reverse the direction.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, two laps against the clock, returns first time. Too hard, you catch and roll each return.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.58
+}

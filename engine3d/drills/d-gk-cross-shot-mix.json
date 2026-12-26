@@ -1,0 +1,297 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 29,
+  "length": 19
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    17,
+    19
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  27,
+  19
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    5,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    19,
+    5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    24,
+    6
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14.4,
+    17.8
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   4.98,
+   5.35
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.2,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    15,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.1,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.4,
+    12.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.1,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    20,
+    13
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.4,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 7.13,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.67,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.73,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.43,
+   "style": "roll"
+  },
+  {
+   "t": 14.93,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.6,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.93,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.63,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.4,
+    10.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.15,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14.6,
+    17.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.91,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.4,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.91,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.22,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    17,
+    19
+   ],
+   "outcome": "save"
+  }
+ ],
+ "duration": 23.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A winger's hips will usually tell you the plan before the ball does.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Heading for the line means a cross, so shift off your post.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Call it early, take it high and pull it in tight.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "This time they come inside, so hold your post and get set.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23.5,
+   "text": "Too easy, add a low pull back. Too hard, have the winger signal first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.32
+}

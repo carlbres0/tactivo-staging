@@ -1,0 +1,288 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 34
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    16,
+    34
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  30,
+  34
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    16,
+    33.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    7,
+    5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    13,
+    10
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15,
+    17
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.27,
+   5.22
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "d1",
+   "to": "d2",
+   "flight": 0.78
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.15,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.85,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    10.5,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.58,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.8,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.37,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    10,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.21,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    11.6,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.31,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    25.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.27,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14.8,
+    31.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.45,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.1,
+    23.86
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.08,
+   "type": "tackle",
+   "player": "a1",
+   "from": "d2"
+  },
+  {
+   "t": 12.18,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.1,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.2,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10,
+    26
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.71,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.03,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 1.08,
+   "toFeet": true
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     16,
+     30
+    ],
+    "w": 24,
+    "h": 8,
+    "color": "technical",
+    "label": "The box"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Getting beaten once is not the end of the job.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "They're past you, so turn now and run for the goal side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "Back in front before the box, and here's your second chance.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.75,
+   "text": "Take it cleanly, then give your keeper an easy pass to their feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, let them shoot early. Too hard, slow the attacker down.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.63
+}

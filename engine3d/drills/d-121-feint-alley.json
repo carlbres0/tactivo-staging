@@ -1,0 +1,340 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 10,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    2.05
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.5,
+    2.05
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    5.05
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.5,
+    5.05
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    8.05
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.5,
+    8.05
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    11.05
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.5,
+    11.05
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    13.95
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.5,
+    13.95
+   ]
+  }
+ ],
+ "area": [
+  3.5,
+  2,
+  6.5,
+  14
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    5,
+    2.75
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    5,
+    6.55
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   4.99,
+   3.1
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.9,
+    5.15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5,
+    8.35
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.05,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.9,
+    6.95
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.15,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6,
+    9.95
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.78,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.21,
+    8.76
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.88,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.79,
+    10.34
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.91,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5.7,
+    11.95
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.95,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.42,
+    14.34
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.95,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5,
+    8.95
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.27,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.9,
+    12.15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.05,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.1,
+    10.15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.16,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4,
+    7.15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.82,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.79,
+    8.76
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.92,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4,
+    6.55
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.94,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.49,
+    5.17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.17,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.51,
+    1.91
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     5,
+     8
+    ],
+    "w": 3,
+    "h": 12,
+    "color": "technical",
+    "label": "The alley"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Narrow kills pace and rewards the lie. The alley teaches feinting because nothing else works.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "A narrow alley, you retreat defending inside it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "No room to run round. They have to make you lean, then go.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "Beat you before the alley's end line or the run is dead.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Six runs, then the alley narrows by a stride.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, you can tackle from halfway down the alley. Too hard, widen it and only shuffle.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.91
+}

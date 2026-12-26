@@ -1,0 +1,483 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 12
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    10,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    10
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10,
+    10
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  10,
+  10
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    2.7,
+    6.9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.6,
+    9.3
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    7.5,
+    2.7
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    4.8,
+    6.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   3,
+   7.08
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.3,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.46
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.2,
+    7.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    2.7,
+    4.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.98,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.54
+  },
+  {
+   "t": 3.08,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.5,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.74,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4,
+    2.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.83,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.8,
+    9.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.61,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.56
+  },
+  {
+   "t": 5.61,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.4,
+    9.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.71,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5.6,
+    4.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.46,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.6,
+    2.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.48,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.6,
+    9.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.49,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.56
+  },
+  {
+   "t": 7.59,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.2,
+    4.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.34,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    2.7,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.37,
+   "type": "pass",
+   "from": "a3",
+   "to": "a2",
+   "flight": 0.66
+  },
+  {
+   "t": 9.47,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.4,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.03,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    2.7,
+    6.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.22,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.3,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.35,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    6.2,
+    8.3
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 11.91,
+   "type": "collect",
+   "player": "d1"
+  },
+  {
+   "t": 12.01,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    2.7,
+    4.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.3,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.31,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.3,
+    3.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.54,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    8.6,
+    9.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.64,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    2.7,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.94,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.3,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.03,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.3,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.46,
+   "type": "pass",
+   "from": "d1",
+   "to": "a3",
+   "flight": 0.44
+  },
+  {
+   "t": 15.56,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    2.7,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.92,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.31,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.2,
+    9.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.22,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.66
+  },
+  {
+   "t": 17.25,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.8,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.07,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.8,
+    2.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.18,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    4,
+    9.3
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A three against one lost in the corner was lost by the two without the ball. Coach them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Three keep the ball from one defender inside the grid.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "The two off the ball always offer two different angles.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "The defender swaps with the passer who gave it away. Five passes in a row is a point.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, two touch for the three. Too hard, a fourth attacker and a bigger grid.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.06
+}

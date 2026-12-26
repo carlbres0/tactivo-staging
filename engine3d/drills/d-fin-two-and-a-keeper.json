@@ -1,0 +1,236 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 17,
+  "length": 19
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    8,
+    19
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  15,
+  19
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    8,
+    18.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4.5,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8.08,
+   17.86
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.5,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.5,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.48,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.25,
+   "style": "roll"
+  },
+  {
+   "t": 2.58,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.5,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.06,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.77,
+   "firstTime": true
+  },
+  {
+   "t": 5.23,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    8,
+    19
+   ],
+   "firstTime": true,
+   "outcome": "save"
+  },
+  {
+   "t": 6.92,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.98,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.5,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.74,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.5,
+    8.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.27,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 1.25,
+   "style": "roll"
+  },
+  {
+   "t": 11.37,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.85,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.77,
+   "firstTime": true
+  },
+  {
+   "t": 14.02,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    8,
+    19
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Only three of you tonight still makes a proper finishing session.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Come and meet it, then cushion it off into your partner's path.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Jobs swap, so the finisher goes short for the next one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Hit it early, before the keeper has any time to get ready.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, don't say who it's going to. Too hard, allow a touch first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.44
+}

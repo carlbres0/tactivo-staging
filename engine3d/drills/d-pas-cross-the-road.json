@@ -1,0 +1,497 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 20
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  14,
+  18
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    8,
+    3.2
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12.4,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    12.8,
+    10.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4.2,
+    10.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    12.8,
+    15
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    4.2,
+    15
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.05,
+   6
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      12.8,
+      10.57
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      12.8,
+      10.57
+     ]
+    },
+    {
+     "t": 2.45,
+     "at": [
+      10.9,
+      10.57
+     ]
+    },
+    {
+     "t": 20,
+     "at": [
+      10.9,
+      10.57
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a5",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      12.8,
+      15.07
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      12.8,
+      15.07
+     ]
+    },
+    {
+     "t": 2.45,
+     "at": [
+      10.9,
+      15.07
+     ]
+    },
+    {
+     "t": 20,
+     "at": [
+      10.9,
+      15.07
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.9,
+    10.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    10.9,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5,
+    10.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    5,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    6
+   ],
+   "dur": 1.1,
+   "skill": "hop"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.8,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.65,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5,
+    10.5
+   ],
+   "dur": 2.2,
+   "skill": "hop"
+  },
+  {
+   "t": 2.65,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    5,
+    15
+   ],
+   "dur": 2.2,
+   "skill": "hop"
+  },
+  {
+   "t": 2.95,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.58
+  },
+  {
+   "t": 4.85,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.58
+  },
+  {
+   "t": 5.6,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5,
+    10.5
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 6.75,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.58
+  },
+  {
+   "t": 7.6,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.8,
+    6
+   ],
+   "dur": 2.2,
+   "skill": "hop"
+  },
+  {
+   "t": 7.63,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    3.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.95,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.59,
+   "newBall": true
+  },
+  {
+   "t": 8.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    6
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 8.71,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    5,
+    15
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 8.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.9,
+    10.5
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 11.19,
+   "type": "pass",
+   "from": "a4",
+   "to": "a3",
+   "flight": 0.59
+  },
+  {
+   "t": 12.04,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5,
+    10.5
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 12.85,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    5,
+    15
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 13.32,
+   "type": "pass",
+   "from": "a5",
+   "to": "a6",
+   "flight": 1.31,
+   "newBall": true
+  },
+  {
+   "t": 14.07,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.8,
+    6
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 14.45,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.95,
+   "type": "pass",
+   "from": "a6",
+   "to": "a5",
+   "flight": 0.59
+  },
+  {
+   "t": 16.7,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    6
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 16.7,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.9,
+    10.5
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 17.86,
+   "type": "pass",
+   "from": "a5",
+   "to": "a6",
+   "flight": 0.59
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     8,
+     10
+    ],
+    "w": 4,
+    "h": 16,
+    "color": "technical",
+    "label": "Road"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Looking both ways is how you cross a road, and how you pass.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.75,
+   "text": "There goes the bus, so pass it across to your partner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Wait at the kerb until the bus has gone past your spot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Here it comes back, so let it by and send the ball home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, bring in a second bus. Too hard, make the bus walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.89
+}

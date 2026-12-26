@@ -1,0 +1,454 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 36,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    18,
+    0
+   ],
+   "width": 6.7,
+   "facing": "n"
+  }
+ ],
+ "area": [
+  2,
+  0,
+  34,
+  26
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    18,
+    1.6
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    28,
+    8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8,
+    8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    18,
+    19
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    22,
+    13
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    14,
+    13
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    16.5,
+    21.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   27.71,
+   7.81
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    8.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    20,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    18,
+    6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.02,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 1.02,
+   "toFeet": true
+  },
+  {
+   "t": 2.12,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21.5,
+    9.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.12,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14.5,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.21,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    29.5,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.36,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 1.13
+  },
+  {
+   "t": 4.45,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19.8,
+    7.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.45,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11,
+    11.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.65,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.35,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.45,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    16.5,
+    11.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.45,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    13,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.58,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8,
+    13.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.26,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    30,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.56,
+   "type": "pass",
+   "from": "a2",
+   "to": "gk",
+   "flight": 1.34,
+   "toFeet": true
+  },
+  {
+   "t": 8.73,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.5,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    16.6,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.07,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    16,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.22,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.3
+  },
+  {
+   "t": 11.31,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.31,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.31,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    17,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.68,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    20,
+    20.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.68,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.39,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    29,
+    24
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.5,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    25.5,
+    17
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 13.59,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    24.5,
+    23
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.71,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    18,
+    15
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     18,
+     24
+    ],
+    "w": 32,
+    "h": 4,
+    "color": "technical",
+    "label": "End zone"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A keeper who steps up gives your defence one more than their strikers.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Come up between your centre-backs and ask for it like a defender.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "They rush the keeper, so the far side is free to carry into.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "Chased again, so go back through the middle and out the other side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, limit touches. Too hard, make one of the strikers walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.55
+}

@@ -1,0 +1,398 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    14,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  26,
+  28
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    3.5
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17,
+    11
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11,
+    11
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    16,
+    14
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    12,
+    14
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    14,
+    17
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.13,
+   3.82
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    9.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22,
+    17.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6,
+    17.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    14,
+    21.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22,
+    9.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.25,
+   "style": "roll"
+  },
+  {
+   "t": 3.95,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.5,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.35,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.35,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.8
+  },
+  {
+   "t": 6.32,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    18.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.47,
+   "type": "pass",
+   "from": "a3",
+   "to": "a5",
+   "flight": 0.89
+  },
+  {
+   "t": 9.68,
+   "type": "pass",
+   "from": "a5",
+   "to": "a4",
+   "flight": 0.76
+  },
+  {
+   "t": 10.61,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    15,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.61,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    21,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.06,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    14,
+    28
+   ]
+  },
+  {
+   "t": 13.87,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14,
+    3.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.87,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22,
+    17.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.87,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.87,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    6,
+    17.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.87,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.87,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    8.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.86,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22,
+    9.5
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     22,
+     9.5
+    ],
+    "w": 6,
+    "h": 5,
+    "color": "technical",
+    "label": "Defender"
+   },
+   {
+    "at": [
+     6,
+     9.5
+    ],
+    "w": 6,
+    "h": 5,
+    "color": "tactical",
+    "label": "Defender"
+   },
+   {
+    "at": [
+     22,
+     17.5
+    ],
+    "w": 6,
+    "h": 5,
+    "color": "physical",
+    "label": "Winger"
+   },
+   {
+    "at": [
+     6,
+     17.5
+    ],
+    "w": 6,
+    "h": 5,
+    "color": "social",
+    "label": "Winger"
+   },
+   {
+    "at": [
+     14,
+     21.5
+    ],
+    "w": 6,
+    "h": 5,
+    "color": "technical",
+    "label": "Striker"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Having your own square means you don't need to chase the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Go, and be in your own square before I've counted to three.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Stay home now, and watch the ball come round to find you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "It's reached the far side, so have a go at goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, take the squares away. Too hard, walk there and count to five.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.12
+}

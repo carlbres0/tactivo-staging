@@ -1,0 +1,412 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.6,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.6,
+    11.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    11.6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  12
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    7,
+    4.4
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7,
+    9.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.35,
+   9.63
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n1",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7,
+      4.46
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      7,
+      4.46
+     ]
+    },
+    {
+     "t": 2.51,
+     "at": [
+      9.6,
+      4.26
+     ]
+    },
+    {
+     "t": 2.76,
+     "at": [
+      9.6,
+      4.26
+     ]
+    },
+    {
+     "t": 4.15,
+     "at": [
+      8.6,
+      5.86
+     ]
+    },
+    {
+     "t": 6.55,
+     "at": [
+      8.6,
+      5.86
+     ]
+    },
+    {
+     "t": 9.02,
+     "at": [
+      9,
+      3.86
+     ]
+    },
+    {
+     "t": 9.27,
+     "at": [
+      9,
+      3.86
+     ]
+    },
+    {
+     "t": 12.21,
+     "at": [
+      4.2,
+      4.86
+     ]
+    },
+    {
+     "t": 12.98,
+     "at": [
+      4.2,
+      4.86
+     ]
+    },
+    {
+     "t": 14.45,
+     "at": [
+      6,
+      5.86
+     ]
+    },
+    {
+     "t": 16.71,
+     "at": [
+      6,
+      5.86
+     ]
+    },
+    {
+     "t": 18.42,
+     "at": [
+      3.4,
+      5.66
+     ]
+    },
+    {
+     "t": 20.5,
+     "at": [
+      3.4,
+      5.66
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.6,
+    4.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.6,
+    9.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.75,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.6,
+    8.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.76,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.6,
+    5.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.4,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.6,
+    5.8
+   ],
+   "dur": 1.9,
+   "skill": "taps"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.6,
+    8.2
+   ],
+   "dur": 1.9,
+   "skill": "taps"
+  },
+  {
+   "t": 6.55,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9,
+    3.8
+   ],
+   "dur": 2.46,
+   "skill": "dragback",
+   "gait": "jog"
+  },
+  {
+   "t": 6.77,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    10.2
+   ],
+   "gait": "jog",
+   "skill": "dragback"
+  },
+  {
+   "t": 9.27,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.2,
+    4.8
+   ],
+   "dur": 2.94,
+   "skill": "stepover",
+   "gait": "jog"
+  },
+  {
+   "t": 9.54,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.2,
+    9.2
+   ],
+   "gait": "jog",
+   "skill": "stepover"
+  },
+  {
+   "t": 12.78,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    8.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.98,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6,
+    5.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    8.4
+   ],
+   "dur": 1.1,
+   "skill": "stepover"
+  },
+  {
+   "t": 14.81,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6,
+    5.8
+   ],
+   "dur": 1.5,
+   "skill": "jump"
+  },
+  {
+   "t": 16.31,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.8,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.71,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.4,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.36,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.8,
+    8.6
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Copying your mistakes back is where the giggles live, and this drill buys the hard ones.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "You and the player each dribble a ball, a few steps apart.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Whatever you do, they mirror. Stops, turns, taps, tricks.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Thirty seconds, then swap. They lead and you copy badly on purpose.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Leading and spotting your mistakes are both worth points.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, mirror while both moving through scattered cones. Too hard, slow motion, feet only, no tricks.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.4
+}

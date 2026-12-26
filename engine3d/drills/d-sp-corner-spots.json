@@ -1,0 +1,551 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    25.2,
+    14.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    20.5,
+    10.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14.8,
+    9.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.1,
+    11.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.8,
+    16
+   ]
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    16.8,
+    15.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    16,
+    15.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    15.2,
+    15.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    16,
+    22
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  30,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    27,
+    13.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    22.2,
+    9.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    16,
+    8
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    9.8,
+    9.4
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    5,
+    13.6
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    16,
+    21.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   16,
+   8.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a1",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      27,
+      13.77
+     ]
+    },
+    {
+     "t": 5.08,
+     "at": [
+      27,
+      13.77
+     ]
+    },
+    {
+     "t": 7.51,
+     "at": [
+      25.4,
+      11.17
+     ]
+    },
+    {
+     "t": 11.46,
+     "at": [
+      25.4,
+      11.17
+     ]
+    },
+    {
+     "t": 13.59,
+     "at": [
+      22.2,
+      9.57
+     ]
+    },
+    {
+     "t": 18,
+     "at": [
+      22.2,
+      9.57
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      22.2,
+      9.57
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      22.2,
+      9.57
+     ]
+    },
+    {
+     "t": 1.85,
+     "at": [
+      21.6,
+      8.77
+     ]
+    },
+    {
+     "t": 11.46,
+     "at": [
+      21.6,
+      8.77
+     ]
+    },
+    {
+     "t": 13.88,
+     "at": [
+      16,
+      8.17
+     ]
+    },
+    {
+     "t": 18,
+     "at": [
+      16,
+      8.17
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9.8,
+      9.57
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      9.8,
+      9.57
+     ]
+    },
+    {
+     "t": 1.85,
+     "at": [
+      10.4,
+      8.77
+     ]
+    },
+    {
+     "t": 11.46,
+     "at": [
+      10.4,
+      8.77
+     ]
+    },
+    {
+     "t": 14.32,
+     "at": [
+      5,
+      13.77
+     ]
+    },
+    {
+     "t": 18,
+     "at": [
+      5,
+      13.77
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a5",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      13.77
+     ]
+    },
+    {
+     "t": 7.02,
+     "at": [
+      5,
+      13.77
+     ]
+    },
+    {
+     "t": 8.52,
+     "at": [
+      5.5,
+      12.17
+     ]
+    },
+    {
+     "t": 11.46,
+     "at": [
+      5.5,
+      12.17
+     ]
+    },
+    {
+     "t": 16.77,
+     "at": [
+      27,
+      13.77
+     ]
+    },
+    {
+     "t": 18,
+     "at": [
+      27,
+      13.77
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    21.6,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10.4,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    16,
+    22
+   ],
+   "corner": "left",
+   "curl": "in",
+   "outcome": "beaten"
+  },
+  {
+   "t": 3.14,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    16,
+    22
+   ],
+   "newBall": true,
+   "corner": "right",
+   "curl": "in",
+   "outcome": "beaten"
+  },
+  {
+   "t": 3.14,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.4,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.08,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    25.4,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.08,
+   "type": "shoot",
+   "player": "a5",
+   "at": [
+    16,
+    22
+   ],
+   "newBall": true,
+   "corner": "left",
+   "curl": "in",
+   "outcome": "save"
+  },
+  {
+   "t": 7.02,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    5.5,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.62,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    16,
+    22
+   ],
+   "newBall": true,
+   "corner": "left",
+   "curl": "in",
+   "outcome": "beaten"
+  },
+  {
+   "t": 9.49,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    16,
+    22
+   ],
+   "newBall": true,
+   "corner": "right",
+   "curl": "in",
+   "outcome": "beaten"
+  },
+  {
+   "t": 11.46,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    27,
+    13.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22.2,
+    9.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.46,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.46,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.8,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.46,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5,
+    13.6
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Scoring from one favourite spot is easy. Matches don't let you choose it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pick your corner and bend it round the side of the wall.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Next shooter goes, from a new angle with a different problem.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Everyone shuffles along a spot, and keep your own score honest.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, call your corner first. Too hard, take a mannequin away.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.17
+}

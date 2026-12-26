@@ -1,0 +1,149 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    5.1,
+    6.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.9,
+    21.5
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  10,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6.54,
+    7.34
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5.46,
+    20.66
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.51,
+   7.69
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.34
+  },
+  {
+   "t": 3.87,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.34
+  },
+  {
+   "t": 6.53,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.54,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    24
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.49,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 2
+  },
+  {
+   "t": 12.81,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 2
+  }
+ ],
+ "duration": 16.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Every free kick and corner begins with a ball that isn't moving.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Plant your foot beside it and drive it along the grass.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "One touch to stop it dead, let it settle and send it back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Now move further back and have a go with your other foot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.5,
+   "text": "Too easy, they mustn't move their feet. Too hard, come closer and use your best foot.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 12.76
+}

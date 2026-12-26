@@ -1,0 +1,328 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 36,
+  "length": 20.4
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    2,
+    19
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    25,
+    19
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2,
+  -45,
+  48,
+  19
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    1.2,
+    19.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    19,
+    9
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    31.5,
+    7
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    26,
+    5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    25,
+    18.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    21.6,
+    8.4
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    17,
+    17.2
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    27.2,
+    10.2
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    24,
+    13
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   2.4,
+   18.7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20.8,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    31.4,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    26.4,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    27.4,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.52,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20,
+    14.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.53,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    25.4,
+    9.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.77,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    29.4,
+    15.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.9,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.84,
+   "deadBall": true
+  },
+  {
+   "t": 4,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    21.6,
+    13.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17.6,
+    17.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    27.2,
+    17.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    25,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.14,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    25,
+    19
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 6,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    23,
+    11
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 9,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Flat corners are horrible to defend when someone gets there first.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Start off the post and let your marker feel comfortable behind you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Burst in front of them as it's driven along the grass.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.5,
+   "text": "Just a side foot, first time, and it's in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "Too easy, start the marker goal side. Too hard, let the marker only jog.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.26
+}

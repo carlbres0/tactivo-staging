@@ -1,0 +1,359 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 13,
+  "length": 29
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7.6,
+    9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.4,
+    9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.6,
+    14.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.4,
+    14.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.6,
+    20
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.4,
+    20
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  11,
+  27
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6.5,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4.2,
+    25.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9,
+    3.2
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    9,
+    26
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.5,
+   4.35
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.4,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4,
+    24
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.5,
+    22.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.3,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9.4,
+    24.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    3.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.4,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.2,
+    25.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.22,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    6.5,
+    24.3
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 7.49,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9,
+    26
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.49,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.4,
+    3.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.79,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 8.07,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.8,
+    22.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.9,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.1,
+    23.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.92,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.5,
+    6.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.21,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.6,
+    25.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.31,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    3.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.83,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    6.5,
+    4.6
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 16.1,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.6,
+    25.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.4,
+   "type": "collect",
+   "player": "a3"
+  },
+  {
+   "t": 16.68,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.8,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.32,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.8,
+    25.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.51,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.52,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    6.5,
+    9
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Timing against themselves keeps the slowest player in the drill. Never post a leaderboard.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Dribble the full lane at top speed through all three gates.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Time each run. The ball has to be under control at the finish or it doesn't count.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "Six runs with full recovery between. Compare each player against their own first time, never each other.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, narrower gates. Too hard, wider gates and a shorter lane.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.28
+}

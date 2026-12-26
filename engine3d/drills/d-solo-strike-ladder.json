@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 15
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    9.2,
+    10.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.2,
+    7.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.2,
+    4.8
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    7,
+    15
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  15
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7.6,
+    10.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.55,
+   10.85
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.8,
+      10.5
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7.3,
+      7.5
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.5,
+      7.5
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      8,
+      4.5
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7.1,
+      4.5
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.2,
+      4.5
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7,
+    15
+   ],
+   "corner": "left"
+  },
+  {
+   "t": 2.95,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.8,
+    11.1
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 4.25,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7,
+    15
+   ],
+   "corner": "right"
+  },
+  {
+   "t": 6,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.3,
+    7
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.28,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.3,
+    8.1
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 9.63,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7,
+    15
+   ],
+   "corner": "left"
+  },
+  {
+   "t": 11.38,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.9,
+    7.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.34,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.5,
+    8.1
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 13.35,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7,
+    15
+   ],
+   "corner": "right"
+  },
+  {
+   "t": 15.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.1,
+    4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 17.39,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.1,
+    5.1
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 18.74,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7,
+    15
+   ],
+   "corner": "left"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Pick the corner with the plant foot. Check where it points on every miss.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pick a corner before every strike and hit it. Placement first, power second.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "Climb the ladder. Five from the near mark, five from the middle, five from range.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.25,
+   "text": "A miss drops you a rung, and both feet must score before a rung is done.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, one touch strikes off a self rolled ball. Too hard, hit the half, not the corner.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ]
+}

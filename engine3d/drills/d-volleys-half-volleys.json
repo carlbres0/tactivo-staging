@@ -1,0 +1,455 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    18
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17.6,
+    7.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14,
+    5.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6.4,
+    7.6
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    9.4,
+    4.2
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    17.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   17.29,
+   7.43
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.4,
+      7.72
+     ]
+    },
+    {
+     "t": 3.42,
+     "at": [
+      6.4,
+      7.72
+     ]
+    },
+    {
+     "t": 4.27,
+     "at": [
+      6.8,
+      8.32
+     ]
+    },
+    {
+     "t": 13.15,
+     "at": [
+      6.8,
+      8.32
+     ]
+    },
+    {
+     "t": 14.78,
+     "at": [
+      9.2,
+      8.12
+     ]
+    },
+    {
+     "t": 15.03,
+     "at": [
+      9.2,
+      8.12
+     ]
+    },
+    {
+     "t": 16.59,
+     "at": [
+      9.8,
+      5.92
+     ]
+    },
+    {
+     "t": 18,
+     "at": [
+      9.8,
+      5.92
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      18.3,
+      7.3
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.6,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.8,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.77,
+   "style": "throw"
+  },
+  {
+   "t": 2.65,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12,
+    18
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 3.42,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.8,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.46,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.46,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11.2,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.31,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.77,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 5.41,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11.4,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.76,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    12,
+    18
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 7.53,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.2,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.57,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.6,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.57,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.8,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.63,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.91,
+    7.62
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.89,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.77,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 9.99,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12.4,
+    17.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.34,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12,
+    18
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 13.15,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.6,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.15,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.4,
+    8.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.15,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.2,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.15,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.4,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.88,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.8,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.03,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.8,
+    5.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.03,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.4,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.09,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.2,
+    8.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Contact over power. A clean half volley at seventy percent beats a scuffed one at full swing.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The server throws to the striker at knee height for a side foot volley.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Then a dropping ball struck on the half volley with the laces.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.25,
+   "text": "Toe down, ankle locked, body over the ball, head steady. Eight of each, then rotate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, serve across the body so the feet adjust. Too hard, strike from their own bounce.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.56
+}

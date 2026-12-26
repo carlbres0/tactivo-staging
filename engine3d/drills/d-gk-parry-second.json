@@ -1,0 +1,301 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    13,
+    20
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10,
+    4.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    19,
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    6.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    13,
+    19.3
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   10.07,
+   4.84
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      6.62
+     ]
+    },
+    {
+     "t": 8.92,
+     "at": [
+      5,
+      6.62
+     ]
+    },
+    {
+     "t": 11.46,
+     "at": [
+      9.5,
+      6.12
+     ]
+    },
+    {
+     "t": 17,
+     "at": [
+      9.5,
+      6.12
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.4,
+      5.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    13,
+    20
+   ],
+   "corner": "left",
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     18.5,
+     13.5
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 2.99,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.41,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 5.79,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13.8,
+    18.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.54,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.66,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    13,
+    20
+   ],
+   "outcome": "save"
+  },
+  {
+   "t": 8.41,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.67,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.5,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.92,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    9.5,
+    6
+   ],
+   "gait": "jog",
+   "newBall": true
+  },
+  {
+   "t": 11.76,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    13,
+    20
+   ],
+   "corner": "right",
+   "outcome": "save"
+  },
+  {
+   "t": 12.06,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.4,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.26,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18.6,
+    10.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 17,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Most second chances are scored while the keeper is still on the floor.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The first shot is low and to one side, and it gets pushed out wide.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "A second attacker is following in, so there's no time to lie there.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Up on the side you landed, set your feet and save again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17,
+   "text": "Too easy, send another attacker in. Too hard, roll the first ball and wait for the keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.45
+}

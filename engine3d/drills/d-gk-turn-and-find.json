@@ -1,0 +1,295 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    11,
+    20
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  20
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    11,
+    17.9
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15.4,
+    8.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    6.6
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    11,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   15.26,
+   8.52
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.6,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11,
+    19.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.9,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11.6,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.9,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.08,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    11,
+    20
+   ],
+   "corner": "left",
+   "outcome": "save"
+  },
+  {
+   "t": 5.08,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.4,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.69,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.4,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.04,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.74,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 1.64,
+   "style": "roll"
+  },
+  {
+   "t": 11.54,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.58,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    7.4,
+    12.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.08,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11.8,
+    19.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.28,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.38,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.6,
+    18.3
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.19,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    11,
+    20
+   ],
+   "corner": "right",
+   "outcome": "save"
+  },
+  {
+   "t": 17.69,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.4,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.4,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.2,
+    9.6
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 23,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Finding the ball quickly is half of every save you'll make.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Jog back to your line while the ball is on the move.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "Turn, find it with your eyes and step out to meet it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Hold on to it, then up and roll it across for the next one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23,
+   "text": "Too easy, pick the shooter late. Too hard, keep the ball still.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.75
+}

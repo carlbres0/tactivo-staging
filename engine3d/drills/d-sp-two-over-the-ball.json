@@ -1,0 +1,339 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    13,
+    30
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -19,
+  -70,
+  45,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    29.2,
+    8.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    25.8,
+    7.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    15,
+    15
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    7.5,
+    14
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    23.6,
+    19.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    22,
+    18.7
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    20.4,
+    17.8
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    15.4,
+    19.8
+   ]
+  },
+  {
+   "id": "d5",
+   "team": "blue",
+   "number": 5,
+   "start": [
+    10,
+    19.2
+   ]
+  },
+  {
+   "id": "d6",
+   "team": "blue",
+   "number": 6,
+   "start": [
+    15,
+    24.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    28.6
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   27,
+   11
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    25,
+    13
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    19.6,
+    17.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.5,
+    17.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.72,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.5,
+    22
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.72,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20,
+    12.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.72,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.97,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.5,
+    24.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.03,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 2.01,
+   "deadBall": true,
+   "flightStyle": "lofted",
+   "loft": 4.94
+  },
+  {
+   "t": 5.13,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    13,
+    21.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.13,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    9,
+    21.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.13,
+   "type": "move",
+   "player": "d6",
+   "to": [
+    13,
+    24.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.21,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    13,
+    30
+   ],
+   "header": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 7.25,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.5,
+    27
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 10.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Two takers mean the keeper has to guess which way it will bend.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One runs right over the ball, selling it like they've struck it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "The other whips it to the far post while two arrive together.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "One attacks the header and the other waits for the scraps.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "Too easy, let either one strike. Too hard, take the wall away.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.84
+}

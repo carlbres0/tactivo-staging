@@ -1,0 +1,330 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    18.5,
+    8.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.5,
+    8.5
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    13,
+    14
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  24,
+  14
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12.2,
+    13.3
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    22.5,
+    7
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    3.5,
+    7
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   22.2,
+   7.18
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "n2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.5,
+      7.13
+     ]
+    },
+    {
+     "t": 3.33,
+     "at": [
+      3.5,
+      7.13
+     ]
+    },
+    {
+     "t": 5.32,
+     "at": [
+      3.5,
+      9.53
+     ]
+    },
+    {
+     "t": 6.73,
+     "at": [
+      3.5,
+      9.53
+     ]
+    },
+    {
+     "t": 10.07,
+     "at": [
+      3.5,
+      5.13
+     ]
+    },
+    {
+     "t": 28,
+     "at": [
+      3.5,
+      5.13
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      21,
+      7
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 3.33,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    3.5,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.63,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 1.39,
+   "style": "roll"
+  },
+  {
+   "t": 6.73,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    3.5,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.78,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12.2,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.37,
+   "type": "pass",
+   "from": "n2",
+   "to": "gk",
+   "flight": 1.56,
+   "newBall": true,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 12.5,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    22.5,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.8,
+   "type": "pass",
+   "from": "gk",
+   "to": "n2",
+   "flight": 1.32,
+   "style": "roll"
+  },
+  {
+   "t": 15.9,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    22.5,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.95,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14.2,
+    8.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.49,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    21.3,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 21.24,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 1.56,
+   "newBall": true,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 22.09,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    17,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 25,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    13.6,
+    12.9
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 28,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Hands above everybody is one place no striker can reach.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Start on your line and take it as high as your arms will go.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Now come a couple of steps and catch it before it drops.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.5,
+   "text": "This one's at the edge of the small box, so shout and attack it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 28,
+   "text": "Too easy, mix short and long. Too hard, throw it up from closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.14
+}

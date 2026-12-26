@@ -1,0 +1,701 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 22
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  18,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7,
+    8.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    13,
+    8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    10,
+    10
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    12.4,
+    12.6
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    7.6,
+    12.6
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.4,
+    18
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.09,
+   8.84
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      13,
+      8.1
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      13,
+      8.1
+     ]
+    },
+    {
+     "t": 2.32,
+     "at": [
+      12.4,
+      9.7
+     ]
+    },
+    {
+     "t": 2.62,
+     "at": [
+      12.4,
+      9.7
+     ]
+    },
+    {
+     "t": 5.91,
+     "at": [
+      14.6,
+      18.5
+     ]
+    },
+    {
+     "t": 6.71,
+     "at": [
+      14.6,
+      18.5
+     ]
+    },
+    {
+     "t": 8.6,
+     "at": [
+      16.8,
+      15.7
+     ]
+    },
+    {
+     "t": 12.59,
+     "at": [
+      16.8,
+      15.7
+     ]
+    },
+    {
+     "t": 17.86,
+     "at": [
+      5.2,
+      3.5
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      5.2,
+      3.5
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10,
+      10.1
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      10,
+      10.1
+     ]
+    },
+    {
+     "t": 2.25,
+     "at": [
+      10,
+      11.7
+     ]
+    },
+    {
+     "t": 2.62,
+     "at": [
+      10,
+      11.7
+     ]
+    },
+    {
+     "t": 5.38,
+     "at": [
+      9.9,
+      18.7
+     ]
+    },
+    {
+     "t": 6.71,
+     "at": [
+      9.9,
+      18.7
+     ]
+    },
+    {
+     "t": 10.33,
+     "at": [
+      16.8,
+      11
+     ]
+    },
+    {
+     "t": 12.59,
+     "at": [
+      16.8,
+      11
+     ]
+    },
+    {
+     "t": 16.17,
+     "at": [
+      9.9,
+      3.5
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      9.9,
+      3.5
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      12.4,
+      12.7
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      12.4,
+      12.7
+     ]
+    },
+    {
+     "t": 2.08,
+     "at": [
+      13,
+      13.9
+     ]
+    },
+    {
+     "t": 2.62,
+     "at": [
+      13,
+      13.9
+     ]
+    },
+    {
+     "t": 4.79,
+     "at": [
+      12.2,
+      18.5
+     ]
+    },
+    {
+     "t": 6.71,
+     "at": [
+      12.2,
+      18.5
+     ]
+    },
+    {
+     "t": 9.44,
+     "at": [
+      16.8,
+      13.4
+     ]
+    },
+    {
+     "t": 12.59,
+     "at": [
+      16.8,
+      13.4
+     ]
+    },
+    {
+     "t": 17.01,
+     "at": [
+      7.6,
+      3.5
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      7.6,
+      3.5
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a5",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7.6,
+      12.7
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      7.6,
+      12.7
+     ]
+    },
+    {
+     "t": 2.02,
+     "at": [
+      7.2,
+      13.9
+     ]
+    },
+    {
+     "t": 2.62,
+     "at": [
+      7.2,
+      13.9
+     ]
+    },
+    {
+     "t": 4.78,
+     "at": [
+      7.6,
+      18.5
+     ]
+    },
+    {
+     "t": 6.71,
+     "at": [
+      7.6,
+      18.5
+     ]
+    },
+    {
+     "t": 11.14,
+     "at": [
+      16.8,
+      8.6
+     ]
+    },
+    {
+     "t": 12.59,
+     "at": [
+      16.8,
+      8.6
+     ]
+    },
+    {
+     "t": 15.32,
+     "at": [
+      12.2,
+      3.5
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      12.2,
+      3.5
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.4,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    13,
+    13.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    7.2,
+    13.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.4,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.62,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.6,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.62,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    12.2,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.62,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    7.6,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.62,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.9,
+    18.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.62,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.2,
+    16.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.92,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.3,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.8,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.71,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    16.8,
+    13.3
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.71,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    16.8,
+    8.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.71,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    16.8,
+    10.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.71,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.71,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.8,
+    6.1
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.58,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.6,
+    3.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.59,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.9,
+    3.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.59,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    12.2,
+    3.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.59,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.6,
+    3.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.59,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.2,
+    3.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.59,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9,
+    11
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     16,
+     11
+    ],
+    "w": 4,
+    "h": 10,
+    "color": "technical",
+    "label": "Wheel"
+   },
+   {
+    "at": [
+     4,
+     11
+    ],
+    "w": 4,
+    "h": 10,
+    "color": "tactical",
+    "label": "Cabin"
+   },
+   {
+    "at": [
+     10,
+     18
+    ],
+    "w": 16,
+    "h": 4,
+    "color": "physical",
+    "label": "Sails"
+   },
+   {
+    "at": [
+     10,
+     4
+    ],
+    "w": 16,
+    "h": 4,
+    "color": "social",
+    "label": "Anchor"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Sailors who can stop a ball never fall overboard.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Captain shouts sails, so off you go with tiny touches.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Quick, it's the wheel now, and make that ball stop still.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Down to the anchor, me hearties, and freeze when you get there.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, the captain changes their mind halfway. Too hard, point as you shout.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.72
+}

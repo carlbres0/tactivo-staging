@@ -1,0 +1,656 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 18
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  20,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17.8,
+    9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    18,
+    4.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    18,
+    13.6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    12.4,
+    6.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    9.4,
+    11.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   17.45,
+   9
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      18,
+      4.51
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      18,
+      4.51
+     ]
+    },
+    {
+     "t": 2.85,
+     "at": [
+      14.6,
+      4.51
+     ]
+    },
+    {
+     "t": 3.25,
+     "at": [
+      14.6,
+      4.51
+     ]
+    },
+    {
+     "t": 5.42,
+     "at": [
+      11,
+      3.91
+     ]
+    },
+    {
+     "t": 7.19,
+     "at": [
+      11,
+      3.91
+     ]
+    },
+    {
+     "t": 9.97,
+     "at": [
+      4,
+      4.51
+     ]
+    },
+    {
+     "t": 10.22,
+     "at": [
+      4,
+      4.51
+     ]
+    },
+    {
+     "t": 12.12,
+     "at": [
+      7,
+      3.91
+     ]
+    },
+    {
+     "t": 14.47,
+     "at": [
+      7,
+      3.91
+     ]
+    },
+    {
+     "t": 18.16,
+     "at": [
+      17.6,
+      4.31
+     ]
+    },
+    {
+     "t": 21.5,
+     "at": [
+      17.6,
+      4.31
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      18,
+      13.71
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      18,
+      13.71
+     ]
+    },
+    {
+     "t": 2.68,
+     "at": [
+      15,
+      13.71
+     ]
+    },
+    {
+     "t": 3.25,
+     "at": [
+      15,
+      13.71
+     ]
+    },
+    {
+     "t": 4.93,
+     "at": [
+      12.6,
+      14.51
+     ]
+    },
+    {
+     "t": 7.19,
+     "at": [
+      12.6,
+      14.51
+     ]
+    },
+    {
+     "t": 9.94,
+     "at": [
+      7.6,
+      14.51
+     ]
+    },
+    {
+     "t": 10.19,
+     "at": [
+      7.6,
+      14.51
+     ]
+    },
+    {
+     "t": 12.37,
+     "at": [
+      4.2,
+      13.11
+     ]
+    },
+    {
+     "t": 12.62,
+     "at": [
+      4.2,
+      13.11
+     ]
+    },
+    {
+     "t": 14.46,
+     "at": [
+      7,
+      13.91
+     ]
+    },
+    {
+     "t": 14.71,
+     "at": [
+      7,
+      13.91
+     ]
+    },
+    {
+     "t": 18.34,
+     "at": [
+      17.4,
+      13.71
+     ]
+    },
+    {
+     "t": 21.5,
+     "at": [
+      17.4,
+      13.71
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.6,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.4,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.4,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10,
+    12.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.25,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.4,
+    8.2
+   ],
+   "dur": 4,
+   "skill": "squat"
+  },
+  {
+   "t": 3.25,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10,
+    12.6
+   ],
+   "dur": 2,
+   "skill": "squat"
+  },
+  {
+   "t": 3.25,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    3.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.25,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.6,
+    14.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.55,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.28,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.2,
+    8.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.19,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4,
+    4.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.19,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    14.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.49,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.2,
+    8.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.59,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9,
+    11.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.59,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.6,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.75,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.6,
+    6.6
+   ],
+   "dur": 2,
+   "skill": "squat"
+  },
+  {
+   "t": 9.75,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9,
+    11.2
+   ],
+   "dur": 2,
+   "skill": "squat"
+  },
+  {
+   "t": 10.05,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4,
+    10.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.19,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.2,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.22,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    3.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.25,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.4,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.62,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7,
+    13.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.71,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.6,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.71,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.31,
+    10.42
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.37,
+   "type": "tackle",
+   "player": "d2",
+   "from": "a1"
+  },
+  {
+   "t": 14.47,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.6,
+    4.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.71,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    17.4,
+    13.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.09,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.4,
+    10
+   ],
+   "dur": 2,
+   "skill": "squat"
+  },
+  {
+   "t": 16.09,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.6,
+    8.2
+   ],
+   "dur": 2,
+   "skill": "squat"
+  },
+  {
+   "t": 16.39,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    10.4,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.17,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    15.4,
+    10.8
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     18,
+     9
+    ],
+    "w": 4,
+    "h": 14,
+    "color": "technical",
+    "label": "Beach"
+   },
+   {
+    "at": [
+     4,
+     9
+    ],
+    "w": 4,
+    "h": 14,
+    "color": "tactical",
+    "label": "Sea"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Pinching crabs make brilliant teachers for a twisty little swerve.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.25,
+   "text": "Paddle towards the crab, then wiggle away before it pinches.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Splash into the sea where no crab can ever follow.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "Now turn round and swim all the way home again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, add another crab. Too hard, leave just one.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.45
+}

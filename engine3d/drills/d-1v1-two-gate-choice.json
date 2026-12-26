@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    19.5,
+    19
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    16.5,
+    19
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.5,
+    19
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.5,
+    19
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  22
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    12,
+    14.5
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    12,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    15.5,
+    3.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    8,
+    4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12,
+   14.15
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10.8,
+      15.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "d1",
+   "to": "a1",
+   "flight": 0.95
+  },
+  {
+   "t": 2.72,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.8,
+    4.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.02,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.12,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.42,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.6,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.52,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.2,
+    14.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.78,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.44,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.6,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.54,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15,
+    14.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.14,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.6,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.35,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.8,
+    20.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.45,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.6,
+    16.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.65,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.16,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.46,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.5,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.56,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.2,
+    14.81
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.5,
+   "type": "pass",
+   "from": "d1",
+   "to": "a2",
+   "flight": 1.04,
+   "newBall": true
+  },
+  {
+   "t": 16.7,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.41,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    12,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.51,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12,
+    13.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Two open gates turn one defender into a guessing game.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Run at them, then head for one gate like you really mean it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "They've shifted over, so cut back and go hard the other way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "Straight through the gate, and that's a point.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, give a time limit. Too hard, the defender walks until your first turn.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.8
+}

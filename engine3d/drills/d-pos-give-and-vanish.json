@@ -1,0 +1,332 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.9,
+    7.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.9,
+    14.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11,
+    18
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    17.1,
+    14.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    17.1,
+    7.5
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  20,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5.77,
+    8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.77,
+    14
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    16.23,
+    14
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    16.23,
+    8
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    11,
+    11
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10.82,
+   5.3
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 1.04
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    12.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.56,
+   "type": "pass",
+   "from": "a3",
+   "to": "a5",
+   "flight": 1.21
+  },
+  {
+   "t": 3.66,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.5,
+    13.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.41,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.09,
+   "type": "pass",
+   "from": "a5",
+   "to": "a4",
+   "flight": 0.6
+  },
+  {
+   "t": 6.18,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.5,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.94,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    5.9,
+    14.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8,
+   "type": "pass",
+   "from": "a4",
+   "to": "a1",
+   "flight": 0.66
+  },
+  {
+   "t": 8.1,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.85,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    18.1,
+    7.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.98,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.13
+  },
+  {
+   "t": 10.08,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.83,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.1,
+    14.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.43,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.66
+  },
+  {
+   "t": 12.52,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    9.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.28,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    18
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Marking a player who keeps disappearing is very hard work.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Pass it and go, because your cone is no longer yours.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Spot the empty cone early so you can leave straight away.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "The shape never changes, but the people in it always do.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, add a second defender. Too hard, play without one.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.18
+}

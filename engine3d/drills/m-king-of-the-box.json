@@ -1,0 +1,495 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    17,
+    0.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    0.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    17,
+    19.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    19.4
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    12,
+    20
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    12,
+    0
+   ],
+   "width": 2,
+   "facing": "n"
+  }
+ ],
+ "area": [
+  2,
+  0,
+  20,
+  20
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    18.8,
+    10
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    10,
+    16
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    4.2,
+    11
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    4.2,
+    8
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    4.2,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   18.51,
+   9.8
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      19.3,
+      10.5
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    13.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    4.2,
+    11
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    4.2,
+    8
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    4.2,
+    5
+   ],
+   "dur": 1.65,
+   "skill": "hop"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.7,
+   "stride": 2.07
+  },
+  {
+   "t": 2.07,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.72,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.4,
+    13.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.98,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.6,
+    14.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.18,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12,
+    15.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.21,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12,
+    20
+   ]
+  },
+  {
+   "t": 5.31,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.31,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    4.2,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.31,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    4.2,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.71,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.6,
+    18.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.96,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.78,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.8,
+    12.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.14,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5,
+    18.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.13,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.2,
+    9.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.54,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 1.25,
+   "newBall": true
+  },
+  {
+   "t": 10.27,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.78,
+    10.51
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.55,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    2.2,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.09,
+   "type": "tackle",
+   "player": "d2",
+   "from": "a1"
+  },
+  {
+   "t": 12.94,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    2.2,
+    6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.06,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    10.8,
+    7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.56,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    8.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.07,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    7.2,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.07,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    4.2,
+    10.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.46,
+   "type": "shoot",
+   "player": "d2",
+   "at": [
+    12,
+    0
+   ]
+  },
+  {
+   "t": 16.47,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    4.2,
+    4.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.56,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.8,
+    3.4
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Losing a duel is fine when the next one's seconds away.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The ball rolls in, so it's king against challenger.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Beat them and score, and that crown stays on your head.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "New challenger, and they've nicked it, so there's a new king.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, give the king a countdown. Too hard, start the challenger further back.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.86
+}

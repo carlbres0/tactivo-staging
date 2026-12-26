@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    13,
+    30
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  24,
+  30
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    13.5,
+    19
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    7,
+    10.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    20.5,
+    5.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    4.5,
+    8
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    13,
+    29.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   17.88,
+   7.33
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      20.5,
+      5.63
+     ]
+    },
+    {
+     "t": 9.75,
+     "at": [
+      20.5,
+      5.63
+     ]
+    },
+    {
+     "t": 12.2,
+     "at": [
+      17,
+      8.13
+     ]
+    },
+    {
+     "t": 13.5,
+     "at": [
+      17,
+      8.13
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.5,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.1,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.21
+  },
+  {
+   "t": 3.31,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.77,
+   "firstTime": true
+  },
+  {
+   "t": 3.48,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    6,
+    10.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.48,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    13,
+    30
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 4.24,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.5,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.5,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.5,
+    18.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.07,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9,
+    14.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.34,
+   "type": "pass",
+   "from": "a4",
+   "to": "a3",
+   "flight": 1.48,
+   "newBall": true
+  },
+  {
+   "t": 8.82,
+   "type": "pass",
+   "from": "a3",
+   "to": "a5",
+   "flight": 0.77,
+   "firstTime": true
+  },
+  {
+   "t": 8.99,
+   "type": "shoot",
+   "player": "a5",
+   "at": [
+    13,
+    30
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 9.46,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    21,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.75,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    17,
+    8
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 13.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Hitting a moving ball while you're moving is what match shooting feels like.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Punch it into the target and let the runner time their arrival.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Set it back into their stride so they can hit it first time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "Shooter, you're the new target, and here comes the next pair.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Too easy, call which foot to use. Too hard, allow one touch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.92
+}

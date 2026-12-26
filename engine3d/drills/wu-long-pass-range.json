@@ -1,0 +1,258 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7.2,
+    15
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.8,
+    15
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  10,
+  28
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6,
+    8.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6,
+    22
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6,
+   8.95
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    20.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.16
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.8,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.84,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.09,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.22
+  },
+  {
+   "t": 4.94,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.2,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.99,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    21.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.24,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.34
+  },
+  {
+   "t": 8.09,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.8,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.47,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.48
+  },
+  {
+   "t": 11.32,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.2,
+    25.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.88,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    24
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.13,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.45,
+   "flightStyle": "clipped",
+   "loft": 2.58
+  },
+  {
+   "t": 14.98,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.8,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.45,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6,
+    22.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.77,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    6.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 19.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Long passing is a technique warm-up, not a power contest. Accuracy first, distance second.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Pairs start close and pass along the floor with the inside of the foot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Step back every two minutes. Switch to the instep as the distance grows.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "The receiver kills it with one touch and returns with the second. Finish clipped over a cone gate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19.5,
+   "text": "Too easy, control with the thigh or chest before returning. Too hard, stay short, floor only.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 12.31
+}

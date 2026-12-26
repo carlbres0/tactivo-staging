@@ -1,0 +1,273 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    9,
+    3.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.6,
+    9
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9,
+    13.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9,
+    15.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14.4,
+    9
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  16,
+  16
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    7.6,
+    2.78
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    9,
+    6.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.38,
+   3.05
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    2.62,
+    8.78
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.64,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.6,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.62,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    14.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.34,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.8,
+    7.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.5,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.4,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.38,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.4,
+    9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.29,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.62,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.41,
+    2.69
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.1,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.38,
+    8.78
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.4,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.55,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.4,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.24,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.4,
+    7.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.53,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.6,
+    14.6
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A stopwatch coaches touches better than words. A heavy touch costs a second.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "A cone diamond with a gate at the far tip.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Dash the edges with the ball, round the tip, through the gate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "You time every lap out loud. The record stands until it falls.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.75,
+   "text": "Swap direction every lap, and the ball stays inside a stride's reach.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, one lap each foot, records split left and right. Too hard, half laps, no watch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.3
+}

@@ -1,0 +1,370 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 44,
+  "length": 21
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    42,
+    21
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    14.5,
+    21
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -13,
+  -70,
+  42,
+  21
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    41.8,
+    19.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14.6,
+    8.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    8,
+    5.4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    5.6,
+    10
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14.5,
+    20.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13,
+    13.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    8.2,
+    8
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    4.6,
+    12.4
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    19.5,
+    18.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   41.72,
+   20.14
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.3,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.4,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8.6,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.96,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    41.6,
+    20.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.96,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    18,
+    14.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.06,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.1,
+    10.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.56,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.4,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.4,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 2.09,
+   "flightStyle": "lofted",
+   "loft": 5.36,
+   "curl": "in"
+  },
+  {
+   "t": 5.5,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14,
+    15.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.5,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    5.4,
+    16.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.5,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    20.4,
+    17.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.66,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    17.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.66,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    14.5,
+    21
+   ],
+   "header": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 7.76,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.4,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.47,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.8,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.47,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    41.8,
+    19.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.81,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14.4,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.39,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.8,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.64,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8.6,
+    9
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 14,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Doing absolutely nothing can be the hardest job on a corner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3,
+   "text": "The runner brushes right past the statue, shoulder to shoulder.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Their marker is stuck behind, so hang the corner up for the free runner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Head it back across goal, away from the keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Too easy, let the markers swap. Too hard, make them walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.94
+}

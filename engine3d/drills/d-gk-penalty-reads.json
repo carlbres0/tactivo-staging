@@ -1,0 +1,251 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 23,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    20
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -11,
+  -53,
+  35,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13.4,
+    9.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    18,
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6,
+    6
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    19.4
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   12,
+   12.1
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.6,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.49,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12,
+    20
+   ],
+   "deadBall": true,
+   "corner": "left",
+   "outcome": "save"
+  },
+  {
+   "t": 4.26,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.26,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.8,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.63,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 1.27,
+   "style": "roll"
+  },
+  {
+   "t": 9.73,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.6,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.4,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.4,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.1,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    12.2,
+    11.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.23,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12,
+    20
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 16.85,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.6,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.35,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.35,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.6,
+    8
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 23,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Penalties are a guessing game you can tilt your way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Watch them come in, stay tall and leave it late.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Roll it back to the spot and get on your line again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Next taker, so forget the last one and read the next.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23,
+   "text": "Too easy, let takers send you the wrong way. Too hard, have them walk up slowly.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.62
+}

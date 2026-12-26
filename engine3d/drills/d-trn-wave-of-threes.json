@@ -1,0 +1,487 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    17,
+    32
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  32,
+  32
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "neutral": {
+   "kit": {
+    "primary": "#FFC91F"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    17,
+    31.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17,
+    14
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    25,
+    17
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9,
+    17
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    18,
+    20
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    23,
+    23
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    12,
+    25
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "neutral",
+   "number": 1,
+   "start": [
+    17,
+    4
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "neutral",
+   "number": 2,
+   "start": [
+    26,
+    5
+   ]
+  },
+  {
+   "id": "n3",
+   "team": "neutral",
+   "number": 3,
+   "start": [
+    8,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   17.33,
+   14.12
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15.6,
+      4.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    26,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.82,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.14
+  },
+  {
+   "t": 1.92,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    23.6,
+    23.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.92,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19,
+    24.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.67,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.13,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    22.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.28,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.41
+  },
+  {
+   "t": 4.38,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    10,
+    26.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.38,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    16.4,
+    25
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.07,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.85,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.31,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    17,
+    32
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 7.41,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    29,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.76,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    16.08,
+    4.26
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.08,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.08,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.08,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    30,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.08,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    4,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.08,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    25,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.33,
+   "type": "pass",
+   "from": "n1",
+   "to": "n2",
+   "flight": 2.41,
+   "newBall": true
+  },
+  {
+   "t": 9.59,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.61,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    18,
+    9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.61,
+   "type": "move",
+   "player": "n3",
+   "to": [
+    9,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.77,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    21,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.84,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.06,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    30,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.71,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.4,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.06,
+   "type": "pass",
+   "from": "n2",
+   "to": "n3",
+   "flight": 1.61
+  }
+ ],
+ "duration": 16.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your shot is only halfway through your turn here.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Three on three, so move it quickly and get one away.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "Shot's gone, so don't admire it, you're defending now.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "Here come the next three, so get set and stay tight.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.5,
+   "text": "Too easy, give them five seconds to shoot. Too hard, count three first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.44
+}

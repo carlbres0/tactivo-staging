@@ -1,0 +1,838 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    10,
+    20
+   ],
+   "width": 3,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    0,
+    10
+   ],
+   "width": 3,
+   "facing": "e"
+  },
+  {
+   "type": "goal",
+   "at": [
+    10,
+    0
+   ],
+   "width": 3,
+   "facing": "n"
+  },
+  {
+   "type": "goal",
+   "at": [
+    20,
+    10
+   ],
+   "width": 3,
+   "facing": "w"
+  }
+ ],
+ "area": [
+  0,
+  0,
+  20,
+  20
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9.6,
+    11.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8.1,
+    9.9
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    10.1,
+    8.1
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 6,
+   "start": [
+    11.9,
+    10.3
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 4,
+   "start": [
+    16.8,
+    16.6
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 5,
+   "start": [
+    1.8,
+    1.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.59,
+   12.15
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      8.1,
+      10.02
+     ]
+    },
+    {
+     "t": 0.82,
+     "at": [
+      8.1,
+      10.02
+     ]
+    },
+    {
+     "t": 2.98,
+     "at": [
+      4.6,
+      9.92
+     ]
+    },
+    {
+     "t": 4.95,
+     "at": [
+      4.6,
+      9.92
+     ]
+    },
+    {
+     "t": 6.98,
+     "at": [
+      4.2,
+      13.12
+     ]
+    },
+    {
+     "t": 12.9,
+     "at": [
+      4.2,
+      13.12
+     ]
+    },
+    {
+     "t": 15.05,
+     "at": [
+      7.4,
+      11.72
+     ]
+    },
+    {
+     "t": 15.99,
+     "at": [
+      7.4,
+      11.72
+     ]
+    },
+    {
+     "t": 17.18,
+     "at": [
+      8.6,
+      11.12
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      8.6,
+      11.12
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10.1,
+      8.22
+     ]
+    },
+    {
+     "t": 0.82,
+     "at": [
+      10.1,
+      8.22
+     ]
+    },
+    {
+     "t": 3.19,
+     "at": [
+      13.6,
+      6.32
+     ]
+    },
+    {
+     "t": 3.59,
+     "at": [
+      13.6,
+      6.32
+     ]
+    },
+    {
+     "t": 5.16,
+     "at": [
+      13.6,
+      4.12
+     ]
+    },
+    {
+     "t": 5.42,
+     "at": [
+      13.6,
+      4.12
+     ]
+    },
+    {
+     "t": 7.38,
+     "at": [
+      10.6,
+      4.72
+     ]
+    },
+    {
+     "t": 9.27,
+     "at": [
+      10.6,
+      4.72
+     ]
+    },
+    {
+     "t": 11.29,
+     "at": [
+      7.4,
+      4.72
+     ]
+    },
+    {
+     "t": 11.55,
+     "at": [
+      7.4,
+      4.72
+     ]
+    },
+    {
+     "t": 13.14,
+     "at": [
+      7,
+      6.92
+     ]
+    },
+    {
+     "t": 13.4,
+     "at": [
+      7,
+      6.92
+     ]
+    },
+    {
+     "t": 14.87,
+     "at": [
+      7.8,
+      8.72
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      7.8,
+      8.72
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11.9,
+      10.42
+     ]
+    },
+    {
+     "t": 0.82,
+     "at": [
+      11.9,
+      10.42
+     ]
+    },
+    {
+     "t": 3.08,
+     "at": [
+      15.4,
+      11.72
+     ]
+    },
+    {
+     "t": 4.35,
+     "at": [
+      15.4,
+      11.72
+     ]
+    },
+    {
+     "t": 6.16,
+     "at": [
+      14.6,
+      14.32
+     ]
+    },
+    {
+     "t": 6.67,
+     "at": [
+      14.6,
+      14.32
+     ]
+    },
+    {
+     "t": 8.34,
+     "at": [
+      15,
+      16.72
+     ]
+    },
+    {
+     "t": 8.68,
+     "at": [
+      15,
+      16.72
+     ]
+    },
+    {
+     "t": 11.24,
+     "at": [
+      10.8,
+      15.32
+     ]
+    },
+    {
+     "t": 13.67,
+     "at": [
+      10.8,
+      15.32
+     ]
+    },
+    {
+     "t": 15.51,
+     "at": [
+      10.8,
+      12.52
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      10.8,
+      12.52
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10.25,
+      10.05
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9.7,
+      9.7
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9.85,
+      10.35
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10.15,
+      9.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.6,
+    9.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.6,
+    6.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15.4,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    10.85,
+    10.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    8.8,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.5,
+    14.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.23,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    9.7,
+    20.5
+   ],
+   "flight": 0.57,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 3.5,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.6,
+    4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.97,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    -0.5,
+    9.8
+   ],
+   "flight": 0.51,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 4.08,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.6,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.24,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14.6,
+    14.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.42,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    9.1,
+    9.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.65,
+   "type": "dribble",
+   "player": "a5",
+   "to": [
+    14.2,
+    9.8
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 4.82,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.2,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.28,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.6,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.39,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.6,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.49,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.79,
+   "type": "shoot",
+   "player": "a5",
+   "at": [
+    20,
+    10
+   ],
+   "corner": "right"
+  },
+  {
+   "t": 8.18,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    9.7,
+    -0.5
+   ],
+   "flight": 0.52,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 8.45,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10.8,
+    15.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.52,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.6,
+    10.95
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.54,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    13.8,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.87,
+   "type": "dribble",
+   "player": "a6",
+   "to": [
+    5.4,
+    9.4
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 9.03,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.4,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.79,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    11.3,
+    8.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.09,
+   "type": "shoot",
+   "player": "a6",
+   "at": [
+    0,
+    10
+   ],
+   "corner": "left"
+  },
+  {
+   "t": 11.25,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.46,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    9.8,
+    20.5
+   ],
+   "flight": 0.54,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 12.56,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.04,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.8,
+    8.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.17,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9.8,
+    5.4
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 13.31,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10.8,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.57,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    11.4,
+    7.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.57,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.6,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.87,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    10,
+    0
+   ],
+   "corner": "left"
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Rule two quietly teaches shooting off both sides. Never mention feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Every ball is gold, piled on the halfway line. Four mini goals face outwards.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "Sprint, take one gold, dribble and finish into any goal you choose.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "A goal closes for you after you score in it twice. Find another.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13,
+   "text": "Empty the pile, count the team goals, refill and go again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, one robber can tackle carriers but never guards a goal. Too hard, two touches then shoot.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.42
+}

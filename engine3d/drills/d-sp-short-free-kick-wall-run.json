@@ -1,0 +1,347 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    14,
+    32
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -13.5,
+  -59,
+  41.5,
+  32
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15.8,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    22.2,
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    19
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    17.1,
+    16.2
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    15.3,
+    16.2
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    13.5,
+    16.2
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    7.5,
+    22.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12.6,
+    30.8
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   16.15,
+   6.95
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22.2,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.8,
+    20.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    8,
+    23.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.38,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.64
+  },
+  {
+   "t": 2.48,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    7.8,
+    24.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.63,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.4,
+    21.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.23,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.3,
+    17
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.89,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    20.4,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.1,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.63,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.6,
+    24.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.53,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.81
+  },
+  {
+   "t": 6.63,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    16.6,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.63,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    9.2,
+    25.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.74,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    32
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 6.84,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15,
+    18.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.84,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    13,
+    18.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.5,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.4,
+    28
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.5,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19.2,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.2,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    9.6,
+    27.2
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 10.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Walls only block straight lines, so go round the side of this one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Roll it out sideways, then don't stand there watching it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Sprint round the outside, and the return arrives in your stride.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Open your body and slide it low across the keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "Too easy, let one of the wall chase. Too hard, allow a touch first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.51
+}

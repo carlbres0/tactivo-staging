@@ -1,0 +1,310 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 19
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    15,
+    19
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  30,
+  19
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    27,
+    10
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    12,
+    8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9.5,
+    4.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    18.5,
+    14
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    15,
+    18.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   27,
+   10.35
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      27,
+      9.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    27,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18.5,
+    11.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.77,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 3.87,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19,
+    14.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.62,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    27,
+    9.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.5,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    15,
+    19
+   ],
+   "header": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 5.5,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.6,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18.5,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.65,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    14.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.25,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    18.5,
+    11.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.82,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.31,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 1.56,
+   "newBall": true,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 10.41,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19,
+    14.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.04,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    15,
+    19
+   ],
+   "header": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 15.13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.5,
+    4.5
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Flicked headers are horrible for keepers because nothing shows until late.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Wait for your crosser, and plan your run across the front of the defender.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "Get across, turn your head and let it skim into the far corner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Next one, go early and make that same run across.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, let the defender jump. Too hard, take the defender away.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.5
+}

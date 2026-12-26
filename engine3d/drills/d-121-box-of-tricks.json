@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 10,
+  "length": 10
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7,
+    3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3,
+    3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3,
+    7
+   ]
+  }
+ ],
+ "area": [
+  3,
+  3,
+  7,
+  7
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6,
+    6.2
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    2.85,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   5.65,
+   6.24
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.3,
+    3.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.4,
+    6.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.17,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.9,
+    5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.71,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.4,
+    3.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.74,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.4,
+    3.9
+   ],
+   "dur": 2.18,
+   "skill": "insides"
+  },
+  {
+   "t": 4.09,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.3,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.21,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    3.7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.52,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.3,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.19,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.4,
+    5.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.78,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.4,
+    6.3
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.4,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.4,
+    5.1
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.65,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.4,
+    5.1
+   ],
+   "dur": 3.1,
+   "skill": "taps"
+  },
+  {
+   "t": 10.3,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.3,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.04,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.8,
+    5.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.25,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.3,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.86,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.9,
+    6.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.56,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.6,
+    4.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.97,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.6,
+    4.4
+   ],
+   "dur": 2.8,
+   "skill": "rolls"
+  },
+  {
+   "t": 16.42,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.2,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.72,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.6,
+    4.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.77,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    2.7,
+    4.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.02,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    4.6,
+    4.4
+   ],
+   "dur": 1.2,
+   "skill": "cheer"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     5,
+     5
+    ],
+    "w": 4,
+    "h": 4,
+    "color": "technical",
+    "label": "Box"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The fight here is against yesterday's number, not perfection. Count loud and count generously.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One small box, one ball, thirty seconds on your watch.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "As many touches as they can without leaving the box. Soles, insides, both feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "Three rounds. Free touches, then toe taps only, then sole rolls only. The record is the opponent.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, your hand appears in the box as a foot to dodge. Too hard, a bigger box.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.92
+}

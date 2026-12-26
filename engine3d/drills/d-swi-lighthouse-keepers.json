@@ -1,0 +1,360 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 20
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  22,
+  18
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    20,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16.5,
+    10.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    19.5,
+    15
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4.5,
+    6
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    7.5,
+    10
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    4.5,
+    15
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    12,
+    11
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   19.81,
+   5.3
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    8,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.65
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.5,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.02,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    5,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.5,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.17,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.54
+  },
+  {
+   "t": 3.31,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.02,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.03,
+   "type": "pass",
+   "from": "a3",
+   "to": "a2",
+   "flight": 0.65
+  },
+  {
+   "t": 5.85,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5,
+    6.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.85,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    8,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.11,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7,
+   "type": "pass",
+   "from": "a2",
+   "to": "a5",
+   "flight": 0.8
+  },
+  {
+   "t": 7.09,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.5,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.96,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    4.5,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.96,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.5,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.11,
+   "type": "pass",
+   "from": "a5",
+   "to": "a6",
+   "flight": 0.61
+  },
+  {
+   "t": 9.21,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.89,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.5,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.89,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    19,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.04,
+   "type": "pass",
+   "from": "a6",
+   "to": "a4",
+   "flight": 0.71
+  },
+  {
+   "t": 11.14,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    9
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 14,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     18.5,
+     10
+    ],
+    "w": 7,
+    "h": 16,
+    "color": "technical",
+    "label": "Harbour"
+   },
+   {
+    "at": [
+     5.5,
+     10
+    ],
+    "w": 7,
+    "h": 16,
+    "color": "tactical",
+    "label": "Harbour"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Pirates can't be everywhere, so there's always a way across.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Count your passes in the harbour, one, two, three.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "Now look up and sail it over the water to a friend.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "Safe on the other side, so start counting all over again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Too easy, add another pirate. Too hard, make the pirate walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.18
+}

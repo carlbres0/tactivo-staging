@@ -1,0 +1,252 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 23,
+  "length": 16.7
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    2,
+    15
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    15,
+    15
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2,
+  -22,
+  28,
+  15
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    1.31,
+    15.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    12.4,
+    7
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   2.4,
+   14.7
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.3,
+      14.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10.4,
+    11.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    1.1,
+    15.7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.64,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 0.74,
+   "deadBall": true,
+   "flightStyle": "clipped",
+   "loft": 1.5
+  },
+  {
+   "t": 4.65,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    1.8,
+    15.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.7,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    3.6,
+    12.6
+   ],
+   "flight": 0.68,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 6.55,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    14.8,
+    10.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.09,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    2.91,
+    14.71
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.73,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 1.06,
+   "newBall": true,
+   "flightStyle": "clipped",
+   "loft": 1.5
+  },
+  {
+   "t": 9.95,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    2.2,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.1,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    2.8,
+    12.2
+   ],
+   "flight": 1.22,
+   "flightStyle": "ground"
+  }
+ ],
+ "duration": 13.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     10.4,
+     12
+    ],
+    "w": 4,
+    "h": 4,
+    "color": "technical",
+    "label": "Front post"
+   },
+   {
+    "at": [
+     15,
+     10.6
+    ],
+    "w": 4,
+    "h": 4,
+    "color": "tactical",
+    "label": "Penalty spot"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Landing a corner where it was meant to go is rarer than a goal. Measure it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "A hoop marks the front post zone, another the penalty spot. You stand in one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Corners from the quadrant, dropped into your hoop.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "You move the hoops without warning between kicks, so they check before every strike.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Eight corners, count the clean drops, then swap sides.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Too easy, you attack the drop and head it back. Too hard, bigger hoops, call your zone first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 8.89
+}

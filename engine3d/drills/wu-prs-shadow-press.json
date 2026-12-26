@@ -1,0 +1,351 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "mannequin",
+   "at": [
+    21,
+    12
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    16,
+    14
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    10,
+    14
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "mannequin",
+   "at": [
+    5,
+    12
+   ],
+   "yaw": 0
+  }
+ ],
+ "area": [
+  2,
+  2,
+  24,
+  18
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    13,
+    17
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    20,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    15.5,
+    5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    10.5,
+    5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13.34,
+   16.93
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    21,
+    15.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.6,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.4,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17,
+    8.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.6,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    7.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.6,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.56,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    10,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.06,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.2,
+    11.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.06,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    9.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.06,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.06,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.67,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    5,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.17,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.4,
+    10
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.17,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    8.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.17,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.4,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.17,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.31,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    16,
+    16.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.81,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.8,
+    11.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 11.81,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.81,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.4,
+    9.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.81,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9,
+    7.8
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 16.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Shifting together is a habit you can warm right up.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Coach picks one, so the nearest one goes out to it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "New pick, new presser, and everyone else slides across.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "Keep that curve behind them, like you're tied together.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.5,
+   "text": "Too easy, change the pick mid run. Too hard, walk it and freeze.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.41
+}

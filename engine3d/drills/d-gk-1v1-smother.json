@@ -1,0 +1,473 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 27
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    13.6,
+    6.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10.4,
+    6.8
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    12,
+    27
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  27
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    26
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    11.6,
+    8
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    9,
+    5.2
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    6.2,
+    5.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11.47,
+   8.32
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "d2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9,
+      5.32
+     ]
+    },
+    {
+     "t": 7.9,
+     "at": [
+      9,
+      5.32
+     ]
+    },
+    {
+     "t": 10.41,
+     "at": [
+      11.6,
+      7.12
+     ]
+    },
+    {
+     "t": 13.74,
+     "at": [
+      11.6,
+      7.12
+     ]
+    },
+    {
+     "t": 16.12,
+     "at": [
+      12.6,
+      12.52
+     ]
+    },
+    {
+     "t": 18.15,
+     "at": [
+      12.6,
+      12.52
+     ]
+    },
+    {
+     "t": 19.58,
+     "at": [
+      14.4,
+      11.72
+     ]
+    },
+    {
+     "t": 21,
+     "at": [
+      14.4,
+      11.72
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "d3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.2,
+      5.32
+     ]
+    },
+    {
+     "t": 8.7,
+     "at": [
+      6.2,
+      5.32
+     ]
+    },
+    {
+     "t": 10.96,
+     "at": [
+      9,
+      5.32
+     ]
+    },
+    {
+     "t": 14.4,
+     "at": [
+      9,
+      5.32
+     ]
+    },
+    {
+     "t": 16.7,
+     "at": [
+      11.6,
+      6.52
+     ]
+    },
+    {
+     "t": 18.15,
+     "at": [
+      11.6,
+      6.52
+     ]
+    },
+    {
+     "t": 20.18,
+     "at": [
+      10.6,
+      9.72
+     ]
+    },
+    {
+     "t": 21,
+     "at": [
+      10.6,
+      9.72
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    6.2,
+    5.2
+   ],
+   "dur": 1.3,
+   "skill": "taps"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    9.8,
+    12.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.9,
+    20.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.39,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9,
+    5.2
+   ],
+   "dur": 1.3,
+   "skill": "taps"
+  },
+  {
+   "t": 3.69,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    9,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.94,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.7,
+    19.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.04,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    9.9,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.25,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10.34,
+    16.7
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.2,
+   "type": "tackle",
+   "player": "gk",
+   "from": "d1"
+  },
+  {
+   "t": 7.9,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.6,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.7,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    9,
+    5.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.13,
+   "type": "shoot",
+   "player": "gk",
+   "at": [
+    16,
+    8.8
+   ],
+   "flight": 1.21,
+   "flightStyle": "ground",
+   "style": "roll"
+  },
+  {
+   "t": 11.21,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    9,
+    5.2
+   ],
+   "dur": 1.3,
+   "skill": "taps"
+  },
+  {
+   "t": 11.63,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    16.2,
+    10.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.74,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    12.6,
+    12.4
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 14.4,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11.6,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.52,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12.3,
+    21.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.42,
+   "type": "shoot",
+   "player": "d2",
+   "at": [
+    12,
+    27
+   ],
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     18.6,
+     19.6
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 18.15,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    10.6,
+    9.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.17,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14.4,
+    11.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your keeper gets a decision to make on every repetition, close, hold or spread.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "A striker breaks clear and runs at the goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "The keeper chooses. Close fast while the ball's travelling, then slow and set as the striker looks up.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Spread big and low only once the ball's beyond the striker's control.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Eight goes, then rest.",
+   "hold": 1.47,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, the striker can pass to a supporting attacker. Too hard, start them closer, first time shot.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.28
+}

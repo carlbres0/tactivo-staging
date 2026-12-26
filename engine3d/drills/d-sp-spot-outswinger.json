@@ -1,0 +1,302 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 44,
+  "length": 25.4
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    2,
+    24
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    29.5,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2,
+  -67,
+  57,
+  24
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    1.2,
+    24.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    29,
+    13.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    32.5,
+    6.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    37.5,
+    14
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    27.4,
+    15.4
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    20.5,
+    20
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    36,
+    17
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    29.5,
+    23.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   2.4,
+   23.7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    26,
+    16.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    25,
+    19
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    35,
+    18.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    33.6,
+    20.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.11,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    24.2,
+    20.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.13,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    25.6,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.27,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    29.5,
+    13.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.5,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 2.3,
+   "deadBall": true,
+   "flightStyle": "lofted",
+   "loft": 6.47,
+   "curl": "out"
+  },
+  {
+   "t": 6.6,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    21.5,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.6,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    32.7,
+    21.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.6,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    28.5,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.97,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23.5,
+    21.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.97,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    29.5,
+    24
+   ],
+   "header": true,
+   "corner": "left",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 11,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your decoy scores this goal without ever touching the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Run for the near post, shout for it and drag your marker.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "The spot's empty now, so time your run as it swings out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "Get over the top of it and head it down.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Too easy, let defenders swap markers. Too hard, walk the other defenders.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.84
+}

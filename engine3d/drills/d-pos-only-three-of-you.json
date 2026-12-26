@@ -1,0 +1,303 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11.7,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.3,
+    11.7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11.7,
+    11.7
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  12,
+  12
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10,
+    4.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    6.8,
+    4.6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.65,
+   4.43
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4,
+    9.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.3,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.79
+  },
+  {
+   "t": 2.4,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5,
+    7.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.26,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.8,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.22,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.58
+  },
+  {
+   "t": 5.32,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.8,
+    7.7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.07,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4,
+    4.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.66,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.8
+  },
+  {
+   "t": 7.76,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.4,
+    7.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.62,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    7.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.78,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    7,
+    6
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 9.88,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.4,
+    7.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.18,
+   "type": "collect",
+   "player": "d1"
+  },
+  {
+   "t": 11.28,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.28,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.85,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    4.6,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.26,
+   "type": "pass",
+   "from": "d1",
+   "to": "a1",
+   "flight": 0.74
+  },
+  {
+   "t": 15.36,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.8,
+    8.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Only three turned up, so everybody gets loads of touches.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.25,
+   "text": "Slide away from the middle player so your mate can find you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "One more makes three in a row, so shout goal and keep going.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10,
+   "text": "Gave it away, so in you go and they join the outside.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, two touches each. Too hard, the middle one walks.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.71
+}

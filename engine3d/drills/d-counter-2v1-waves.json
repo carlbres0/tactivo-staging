@@ -1,0 +1,530 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 27
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    21,
+    6.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3,
+    6.6
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    12,
+    27
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  27
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13.4,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8,
+    7
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    15.6,
+    3.4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    9.6,
+    3.4
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    11.6,
+    19.4
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    26.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   13.37,
+   7.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15.6,
+      3.52
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      15.6,
+      3.52
+     ]
+    },
+    {
+     "t": 2.15,
+     "at": [
+      15.2,
+      4.92
+     ]
+    },
+    {
+     "t": 4.23,
+     "at": [
+      15.2,
+      4.92
+     ]
+    },
+    {
+     "t": 5.52,
+     "at": [
+      14.8,
+      6.52
+     ]
+    },
+    {
+     "t": 8.74,
+     "at": [
+      14.8,
+      6.52
+     ]
+    },
+    {
+     "t": 11.42,
+     "at": [
+      13.8,
+      13.12
+     ]
+    },
+    {
+     "t": 14.21,
+     "at": [
+      13.8,
+      13.12
+     ]
+    },
+    {
+     "t": 16.4,
+     "at": [
+      12.6,
+      8.52
+     ]
+    },
+    {
+     "t": 20,
+     "at": [
+      12.6,
+      8.52
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.2,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9.2,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.1,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    14.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13,
+    11.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.7,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    12.2,
+    17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11.6,
+    25.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.82,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12.8,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.23,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14.8,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.23,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.8,
+    6.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.33,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.2,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.53,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.06,
+   "stride": 5.76
+  },
+  {
+   "t": 4.63,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.2,
+    21.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.76,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.2,
+    19.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.76,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    9,
+    20.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.2,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12,
+    27
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 8.74,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    13.8,
+    13
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 8.75,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.75,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    19.8,
+    15.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.84,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.4,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.95,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.2,
+    16.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.42,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12,
+    26
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.09,
+   "type": "tackle",
+   "player": "d1",
+   "from": "a3"
+  },
+  {
+   "t": 12.19,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    15.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.19,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.61,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.8,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.11,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    16.6,
+    6.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.21,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.6,
+    8.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.21,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9.6,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    20.2,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.22,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    4.4,
+    5
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Two against one should be a goal every time, and this shows them why it isn't.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Two attackers break from halfway against one defender, one goal and a keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Run straight at the defender. No sideways pass until they've committed to the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Finish inside eight seconds, then rotate so everyone gets a turn defending it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, a second defender recovers from behind. Too hard, the defender can only block the shot.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.28
+}

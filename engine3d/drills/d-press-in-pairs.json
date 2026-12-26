@@ -1,0 +1,487 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    21.6,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    21.6,
+    21.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    21.6
+   ]
+  }
+ ],
+ "area": [
+  2,
+  2,
+  22,
+  22
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    12,
+    3.2
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    3.2,
+    12
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    12,
+    20.8
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    20.8,
+    12
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    11.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    10.6,
+    12.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11.75,
+   3.45
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    10,
+    20.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    20.8,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    3.2,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.27,
+   "type": "pass",
+   "from": "d1",
+   "to": "d2",
+   "flight": 1.11
+  },
+  {
+   "t": 1.37,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.4,
+    10.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.37,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    15.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.55,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    20.8,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.55,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10,
+    3.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.55,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    12.4,
+    20.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.7,
+   "type": "pass",
+   "from": "d2",
+   "to": "d3",
+   "flight": 1.42
+  },
+  {
+   "t": 3.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    17.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.21,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.6,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.29,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    3.2,
+    12.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.29,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    3.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.29,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    20.8,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.44,
+   "type": "pass",
+   "from": "d3",
+   "to": "d4",
+   "flight": 1.29
+  },
+  {
+   "t": 6.53,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.84,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.8,
+    11.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.89,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    10.4,
+    20.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.89,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    3.2,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.89,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    3.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.04,
+   "type": "pass",
+   "from": "d4",
+   "to": "d1",
+   "flight": 1.25
+  },
+  {
+   "t": 10.22,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.6,
+    9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.35,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    6.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.46,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    4.6,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.61,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    7.4,
+    8
+   ],
+   "flight": 0.6,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 12.16,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.6,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.95,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 14.05,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    12.4,
+    20.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.05,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    20.8,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.59,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.44,
+   "type": "pass",
+   "from": "a1",
+   "to": "d1",
+   "flight": 0.6
+  },
+  {
+   "t": 16.54,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    3.2,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.54,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11,
+    20.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.54,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    20.8,
+    11
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Pressing is a two person job, and this is the drill that makes it one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Four attackers keep the ball. Two defenders press as a pair, never on their own.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "First defender closes the ball, the second covers the nearest pass, and they swap as it moves.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "Press and cover, called out loud, every single time. Two minutes a pair, then rotate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, three defenders as a unit against six. Too hard, attackers play two touch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.78
+}

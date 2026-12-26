@@ -1,0 +1,345 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    13,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  24,
+  24
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    21.5,
+    6
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14.1,
+    10
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    11.9,
+    10
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16,
+    7
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    10,
+    7
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    13,
+    23.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   21.42,
+   6.34
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      21,
+      5.7
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    19,
+    16.5
+   ],
+   "flight": 1.08,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 1.6,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14.4,
+    22.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.65,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.6,
+    15.7
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.65,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    16.1,
+    14.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.64,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 4.74,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15.8,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.83,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.1,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.33,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.6,
+    18.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.43,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.1,
+    16.9
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.43,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.9,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.68,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    13,
+    24
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 8.78,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.8,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.27,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.43,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    21,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.43,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    7,
+    16.6
+   ],
+   "flight": 1.8,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 10.62,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.7,
+    15.9
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.62,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    14.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.61,
+   "type": "collect",
+   "player": "d2"
+  },
+  {
+   "t": 13.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.4,
+    15.6
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 16,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A straight race for the ball teaches you to want it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Get across them with your first touch and keep them behind you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "Head for goal and hit it early, before they can block.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "Next pair, stay sharp, because it could go either side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Too easy, let the keeper come out. Too hard, call who gets it first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.1
+}

@@ -1,0 +1,291 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    14,
+    32
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "area": [
+  2,
+  2,
+  26,
+  32
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14.5,
+    21
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    14.5,
+    23.4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    8,
+    16
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    21.5,
+    16
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    31.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   16.94,
+   7.34
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      17,
+      6.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.5,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.2,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.8,
+    22.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.6,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.23
+  },
+  {
+   "t": 3.7,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.5,
+    21.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.83,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.77,
+   "firstTime": true
+  },
+  {
+   "t": 5,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    14,
+    32
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 5.76,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17,
+    19.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.75,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.7,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.5,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.14,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    18.2,
+    22.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.75,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.23,
+   "newBall": true
+  },
+  {
+   "t": 10.98,
+   "type": "pass",
+   "from": "a2",
+   "to": "a4",
+   "flight": 0.77,
+   "firstTime": true
+  },
+  {
+   "t": 11.15,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    14,
+    32
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 11.91,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.5,
+    19.5
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 15,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "One clever touch can take a midfielder straight past their marker.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Into the striker's feet, and the runner's already on the move.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Flick it round the corner first time, then finish it first time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.5,
+   "text": "Same again on the other side with a fresh runner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Too easy, let the marker block. Too hard, give the striker a touch.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.39
+}

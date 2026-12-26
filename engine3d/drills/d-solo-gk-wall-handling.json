@@ -1,0 +1,252 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 12,
+  "length": 14
+ },
+ "equipment": [],
+ "area": [
+  2,
+  2,
+  10,
+  12
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    7,
+    9.6
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    3.8,
+    9.6
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    7,
+    4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7,
+   4.35
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    7,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 2.2,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    3.8,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.22,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6,
+    4.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.59,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.72,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 0.5,
+   "style": "roll"
+  },
+  {
+   "t": 7.82,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    3.8,
+    8.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.52,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    3.8,
+    9.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.87,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    7,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.12,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 13.07,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    3.8,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.14,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    4.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.51,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    7,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.76,
+   "type": "pass",
+   "from": "gk",
+   "to": "n1",
+   "flight": 0.75,
+   "style": "roll"
+  },
+  {
+   "t": 17.85,
+   "type": "pass",
+   "from": "n1",
+   "to": "gk",
+   "flight": 0.87,
+   "firstTime": true
+  },
+  {
+   "t": 18.01,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    5,
+    10.2
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 21.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "One server and a keeper is a whole session. The serve comes back as hard as they dare.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The server throws in and the keeper catches. W hands above the chest, cup below.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Step the marks back as the catches stay clean. Harder serve, quicker hands.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Kick serve rounds next, gathered at the feet. Finish with ten reaction catches, high and wide.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21.5,
+   "text": "Too easy, face away, turn on your own call, find and catch. Too hard, underarm, one bounce.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.01
+}
